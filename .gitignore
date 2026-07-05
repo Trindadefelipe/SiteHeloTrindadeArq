@@ -26,3 +26,7 @@ npm-debug.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# assets de origem da marca (4+ GB de fontes: fotos brutas, .ai, .pdf, .zip)
+# ficam apenas na máquina local — o site usa as versões em public/images
+/visual_HeloTrindade
