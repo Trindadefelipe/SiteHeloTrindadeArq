@@ -1,17 +1,33 @@
 @import "tailwindcss";
 
+/* ==========================================================================
+   DESIGN SYSTEM — Helo Trindade Arquitetura
+   Paleta oficial da marca (visual_HeloTrindade/cores.png):
+     Algodão #F7F3F0 · Café #21201F · Fendi #AAA199 · Marrom #2C2721
+   Tipografia da marca: Zalando Sans SemiExpanded (auto-hospedada — layout.tsx)
+   ========================================================================== */
 @theme {
-  --color-background: #ffffff;
-  --color-foreground: #1a1a1a;
-  --color-muted: #6b6b6b;
-  --color-accent: #2a2a2a;
-  --color-border: #e5e5e5;
+  /* Cores da marca (nomes originais) */
+  --color-algodao: #f7f3f0;
+  --color-cafe: #21201f;
+  --color-fendi: #aaa199;
+  --color-marrom: #2c2721;
 
-  --font-heading: "Cormorant Garamond", serif;
-  --font-body: "Montserrat", sans-serif;
+  /* Papéis semânticos */
+  --color-background: #f7f3f0; /* Algodão */
+  --color-foreground: #21201f; /* Café */
+  --color-muted: #6f675f; /* taupe legível sobre o Algodão (secundário) */
+  --color-accent: #aaa199; /* Fendi — acento discreto */
+  --color-border: #e3ddd4; /* divisórias sutis */
+  --color-surface: #ffffff; /* cartões/realces claros */
+  --color-surface-dark: #2c2721; /* seções escuras / rodapé (Marrom) */
+
+  /* Tipografia (--font-brand é injetada pelo next/font em layout.tsx) */
+  --font-heading: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-brand), ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Reset e estilos base */
+/* ---- Base ---------------------------------------------------------------- */
 html {
   scroll-behavior: smooth;
 }
@@ -20,25 +36,89 @@ body {
   font-family: var(--font-body);
   color: var(--color-foreground);
   background-color: var(--color-background);
+  font-weight: 400;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-heading);
-  font-weight: 400;
+  font-weight: 300; /* leveza elegante, típica de alto padrão */
+  line-height: 1.12;
+  letter-spacing: 0.01em;
 }
 
-/* Scrollbar minimalista */
+/* Rótulos/eyebrows em caixa alta com tracking amplo */
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+/* ---- Base de animação — scroll reveal ------------------------------------
+   A lógica (IntersectionObserver) está em src/components/Reveal.tsx.
+   Aqui ficam só os estados visuais. Anima apenas opacity/transform. */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 900ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.reveal[data-direction="left"] {
+  transform: translateX(-48px);
+}
+.reveal[data-direction="right"] {
+  transform: translateX(48px);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---- Acessibilidade: menos movimento ------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* ---- Scrollbar minimalista ----------------------------------------------- */
 ::-webkit-scrollbar {
   width: 6px;
 }
-
 ::-webkit-scrollbar-track {
   background: transparent;
 }
-
 ::-webkit-scrollbar-thumb {
-  background: var(--color-muted);
+  background: var(--color-accent);
   border-radius: 3px;
+}
+
+/* Seleção de texto na cor da marca */
+::selection {
+  background: var(--color-fendi);
+  color: var(--color-cafe);
 }

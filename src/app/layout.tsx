@@ -1,27 +1,39 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Montserrat } from "next/font/google";
+import localFont from "next/font/local";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { site } from "@/config/site";
 import "./globals.css";
 
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-  variable: "--font-heading",
-  display: "swap",
-});
-
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-  variable: "--font-body",
+/**
+ * Tipografia oficial da marca: Zalando Sans SemiExpanded (licença OFL).
+ * Auto-hospedada via next/font/local — compatível com export estático
+ * (Hostinger), sem depender do Google Fonts em runtime.
+ */
+const zalando = localFont({
+  src: [
+    {
+      path: "../fonts/ZalandoSansSemiExpanded-VariableFont_wght.ttf",
+      weight: "100 900",
+      style: "normal",
+    },
+    {
+      path: "../fonts/ZalandoSansSemiExpanded-Italic-VariableFont_wght.ttf",
+      weight: "100 900",
+      style: "italic",
+    },
+  ],
+  variable: "--font-brand",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Helo Trindade Arquitetura",
-  description:
-    "Escritório de arquitetura focado em funcionalidade, estética e bem-estar. Projetos residenciais e comerciais.",
+  metadataBase: new URL(site.url),
+  title: {
+    default: `${site.nome} — ${site.slogan}`,
+    template: `%s · ${site.nome}`,
+  },
+  description: site.descricao,
 };
 
 export default function RootLayout({
@@ -30,8 +42,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-BR">
-      <body className={`${cormorant.variable} ${montserrat.variable}`}>
+    <html lang="pt-BR" className={zalando.variable}>
+      <body>
         <Header />
         {children}
         <Footer />
