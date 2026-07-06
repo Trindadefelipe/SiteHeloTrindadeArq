@@ -1,116 +1,128 @@
 import Link from "next/link";
-import { contato } from "@/data/contato";
+import Image from "next/image";
+import { site, pendente } from "@/config/site";
 import { projetos } from "@/data/projetos";
+import { InstagramIcon } from "@/components/icons";
 
 export default function Footer() {
-  const projetosRecentes = projetos.slice(0, 4);
+  const recentes = projetos.slice(0, 4);
+  const ano = new Date().getFullYear();
+  const c = site.contato;
 
   return (
-    <footer className="bg-foreground text-white">
-      <div className="max-w-7xl mx-auto px-6 md:px-12 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
-          {/* Coluna 1 — Navegação */}
-          <div>
-            <h3 className="font-[family-name:var(--font-heading)] text-2xl tracking-wider mb-6">
-              HELO TRINDADE
-            </h3>
-            <nav className="flex flex-col gap-3">
-              <Link
-                href="/"
-                className="text-sm text-white/70 hover:text-white transition-colors tracking-wider uppercase"
-              >
-                Home
-              </Link>
-              <Link
-                href="/#sobre"
-                className="text-sm text-white/70 hover:text-white transition-colors tracking-wider uppercase"
-              >
-                Sobre
-              </Link>
-              <Link
-                href="/time"
-                className="text-sm text-white/70 hover:text-white transition-colors tracking-wider uppercase"
-              >
-                Time Helo
-              </Link>
-              <Link
-                href="/portfolio"
-                className="text-sm text-white/70 hover:text-white transition-colors tracking-wider uppercase"
-              >
-                Portfolio
-              </Link>
-              <Link
-                href="/#contato"
-                className="text-sm text-white/70 hover:text-white transition-colors tracking-wider uppercase"
-              >
-                Contato
-              </Link>
-            </nav>
-          </div>
+    <footer className="bg-surface-dark text-algodao/70">
+      <div className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-20">
+        {/* Marca */}
+        <div className="flex flex-col items-center text-center gap-5 pb-14 border-b border-algodao/10">
+          <Image
+            src={site.logos.principalClaro}
+            alt={site.nome}
+            width={297}
+            height={66}
+            className="h-9 w-auto"
+          />
+          <p className="max-w-md text-sm text-algodao/60">{site.slogan}</p>
+          <a
+            href={site.redes.instagram.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Instagram ${site.redes.instagram.handle}`}
+            className="mt-1 text-algodao/70 hover:text-algodao transition-colors"
+          >
+            <InstagramIcon className="w-5 h-5" />
+          </a>
+        </div>
 
-          {/* Coluna 2 — Projetos Recentes */}
-          <div>
-            <h4 className="font-[family-name:var(--font-heading)] text-xl tracking-wider mb-6">
-              Projetos Recentes
-            </h4>
-            <nav className="flex flex-col gap-3">
-              {projetosRecentes.map((projeto) => (
-                <Link
-                  key={projeto.id}
-                  href={`/portfolio/${projeto.id}`}
-                  className="text-sm text-white/70 hover:text-white transition-colors"
-                >
-                  {projeto.nome}
-                </Link>
+        {/* Colunas */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 pt-14">
+          {/* Menu */}
+          <nav aria-label="Rodapé — navegação">
+            <h3 className="font-[family-name:var(--font-body)] text-xs tracking-[0.2em] uppercase text-algodao/50 mb-6">Menu</h3>
+            <ul className="flex flex-col gap-3">
+              {site.nav.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className="text-sm text-algodao/70 hover:text-algodao transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
               ))}
-              <Link
-                href="/portfolio"
-                className="text-sm text-white/50 hover:text-white transition-colors mt-2 tracking-wider uppercase"
-              >
-                Ver todos →
-              </Link>
-            </nav>
+            </ul>
+          </nav>
+
+          {/* Projetos Recentes */}
+          <div>
+            <h3 className="font-[family-name:var(--font-body)] text-xs tracking-[0.2em] uppercase text-algodao/50 mb-6">Projetos Recentes</h3>
+            <ul className="flex flex-col gap-4">
+              {recentes.map((p) => (
+                <li key={p.id}>
+                  <Link
+                    href={`/portfolio/${p.id}`}
+                    className="group flex items-center gap-3"
+                  >
+                    <span className="relative h-12 w-12 flex-none overflow-hidden bg-marrom">
+                      <Image
+                        src={p.capa}
+                        alt={p.nome}
+                        fill
+                        sizes="48px"
+                        className="object-cover opacity-80 group-hover:opacity-100 transition-opacity"
+                      />
+                    </span>
+                    <span className="text-sm text-algodao/70 group-hover:text-algodao transition-colors">
+                      {p.nome}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
 
-          {/* Coluna 3 — Contato */}
+          {/* Contato */}
           <div>
-            <h4 className="font-[family-name:var(--font-heading)] text-xl tracking-wider mb-6">
-              Contato
-            </h4>
-            <div className="flex flex-col gap-3 text-sm text-white/70">
-              <p>{contato.endereco}</p>
+            <h3 className="font-[family-name:var(--font-body)] text-xs tracking-[0.2em] uppercase text-algodao/50 mb-6">Contato</h3>
+            <div className="flex flex-col gap-3 text-sm text-algodao/70">
+              <p>{c.endereco}</p>
+              {!pendente(c.telefone) && (
+                <a href={`tel:${c.telefone.replace(/\D/g, "")}`} className="hover:text-algodao transition-colors">
+                  {c.telefone}
+                </a>
+              )}
+              {!pendente(c.email) && (
+                <a href={`mailto:${c.email}`} className="hover:text-algodao transition-colors">
+                  {c.email}
+                </a>
+              )}
               <a
-                href={`tel:${contato.telefone}`}
-                className="hover:text-white transition-colors"
-              >
-                {contato.telefone}
-              </a>
-              <a
-                href={`mailto:${contato.email}`}
-                className="hover:text-white transition-colors"
-              >
-                {contato.email}
-              </a>
-              <a
-                href={contato.instagramUrl}
+                href={site.redes.instagram.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-white transition-colors"
+                className="hover:text-algodao transition-colors"
               >
-                {contato.instagram}
+                {site.redes.instagram.handle}
               </a>
+              <Link
+                href="/contato"
+                className="mt-2 inline-block text-algodao border-b border-algodao/40 pb-0.5 w-fit hover:border-algodao transition-colors"
+              >
+                Entrar em contato
+              </Link>
             </div>
           </div>
         </div>
       </div>
 
-      {/* Copyright */}
-      <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 py-6">
-          <p className="text-xs text-white/40 text-center tracking-wider">
-            Helo Trindade Arquitetura © {new Date().getFullYear()} — Todos os
-            Direitos Reservados
+      {/* Barra inferior */}
+      <div className="border-t border-algodao/10">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+          <p className="text-xs text-algodao/40 tracking-wide text-center">
+            © {ano} {site.footer.copyright} — Todos os direitos reservados
           </p>
+          {!pendente(site.footer.creditoDesenvolvimento) && (
+            <p className="text-xs text-algodao/40">{site.footer.creditoDesenvolvimento}</p>
+          )}
         </div>
       </div>
     </footer>

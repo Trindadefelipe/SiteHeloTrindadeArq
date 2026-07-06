@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import InstagramSection from "@/components/InstagramSection";
+import CookieBanner from "@/components/CookieBanner";
 import { site } from "@/config/site";
 import "./globals.css";
 
@@ -46,7 +48,9 @@ export default function RootLayout({
       <body>
         <Header />
         {children}
+        <InstagramSection />
         <Footer />
+        <CookieBanner />
       </body>
     </html>
   );
