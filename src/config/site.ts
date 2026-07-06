@@ -87,6 +87,37 @@ export const site = {
     ],
   },
 
+  // ---- Página "Sobre" (conteúdo real do manual de marca) --------------------
+  sobre: {
+    subtitulo: "Arquitetura e interiores autorais de alto padrão",
+    citacao: "Arquitetura não é apenas construir ambientes. É construir formas de viver.",
+    bio: [
+      "A Helo Trindade é um escritório autoral de arquitetura e interiores especializado em projetos residenciais de alto padrão, profundamente personalizados.",
+      "Sob a direção criativa de Helo Trindade, cada projeto nasce de uma leitura única — da rotina, da estética, da luz, da matéria e da vida que acontece ali. Unimos criação e precisão, sensibilidade e estrutura, intuição e técnica.",
+      "Não criamos para impressionar por excesso. Criamos para fazer sentido — em escolhas que permanecem além do tempo. A arquitetura em que acreditamos não grita: fala com a alma.",
+    ],
+    // Quem Somos — Missão e Valores vêm do manual; Visão ainda não está definida.
+    quemSomos: [
+      {
+        titulo: "Missão",
+        texto:
+          "Criar espaços que traduzam identidade, sensibilidade e permanência, transformando arquitetura em uma experiência profundamente pessoal.",
+      },
+      {
+        titulo: "Visão",
+        texto: P(
+          "visão da marca — sugestão: ser referência em arquitetura autoral de alto padrão, reconhecida pela profundidade estética e pelo rigor técnico"
+        ),
+      },
+      {
+        titulo: "Valores",
+        texto:
+          "Autoralidade, curadoria, precisão, sensibilidade e permanência — sofisticação silenciosa, com rigor técnico e olhar humano.",
+      },
+    ],
+    eventosTitulo: "Entrevistas, Palestras e Eventos",
+  },
+
   // ---- Navegação ------------------------------------------------------------
   // Fonte única do menu (Header e Footer leem daqui a partir da Fase 2).
   nav: [

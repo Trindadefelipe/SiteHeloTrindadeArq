@@ -1,15 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import { projetos } from "@/data/projetos";
+import { projetos, categoriaLabel } from "@/data/projetos";
 import { site } from "@/config/site";
 import Reveal from "@/components/Reveal";
-
-const categoriaLabel: Record<string, string> = {
-  casa: "Residencial",
-  apartamento: "Apartamento",
-  comercial: "Comercial",
-  interiores: "Interiores",
-};
 
 export default function ProjetosRecentes() {
   const destaque = projetos.slice(0, 6);
@@ -45,7 +38,7 @@ export default function ProjetosRecentes() {
                 <div className="absolute inset-0 bg-cafe/0 transition-colors duration-500 group-hover:bg-cafe/55" />
                 <div className="absolute inset-0 flex flex-col items-center justify-center px-4 text-center text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100">
                   <span className="mb-2 text-xs uppercase tracking-[0.2em] text-white/70">
-                    {categoriaLabel[projeto.categoria] ?? projeto.categoria}
+                    {categoriaLabel(projeto.categoria)}
                   </span>
                   <h3 className="text-2xl tracking-wide text-white md:text-3xl">
                     {projeto.nome}

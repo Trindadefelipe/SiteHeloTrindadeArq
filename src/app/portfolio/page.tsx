@@ -3,60 +3,39 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { projetos, type Projeto } from "@/data/projetos";
-
-const categorias = [
-  { label: "Todos", value: "todos" },
-  { label: "Comercial", value: "comercial" },
-  { label: "Interiores", value: "interiores" },
-] as const;
-
-function categoriaLabel(cat: Projeto["categoria"]): string {
-  const map: Record<Projeto["categoria"], string> = {
-    casa: "Casa",
-    apartamento: "Apartamento",
-    comercial: "Comercial",
-    interiores: "Interiores",
-  };
-  return map[cat];
-}
+import { projetos, categoriasFiltro, categoriaLabel } from "@/data/projetos";
+import PageHeader from "@/components/PageHeader";
+import { site } from "@/config/site";
 
 export default function PortfolioPage() {
-  const [filtroAtivo, setFiltroAtivo] = useState<string>("todos");
+  const [filtro, setFiltro] = useState<string>("todos");
 
-  const projetosFiltrados =
-    filtroAtivo === "todos"
+  const filtrados =
+    filtro === "todos"
       ? projetos
-      : projetos.filter((p) => p.categoria === filtroAtivo);
+      : projetos.filter((p) => p.categoria === filtro);
 
   return (
     <main className="min-h-screen">
-      {/* Header */}
-      <section className="pt-[140px] pb-12 px-6 md:px-12 lg:px-24">
-        <h1 className="font-[family-name:var(--font-heading)] text-4xl md:text-5xl lg:text-6xl text-foreground tracking-wide">
-          Portfolio
-        </h1>
-        <p className="mt-4 text-muted font-[family-name:var(--font-body)] text-sm md:text-base max-w-xl tracking-wide">
-          Uma seleção de projetos que refletem nosso compromisso com design, funcionalidade e bem-estar.
-        </p>
-      </section>
+      <PageHeader
+        eyebrow="Portfólio"
+        titulo="Projetos"
+        descricao="Uma seleção de projetos que refletem quem vive neles — leitura estética, sensibilidade e rigor técnico."
+      />
 
       {/* Filtros */}
-      <section className="px-6 md:px-12 lg:px-24 pb-12">
-        <div className="flex flex-wrap gap-6 md:gap-8">
-          {categorias.map((cat) => (
+      <section className="px-6 pb-10 md:px-12 lg:px-24">
+        <div className="mx-auto flex max-w-6xl flex-wrap gap-6 md:gap-8">
+          {categoriasFiltro.map((cat) => (
             <button
               key={cat.value}
-              onClick={() => setFiltroAtivo(cat.value)}
-              className={`
-                font-[family-name:var(--font-body)] text-sm tracking-widest uppercase
-                pb-1 transition-all duration-300 cursor-pointer
-                ${
-                  filtroAtivo === cat.value
-                    ? "text-foreground border-b border-foreground"
-                    : "text-muted hover:text-foreground border-b border-transparent"
-                }
-              `}
+              onClick={() => setFiltro(cat.value)}
+              aria-pressed={filtro === cat.value}
+              className={`cursor-pointer border-b pb-1 text-xs uppercase tracking-[0.2em] transition-colors duration-300 md:text-sm ${
+                filtro === cat.value
+                  ? "border-foreground text-foreground"
+                  : "border-transparent text-muted hover:text-foreground"
+              }`}
             >
               {cat.label}
             </button>
@@ -64,17 +43,19 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      {/* Grid de Projetos */}
-      <section className="px-6 md:px-12 lg:px-24 pb-24">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-          {projetosFiltrados.map((projeto) => (
+      {/* Grade */}
+      <section className="px-6 pb-24 md:px-12 md:pb-32 lg:px-24">
+        <div
+          key={filtro}
+          className="animate-fade-in mx-auto grid max-w-6xl grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8 lg:grid-cols-3"
+        >
+          {filtrados.map((projeto) => (
             <Link
               key={projeto.id}
               href={`/portfolio/${projeto.id}`}
-              className="group block transition-opacity duration-500 ease-in-out"
+              className="group block"
             >
-              {/* Card */}
-              <div className="relative aspect-square overflow-hidden">
+              <div className="relative aspect-square overflow-hidden bg-marrom">
                 <Image
                   src={projeto.capa}
                   alt={projeto.nome}
@@ -82,40 +63,24 @@ export default function PortfolioPage() {
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
-
-                {/* Overlay no hover */}
-                <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/60 transition-all duration-500 flex items-end p-6">
-                  <div className="translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
-                    <h3 className="font-[family-name:var(--font-heading)] text-xl text-white tracking-wide">
-                      {projeto.nome}
-                    </h3>
-                    <p className="text-white/70 text-xs tracking-widest uppercase mt-1 font-[family-name:var(--font-body)]">
-                      {categoriaLabel(projeto.categoria)}
-                    </p>
-                  </div>
+                <div className="absolute inset-0 flex items-end bg-cafe/0 p-6 transition-colors duration-500 group-hover:bg-cafe/45">
+                  <span className="translate-y-3 border-b border-white/50 pb-1 text-xs uppercase tracking-[0.2em] text-white opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+                    {site.labels.conhecerProjeto}
+                  </span>
                 </div>
               </div>
-
-              {/* Info abaixo do card */}
               <div className="mt-4">
-                <h3 className="font-[family-name:var(--font-heading)] text-lg text-foreground tracking-wide">
-                  {projeto.nome}
-                </h3>
-                <p className="text-muted text-xs tracking-widest uppercase mt-1 font-[family-name:var(--font-body)]">
-                  {categoriaLabel(projeto.categoria)}
-                </p>
+                <h2 className="text-lg tracking-wide">{projeto.nome}</h2>
+                <p className="eyebrow mt-1">{categoriaLabel(projeto.categoria)}</p>
               </div>
             </Link>
           ))}
         </div>
 
-        {/* Mensagem se nenhum projeto encontrado */}
-        {projetosFiltrados.length === 0 && (
-          <div className="text-center py-24">
-            <p className="text-muted font-[family-name:var(--font-body)] text-sm tracking-wide">
-              Nenhum projeto encontrado nesta categoria.
-            </p>
-          </div>
+        {filtrados.length === 0 && (
+          <p className="py-24 text-center text-sm text-muted">
+            Nenhum projeto encontrado nesta categoria.
+          </p>
         )}
       </section>
     </main>

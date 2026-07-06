@@ -80,3 +80,21 @@ export const projetos: Projeto[] = [
     descricao: "Projeto de interiores para apartamento no La Torre, com ambientes integrados e acabamentos refinados.",
   },
 ];
+
+/** Filtros de categoria do portfólio (só as categorias que existem hoje). */
+export const categoriasFiltro = [
+  { value: "todos", label: "Todos" },
+  { value: "comercial", label: "Comercial" },
+  { value: "interiores", label: "Interiores" },
+] as const;
+
+/** Rótulo legível de uma categoria — fonte única (usado na Home e no Portfólio). */
+export function categoriaLabel(cat: string): string {
+  const map: Record<string, string> = {
+    casa: "Residencial",
+    apartamento: "Apartamento",
+    comercial: "Comercial",
+    interiores: "Interiores",
+  };
+  return map[cat] ?? cat;
+}

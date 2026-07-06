@@ -1,0 +1,101 @@
+"use client";
+
+import { useState } from "react";
+import { site, pendente } from "@/config/site";
+
+type Status = "idle" | "enviando" | "ok" | "erro" | "sem-endpoint";
+
+const inputClass =
+  "w-full border-0 border-b border-border bg-transparent py-2 text-sm text-foreground outline-none transition-colors placeholder:text-muted/60 focus:border-foreground";
+const labelClass =
+  "block text-xs uppercase tracking-[0.18em] text-muted mb-2";
+
+export default function ContatoForm() {
+  const [status, setStatus] = useState<Status>("idle");
+  const endpoint = site.formulario.endpoint;
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const form = e.currentTarget;
+
+    // Sem back-end no plano estático: envio só funciona com o endpoint (Formspree)
+    if (pendente(endpoint)) {
+      setStatus("sem-endpoint");
+      return;
+    }
+
+    setStatus("enviando");
+    try {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" },
+      });
+      if (res.ok) {
+        setStatus("ok");
+        form.reset();
+      } else {
+        setStatus("erro");
+      }
+    } catch {
+      setStatus("erro");
+    }
+  }
+
+  return (
+    <form onSubmit={handleSubmit} className="space-y-6" noValidate={false}>
+      <p className="eyebrow">Enviar mensagem</p>
+
+      <div>
+        <label htmlFor="nome" className={labelClass}>
+          Nome
+        </label>
+        <input id="nome" name="nome" type="text" required autoComplete="name" className={inputClass} />
+      </div>
+
+      <div>
+        <label htmlFor="email" className={labelClass}>
+          E-mail
+        </label>
+        <input id="email" name="email" type="email" required autoComplete="email" className={inputClass} />
+      </div>
+
+      <div>
+        <label htmlFor="telefone" className={labelClass}>
+          Telefone
+        </label>
+        <input id="telefone" name="telefone" type="tel" autoComplete="tel" className={inputClass} />
+      </div>
+
+      <div>
+        <label htmlFor="mensagem" className={labelClass}>
+          Mensagem
+        </label>
+        <textarea id="mensagem" name="mensagem" required rows={4} className={`${inputClass} resize-none`} />
+      </div>
+
+      <button
+        type="submit"
+        disabled={status === "enviando"}
+        className="inline-block border border-foreground px-8 py-3 text-xs uppercase tracking-[0.2em] transition-colors duration-300 hover:bg-foreground hover:text-background disabled:opacity-50"
+      >
+        {status === "enviando" ? "Enviando…" : "Enviar"}
+      </button>
+
+      {/* Feedback */}
+      <div aria-live="polite" className="min-h-[1.25rem] text-sm">
+        {status === "ok" && (
+          <p className="text-foreground">Mensagem enviada! Retornaremos em breve. Obrigada.</p>
+        )}
+        {status === "erro" && (
+          <p className="text-foreground">Não foi possível enviar agora. Tente novamente ou use os canais ao lado.</p>
+        )}
+        {status === "sem-endpoint" && (
+          <p className="text-muted">
+            O envio automático ainda será conectado. Enquanto isso, fale conosco pelos canais ao lado.
+          </p>
+        )}
+      </div>
+    </form>
+  );
+}

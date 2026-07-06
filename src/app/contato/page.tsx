@@ -1,8 +1,121 @@
 import type { Metadata } from "next";
-import PagePlaceholder from "@/components/PagePlaceholder";
+import PageHeader from "@/components/PageHeader";
+import Reveal from "@/components/Reveal";
+import ContatoForm from "@/components/ContatoForm";
+import { site, pendente } from "@/config/site";
+import { InstagramIcon, WhatsappIcon } from "@/components/icons";
 
 export const metadata: Metadata = { title: "Contato" };
 
+const c = site.contato;
+
+const whatsappLink = pendente(c.whatsapp)
+  ? null
+  : `https://api.whatsapp.com/send?phone=${c.whatsapp}&text=${encodeURIComponent(
+      c.whatsappMensagem
+    )}`;
+
 export default function ContatoPage() {
-  return <PagePlaceholder titulo="Contato" />;
+  return (
+    <main className="min-h-screen">
+      <PageHeader
+        eyebrow="Vamos conversar"
+        titulo="Contato"
+        descricao="Conte sobre seu projeto. Será um prazer entender sua ideia e como podemos torná-la real."
+      />
+
+      <section className="px-6 pb-24 md:px-12 md:pb-32 lg:px-24">
+        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 md:grid-cols-2 md:gap-20">
+          {/* Canais e localização */}
+          <Reveal direction="left">
+            <div className="space-y-10">
+              <div>
+                <p className="eyebrow mb-4">Canais</p>
+                <ul className="space-y-3 text-sm">
+                  {!pendente(c.telefone) && (
+                    <li>
+                      <a
+                        href={`tel:${c.telefone.replace(/\D/g, "")}`}
+                        className="transition-colors hover:text-muted"
+                      >
+                        {c.telefone}
+                      </a>
+                    </li>
+                  )}
+                  {!pendente(c.email) && (
+                    <li>
+                      <a
+                        href={`mailto:${c.email}`}
+                        className="transition-colors hover:text-muted"
+                      >
+                        {c.email}
+                      </a>
+                    </li>
+                  )}
+                  <li>
+                    <a
+                      href={site.redes.instagram.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 transition-colors hover:text-muted"
+                    >
+                      <InstagramIcon className="h-4 w-4" />
+                      {site.redes.instagram.handle}
+                    </a>
+                  </li>
+                </ul>
+
+                {whatsappLink && (
+                  <a
+                    href={whatsappLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-6 inline-flex items-center gap-2 bg-foreground px-6 py-3 text-xs uppercase tracking-[0.2em] text-background transition-opacity hover:opacity-90"
+                  >
+                    <WhatsappIcon className="h-4 w-4" />
+                    WhatsApp
+                  </a>
+                )}
+              </div>
+
+              <div>
+                <p className="eyebrow mb-4">Localização</p>
+                <p className="text-sm leading-relaxed text-muted">{c.endereco}</p>
+                {!pendente(c.mapsUrl) && (
+                  <a
+                    href={c.mapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-3 inline-block border-b border-foreground pb-1 text-xs uppercase tracking-[0.2em] transition-colors hover:text-muted"
+                  >
+                    Como chegar →
+                  </a>
+                )}
+                {!pendente(c.mapsEmbed) ? (
+                  <div className="mt-6 aspect-video w-full overflow-hidden">
+                    <iframe
+                      src={c.mapsEmbed}
+                      title="Localização do escritório"
+                      className="h-full w-full border-0"
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                    />
+                  </div>
+                ) : (
+                  <div className="mt-6 flex aspect-video w-full items-center justify-center bg-fendi/20 text-xs uppercase tracking-[0.18em] text-muted">
+                    Mapa em breve
+                  </div>
+                )}
+              </div>
+            </div>
+          </Reveal>
+
+          {/* Formulário */}
+          <Reveal direction="right">
+            <ContatoForm />
+          </Reveal>
+        </div>
+      </section>
+    </main>
+  );
 }
