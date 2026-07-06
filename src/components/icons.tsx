@@ -27,3 +27,35 @@ export function WhatsappIcon({ className }: IconProps) {
     </svg>
   );
 }
+
+/* ---- Ícones dos pilares (traço fino) ------------------------------------- */
+
+export function FuncionalidadeIcon({ className }: IconProps) {
+  // planta / grelha — funcionalidade e organização do espaço
+  return (
+    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth={1} className={className} aria-hidden="true">
+      <rect x="7" y="7" width="34" height="34" />
+      <path d="M7 20h34M20 20v21M20 20V7" />
+    </svg>
+  );
+}
+
+export function EsteticaIcon({ className }: IconProps) {
+  // losango — proporção e composição
+  return (
+    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth={1} className={className} aria-hidden="true">
+      <path d="M24 6 42 24 24 42 6 24z" />
+      <path d="M15 24h18M24 15v18" opacity="0.5" />
+    </svg>
+  );
+}
+
+export function BemEstarIcon({ className }: IconProps) {
+  // folha — acolhimento e bem-estar
+  return (
+    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" strokeWidth={1} className={className} aria-hidden="true">
+      <path d="M40 8C18 8 8 20 8 40 30 40 40 28 40 8z" />
+      <path d="M8 40C16 30 26 20 34 15" />
+    </svg>
+  );
+}

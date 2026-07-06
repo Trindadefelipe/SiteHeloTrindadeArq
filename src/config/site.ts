@@ -70,6 +70,23 @@ export const site = {
     curtoClaro: "/images/logo/logo-curto-claro.png", // wordmark curto "TRINDADE"
   },
 
+  // ---- Rótulos reutilizáveis (CTAs) -----------------------------------------
+  labels: {
+    conhecerProjeto: "Conhecer projeto",
+    maisProjetos: "Mais projetos",
+    saibaMais: "Saiba mais",
+    verPortfolio: "Ver portfólio completo",
+  },
+
+  // ---- Resumo "Sobre" na Home -----------------------------------------------
+  sobreResumo: {
+    titulo: "Sobre",
+    paragrafos: [
+      "A Helo Trindade é um escritório autoral de arquitetura e interiores que une direção criativa, sofisticação silenciosa e excelência técnica.",
+      "Criamos projetos residenciais de alto padrão, profundamente personalizados — cada espaço nasce de uma leitura única da rotina, da luz e da forma de viver.",
+    ],
+  },
+
   // ---- Navegação ------------------------------------------------------------
   // Fonte única do menu (Header e Footer leem daqui a partir da Fase 2).
   nav: [

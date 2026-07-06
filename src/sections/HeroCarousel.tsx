@@ -31,11 +31,27 @@ export default function HeroCarousel() {
     return () => clearInterval(timer);
   }, [isPaused, next]);
 
+  // carrega apenas o slide atual (e o próximo, para transição suave),
+  // além dos já vistos — evita baixar as 7 imagens de uma vez.
+  const [loaded, setLoaded] = useState<Set<number>>(() => new Set([0, 1]));
+  useEffect(() => {
+    const nextIndex = (current + 1) % slides.length;
+    setLoaded((prevSet) => {
+      if (prevSet.has(current) && prevSet.has(nextIndex)) return prevSet;
+      const s = new Set(prevSet);
+      s.add(current);
+      s.add(nextIndex);
+      return s;
+    });
+  }, [current]);
+
   return (
     <section
       className="relative h-screen w-full overflow-hidden"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
+      aria-roledescription="carrossel"
+      aria-label="Projetos em destaque"
     >
       {/* Slides */}
       {slides.map((slide, index) => (
@@ -44,26 +60,28 @@ export default function HeroCarousel() {
           className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
             index === current ? "opacity-100" : "opacity-0"
           }`}
+          aria-hidden={index !== current}
         >
-          <Image
-            src={slide.image}
-            alt={`Projeto Helo Trindade ${index + 1}`}
-            fill
-            className="object-cover"
-            priority={index === 0}
-            sizes="100vw"
-          />
-
-          {/* Overlay escuro */}
-          <div className="absolute inset-0 bg-black/30" />
+          {loaded.has(index) && (
+            <Image
+              src={slide.image}
+              alt={`Projeto Helo Trindade ${index + 1}`}
+              fill
+              className="object-cover"
+              priority={index === 0}
+              sizes="100vw"
+            />
+          )}
+          {/* Overlay para leitura */}
+          <div className="absolute inset-0 bg-cafe/30" />
         </div>
       ))}
 
-      {/* Setas de navegacao */}
+      {/* Seta anterior */}
       <button
         onClick={prev}
         aria-label="Slide anterior"
-        className="absolute left-6 top-1/2 z-20 -translate-y-1/2 text-white/50 hover:text-white transition-colors duration-300 cursor-pointer"
+        className="absolute left-6 top-1/2 z-20 -translate-y-1/2 cursor-pointer text-white/50 transition-colors duration-300 hover:text-white"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -71,16 +89,17 @@ export default function HeroCarousel() {
           viewBox="0 0 24 24"
           strokeWidth={1}
           stroke="currentColor"
-          className="w-8 h-8 md:w-10 md:h-10"
+          className="h-8 w-8 md:h-10 md:w-10"
         >
           <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
         </svg>
       </button>
 
+      {/* Seta próximo */}
       <button
         onClick={next}
-        aria-label="Proximo slide"
-        className="absolute right-6 top-1/2 z-20 -translate-y-1/2 text-white/50 hover:text-white transition-colors duration-300 cursor-pointer"
+        aria-label="Próximo slide"
+        className="absolute right-6 top-1/2 z-20 -translate-y-1/2 cursor-pointer text-white/50 transition-colors duration-300 hover:text-white"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -88,23 +107,22 @@ export default function HeroCarousel() {
           viewBox="0 0 24 24"
           strokeWidth={1}
           stroke="currentColor"
-          className="w-8 h-8 md:w-10 md:h-10"
+          className="h-8 w-8 md:h-10 md:w-10"
         >
           <path strokeLinecap="round" strokeLinejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
         </svg>
       </button>
 
-      {/* Indicadores (dots) */}
+      {/* Indicadores */}
       <div className="absolute bottom-8 left-1/2 z-20 flex -translate-x-1/2 gap-3">
         {slides.map((_, index) => (
           <button
             key={index}
             onClick={() => setCurrent(index)}
             aria-label={`Ir para slide ${index + 1}`}
-            className={`h-2 rounded-full transition-all duration-500 cursor-pointer ${
-              index === current
-                ? "w-8 bg-white"
-                : "w-2 bg-white/40 hover:bg-white/70"
+            aria-current={index === current}
+            className={`h-2 cursor-pointer rounded-full transition-all duration-500 ${
+              index === current ? "w-8 bg-white" : "w-2 bg-white/40 hover:bg-white/70"
             }`}
           />
         ))}
