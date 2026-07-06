@@ -105,6 +105,8 @@ export default function Header() {
       {/* Menu mobile em tela cheia (irmão do header: cobre a viewport,
           não fica preso ao containing block do backdrop-blur) */}
       <div
+        inert={!menuOpen}
+        aria-hidden={!menuOpen}
         className={`fixed inset-0 bg-background z-40 flex flex-col items-center justify-center gap-8 transition-all duration-500 md:hidden ${
           menuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}

@@ -86,6 +86,15 @@ h6 {
   transform: none;
 }
 
+/* Sem JavaScript: revela o conteúdo (não deixa nada invisível se o
+   IntersectionObserver não rodar) */
+@media (scripting: none) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* ---- Acessibilidade: menos movimento ------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
   html {
