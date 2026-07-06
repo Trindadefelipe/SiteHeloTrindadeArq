@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { site } from "@/config/site";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -44,14 +45,14 @@ export default function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-20">
-        {/* Logo */}
-        <Link href="/" className="z-50">
+        {/* Logo — wordmark oficial (claro sobre o hero, escuro ao rolar) */}
+        <Link href="/" className="z-50" aria-label={`${site.nome} — início`}>
           <Image
-            src={scrolled || menuOpen ? "/images/logo/logo-preta.png" : "/images/logo/logo-branca.png"}
-            alt="Helo Trindade Arquitetura"
-            width={60}
-            height={60}
-            className="w-12 h-12 md:w-14 md:h-14 transition-opacity duration-500"
+            src={scrolled || menuOpen ? site.logos.principalEscuro : site.logos.principalClaro}
+            alt={site.nome}
+            width={297}
+            height={66}
+            className="h-7 md:h-8 w-auto transition-opacity duration-500"
             priority
           />
         </Link>

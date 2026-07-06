@@ -55,6 +55,21 @@ export const site = {
     "Espaços precisam fazer sentido antes de impressionar.",
   ],
 
+  // ---- Logos (oficiais, extraídas de visual_HeloTrindade) -------------------
+  // Wordmark principal "HeloTRINDADE · ARQUITETURA" e monograma "H.",
+  // cada um nas 4 cores da marca. Use a variante clara sobre fundos escuros
+  // e a escura sobre fundos claros.
+  logos: {
+    principalClaro: "/images/logo/logo-principal-claro.png", // Algodão (fundo escuro)
+    principalEscuro: "/images/logo/logo-principal-escuro.png", // Café (fundo claro)
+    principalFendi: "/images/logo/logo-principal-fendi.png",
+    principalMarrom: "/images/logo/logo-principal-marrom.png",
+    monogramaClaro: "/images/logo/monograma-claro.png",
+    monogramaEscuro: "/images/logo/monograma-escuro.png",
+    monogramaFendi: "/images/logo/monograma-fendi.png",
+    curtoClaro: "/images/logo/logo-curto-claro.png", // wordmark curto "TRINDADE"
+  },
+
   // ---- Navegação ------------------------------------------------------------
   // Fonte única do menu (Header e Footer leem daqui a partir da Fase 2).
   nav: [
