@@ -62,7 +62,7 @@ export default function HeroCarousel() {
           }`}
           aria-hidden={index !== current}
         >
-          {loaded.has(index) && (
+          {(loaded.has(index) || index === current) && (
             <Image
               src={slide.image}
               alt={`Projeto Helo Trindade ${index + 1}`}

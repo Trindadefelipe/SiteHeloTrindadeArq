@@ -32,7 +32,9 @@ export default function Header() {
   }, [pathname]);
 
   const isActive = (href: string) =>
-    href === "/" ? pathname === "/" : pathname.startsWith(href);
+    href === "/"
+      ? pathname === "/"
+      : pathname === href || pathname.startsWith(href + "/");
 
   // páginas com hero escuro no topo (home e página de projeto) começam
   // com o header transparente; as demais começam sólidas (fundo claro).

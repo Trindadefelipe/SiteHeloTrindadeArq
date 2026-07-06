@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { site, pendente } from "@/config/site";
+import { pendente } from "@/config/site";
 
 type Status = "idle" | "enviando" | "ok" | "erro" | "sem-endpoint";
 
@@ -10,9 +10,8 @@ const inputClass =
 const labelClass =
   "block text-xs uppercase tracking-[0.18em] text-muted mb-2";
 
-export default function ContatoForm() {
+export default function ContatoForm({ endpoint }: { endpoint: string }) {
   const [status, setStatus] = useState<Status>("idle");
-  const endpoint = site.formulario.endpoint;
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();

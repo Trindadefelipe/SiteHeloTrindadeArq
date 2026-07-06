@@ -112,7 +112,7 @@ export default function ContatoPage() {
 
           {/* Formulário */}
           <Reveal direction="right">
-            <ContatoForm />
+            <ContatoForm endpoint={site.formulario.endpoint} />
           </Reveal>
         </div>
       </section>

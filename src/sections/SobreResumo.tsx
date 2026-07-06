@@ -5,7 +5,7 @@ import BrandPlaceholder from "@/components/BrandPlaceholder";
 
 export default function SobreResumo() {
   return (
-    <section id="sobre" className="bg-background px-6 py-24 md:py-32 lg:py-40">
+    <section className="bg-background px-6 py-24 md:py-32 lg:py-40">
       <div className="mx-auto max-w-6xl">
         <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2 md:gap-16 lg:gap-24">
           {/* Retrato da Helo — [PREENCHER] (placeholder de marca) */}

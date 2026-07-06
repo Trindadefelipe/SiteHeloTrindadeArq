@@ -1,21 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
-import { projetos } from "@/data/projetos";
+import { projetos, categoriaLabel } from "@/data/projetos";
 
 export function generateStaticParams() {
   return projetos.map((projeto) => ({
     id: projeto.id,
   }));
-}
-
-function categoriaLabel(cat: string): string {
-  const map: Record<string, string> = {
-    casa: "Casa",
-    apartamento: "Apartamento",
-    comercial: "Comercial",
-    interiores: "Interiores",
-  };
-  return map[cat] || cat;
 }
 
 export default async function ProjetoPage({
