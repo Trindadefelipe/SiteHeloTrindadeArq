@@ -13,7 +13,7 @@ export default function InstagramSection() {
     <section className="py-20 md:py-28 px-6 md:px-12 bg-background">
       <div className="max-w-7xl mx-auto">
         <Reveal className="text-center mb-12">
-          <p className="eyebrow mb-3">Nos acompanhe</p>
+          <p className="eyebrow mb-3">Instagram</p>
           <h2 className="text-3xl md:text-4xl mb-5">Nos Acompanhe no Instagram</h2>
           <a
             href={site.redes.instagram.url}

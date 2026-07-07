@@ -139,7 +139,7 @@ export const site = {
     whatsapp: P("número WhatsApp com DDI+DDD, ex.: 5543999999999"),
     // Mensagem pré-preenchida do WhatsApp (link api.whatsapp.com)
     whatsappMensagem:
-      "Olá! Vim pelo site e gostaria de conversar sobre um projeto de arquitetura.",
+      "Olá, vim pelo site e gostaria de conversar sobre um projeto de arquitetura.",
     // Link "Como Chegar" (Google Maps)
     mapsUrl: P("link do Google Maps do escritório (Como Chegar)"),
     // Embed do mapa (iframe src) — opcional

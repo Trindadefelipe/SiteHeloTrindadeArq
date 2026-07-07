@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { pendente } from "@/config/site";
 
 type Status = "idle" | "enviando" | "ok" | "erro" | "sem-endpoint";
 
@@ -10,15 +9,16 @@ const inputClass =
 const labelClass =
   "block text-xs uppercase tracking-[0.18em] text-muted mb-2";
 
-export default function ContatoForm({ endpoint }: { endpoint: string }) {
+export default function ContatoForm({ endpoint }: { endpoint: string | null }) {
   const [status, setStatus] = useState<Status>("idle");
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
 
-    // Sem back-end no plano estático: envio só funciona com o endpoint (Formspree)
-    if (pendente(endpoint)) {
+    // Sem back-end no plano estático: envio só funciona com o endpoint (Formspree).
+    // `endpoint` chega null enquanto estiver [PREENCHER] (fica fora do HTML).
+    if (!endpoint) {
       setStatus("sem-endpoint");
       return;
     }
@@ -84,7 +84,7 @@ export default function ContatoForm({ endpoint }: { endpoint: string }) {
       {/* Feedback */}
       <div aria-live="polite" className="min-h-[1.25rem] text-sm">
         {status === "ok" && (
-          <p className="text-foreground">Mensagem enviada! Retornaremos em breve. Obrigada.</p>
+          <p className="text-foreground">Mensagem enviada. Retornaremos em breve — obrigada.</p>
         )}
         {status === "erro" && (
           <p className="text-foreground">Não foi possível enviar agora. Tente novamente ou use os canais ao lado.</p>

@@ -23,7 +23,7 @@ export const projetos: Projeto[] = [
     capa: "/images/projetos/loja-vera-guirro/1.jpg",
     destaque: "/images/projetos/loja-vera-guirro/2.jpg",
     galeria: gerarGaleria("loja-vera-guirro", 11),
-    descricao: "Projeto comercial para loja com design sofisticado e identidade visual integrada ao espaço.",
+    descricao: "Um espaço comercial concebido como extensão da marca — onde a experiência de compra nasce da atmosfera, da matéria e do detalhe.",
   },
   {
     id: "clinica-jr",
@@ -32,7 +32,7 @@ export const projetos: Projeto[] = [
     capa: "/images/projetos/clinica-jr/1.jpg",
     destaque: "/images/projetos/clinica-jr/2.jpg",
     galeria: gerarGaleria("clinica-jr", 20),
-    descricao: "Clínica ginecológica com ambiente acolhedor e funcional, priorizando o conforto dos pacientes.",
+    descricao: "Uma clínica pensada para acolher. O rigor do ambiente de saúde encontra a serenidade — luz suave, materialidade calorosa e a sensação de cuidado desde a entrada.",
   },
   {
     id: "clinica-pm",
@@ -41,7 +41,7 @@ export const projetos: Projeto[] = [
     capa: "/images/projetos/clinica-pm/1.jpg",
     destaque: "/images/projetos/clinica-pm/2.jpg",
     galeria: gerarGaleria("clinica-pm", 26),
-    descricao: "Projeto de clínica com foco em funcionalidade e estética contemporânea.",
+    descricao: "Um ambiente clínico onde funcionalidade e sofisticação silenciosa caminham juntas — cada decisão a serviço de quem recebe e de quem é recebido.",
   },
   {
     id: "escritorio-ht",
@@ -50,7 +50,7 @@ export const projetos: Projeto[] = [
     capa: "/images/projetos/escritorio-ht/1.jpg",
     destaque: "/images/projetos/escritorio-ht/2.jpg",
     galeria: gerarGaleria("escritorio-ht", 9),
-    descricao: "Escritório da Helo Trindade Arquitetura, projetado para refletir a identidade do próprio escritório.",
+    descricao: "O escritório da Helo Trindade, projetado como manifesto da própria marca: autoralidade, precisão e uma estética que fala baixo. O lugar onde os projetos nascem.",
   },
   {
     id: "gt-engenharia",
@@ -59,7 +59,7 @@ export const projetos: Projeto[] = [
     capa: "/images/projetos/gt-engenharia/1.jpg",
     destaque: "/images/projetos/gt-engenharia/2.jpg",
     galeria: gerarGaleria("gt-engenharia", 13),
-    descricao: "Projeto corporativo para escritório de engenharia com design profissional e moderno.",
+    descricao: "Um ambiente corporativo de presença sóbria e contemporânea — estrutura e estética a serviço de um espaço de trabalho que comunica seriedade sem rigidez.",
   },
   {
     id: "epic",
@@ -68,7 +68,7 @@ export const projetos: Projeto[] = [
     capa: "/images/projetos/epic/1.jpg",
     destaque: "/images/projetos/epic/2.jpg",
     galeria: gerarGaleria("epic", 9),
-    descricao: "Projeto de interiores para apartamento no edifício EPIC, com design contemporâneo e elegante.",
+    descricao: "Interiores para viver com intenção. No EPIC, ambientes integrados e curadoria de materiais traduzem quem habita o espaço.",
   },
   {
     id: "la-torre",
@@ -77,7 +77,7 @@ export const projetos: Projeto[] = [
     capa: "/images/projetos/la-torre/1.jpg",
     destaque: "/images/projetos/la-torre/2.jpg",
     galeria: gerarGaleria("la-torre", 30),
-    descricao: "Projeto de interiores para apartamento no La Torre, com ambientes integrados e acabamentos refinados.",
+    descricao: "No La Torre, cada ambiente parte da rotina de quem vive ali. Integração, luz e acabamentos refinados compõem uma atmosfera de permanência.",
   },
 ];
 

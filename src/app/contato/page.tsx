@@ -21,7 +21,7 @@ export default function ContatoPage() {
       <PageHeader
         eyebrow="Vamos conversar"
         titulo="Contato"
-        descricao="Conte sobre seu projeto. Será um prazer entender sua ideia e como podemos torná-la real."
+        descricao="Conte sobre o seu projeto. Toda boa arquitetura começa por uma escuta atenta — do seu tempo, do seu espaço e da forma como você quer viver."
       />
 
       <section className="px-6 pb-24 md:px-12 md:pb-32 lg:px-24">
@@ -112,7 +112,9 @@ export default function ContatoPage() {
 
           {/* Formulário */}
           <Reveal direction="right">
-            <ContatoForm endpoint={site.formulario.endpoint} />
+            <ContatoForm
+              endpoint={pendente(site.formulario.endpoint) ? null : site.formulario.endpoint}
+            />
           </Reveal>
         </div>
       </section>
