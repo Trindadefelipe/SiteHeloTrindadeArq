@@ -60,7 +60,7 @@ export default function PortfolioPage() {
                   src={projeto.capa}
                   alt={projeto.nome}
                   fill
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
                 <div className="absolute inset-0 flex items-end bg-cafe/0 p-6 transition-colors duration-500 group-hover:bg-cafe/45">

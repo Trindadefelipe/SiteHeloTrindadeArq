@@ -118,7 +118,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className={`font-[family-name:var(--font-heading)] text-3xl tracking-wide transition-colors hover:text-muted ${
+              className={`font-[family-name:var(--font-heading)] text-3xl tracking-wide transition-colors duration-300 hover:text-muted ${
                 isActive(link.href) ? "text-muted" : "text-foreground"
               }`}
             >

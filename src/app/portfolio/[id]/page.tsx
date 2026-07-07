@@ -159,7 +159,7 @@ export default async function ProjetoPage({
                           src={p.capa}
                           alt={p.nome}
                           fill
-                          className="object-cover transition-transform duration-700 group-hover:scale-105"
+                          className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                           sizes="(max-width: 640px) 100vw, 50vw"
                         />
                         <div className="absolute inset-0 bg-cafe/0 transition-colors duration-500 group-hover:bg-cafe/40" />

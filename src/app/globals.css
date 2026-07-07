@@ -30,6 +30,12 @@
 /* ---- Base ---------------------------------------------------------------- */
 html {
   scroll-behavior: smooth;
+  /* impede scroll horizontal causado pelo estado pré-revelação dos slide-ins
+     (Reveal direcionais entram deslizando de fora da viewport).
+     `clip` — e não `hidden` — não estabelece um contêiner de rolagem
+     (scrollport), evitando os efeitos colaterais do `hidden` no root
+     (ancoragem de rolagem e clipping de `position: sticky` descendentes). */
+  overflow-x: clip;
 }
 
 body {
@@ -38,6 +44,7 @@ body {
   background-color: var(--color-background);
   font-weight: 400;
   line-height: 1.65;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -62,6 +69,25 @@ h6 {
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--color-muted);
+}
+
+/* ---- Foco visível por teclado (a11y) -------------------------------------
+   O Preflight do Tailwind zera outlines; este é o único ponto que restaura
+   um anel de foco consistente em TODOS os interativos. `currentColor` faz o
+   anel herdar a cor do texto — que já é escolhida para contrastar com o
+   fundo (branco sobre hero/rodapé escuros, café sobre o Algodão claro).
+   Só aparece na navegação por teclado (:focus-visible), não no clique.
+   A especificidade (elemento + pseudo-classe) vence o `outline-none` que o
+   formulário aplica nos campos. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
 }
 
 /* ---- Base de animação — scroll reveal ------------------------------------
