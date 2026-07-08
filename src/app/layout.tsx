@@ -29,13 +29,51 @@ const zalando = localFont({
   display: "swap",
 });
 
+const tituloPadrao = `${site.nome} — ${site.slogan}`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.nome} — ${site.slogan}`,
+    default: tituloPadrao,
     template: `%s · ${site.nome}`,
   },
   description: site.descricao,
+  keywords: [
+    "arquitetura",
+    "arquitetura de interiores",
+    "arquitetura autoral",
+    "alto padrão",
+    "projetos residenciais",
+    "design de interiores",
+    "Londrina",
+    site.nome,
+  ],
+  authors: [{ name: site.nome }],
+  creator: site.nome,
+  robots: { index: true, follow: true },
+  openGraph: {
+    // Sem `url` fixo aqui: seria herdado pelas páginas internas apontando sempre
+    // para a home. As páginas de projeto definem o próprio og:url.
+    type: "website",
+    locale: "pt_BR",
+    siteName: site.nome,
+    title: tituloPadrao,
+    description: site.descricao,
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: tituloPadrao,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: tituloPadrao,
+    description: site.descricao,
+    images: ["/og-image.jpg"],
+  },
 };
 
 export default function RootLayout({

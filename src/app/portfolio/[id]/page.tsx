@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { projetos, categoriaLabel } from "@/data/projetos";
+import { site } from "@/config/site";
 import Reveal from "@/components/Reveal";
 import GaleriaProjeto from "@/components/GaleriaProjeto";
 
@@ -17,7 +18,25 @@ export async function generateMetadata({
   const { id } = await params;
   const projeto = projetos.find((p) => p.id === id);
   if (!projeto) return { title: "Projeto" };
-  return { title: projeto.nome, description: projeto.descricao };
+  return {
+    title: projeto.nome,
+    description: projeto.descricao,
+    openGraph: {
+      type: "article",
+      locale: "pt_BR",
+      siteName: site.nome,
+      url: `/portfolio/${projeto.id}/`,
+      title: `${projeto.nome} — ${categoriaLabel(projeto.categoria)}`,
+      description: projeto.descricao,
+      images: [{ url: projeto.destaque, alt: projeto.nome }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${projeto.nome} — ${categoriaLabel(projeto.categoria)}`,
+      description: projeto.descricao,
+      images: [projeto.destaque],
+    },
+  };
 }
 
 export default async function ProjetoPage({

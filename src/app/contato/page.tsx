@@ -5,7 +5,11 @@ import ContatoForm from "@/components/ContatoForm";
 import { site, pendente } from "@/config/site";
 import { InstagramIcon, WhatsappIcon } from "@/components/icons";
 
-export const metadata: Metadata = { title: "Contato" };
+export const metadata: Metadata = {
+  title: "Contato",
+  description:
+    "Fale com a Helo Trindade Arquitetura e conte sobre o seu projeto de arquitetura e interiores de alto padrão.",
+};
 
 const c = site.contato;
 

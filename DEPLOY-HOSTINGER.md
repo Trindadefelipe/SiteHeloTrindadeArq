@@ -1,0 +1,98 @@
+# Guia de Deploy — Hostinger (site estático)
+
+O site é gerado como **HTML/CSS/JS estático** (Next.js `output: "export"`). Não
+precisa de Node no servidor: basta subir arquivos para a hospedagem compartilhada
+da Hostinger.
+
+---
+
+## 1. Pré-requisitos (na máquina, uma vez)
+
+- **Node.js 18+** e **npm** instalados.
+- Dependências do projeto: na raiz do projeto, rode `npm install`.
+
+## 2. Antes de publicar: preencher as pendências
+
+Abra **[ENTREGA-PENDENCIAS.md](ENTREGA-PENDENCIAS.md)** e preencha os itens
+`[PREENCHER]` (telefone, e-mail, WhatsApp, endpoint do formulário, etc.). Quase
+tudo fica no arquivo único **`src/config/site.ts`**. Blocos ainda pendentes ficam
+automaticamente ocultos no site — não aparecem quebrados para o visitante.
+
+## 3. Gerar o site
+
+Na raiz do projeto:
+
+```bash
+npm run build
+```
+
+Isso cria/atualiza a pasta **`out/`** com o site completo (HTML de cada página,
+CSS, JS, imagens, `sitemap.xml`, `robots.txt`, `og-image.jpg`, favicon).
+
+> Windows: se aparecer `EBUSY` ao limpar a pasta `out`, feche programas que possam
+> estar lendo a pasta (antivírus/indexador/preview) e rode o build de novo.
+
+## 4. Subir para a Hostinger
+
+O destino é a pasta **`public_html`** do seu domínio. Suba **o conteúdo de dentro
+de `out/`** (e não a pasta `out` em si) — ou seja, o `index.html` precisa ficar na
+raiz de `public_html`.
+
+### Opção A — hPanel › Gerenciador de Arquivos (mais simples)
+1. Entre no **hPanel › Sites › Gerenciador de Arquivos** e abra `public_html`.
+2. Apague os arquivos padrão da Hostinger (ex.: `default.php`, `index.html` de
+   exemplo), se houver.
+3. Na sua máquina, **compacte o conteúdo de `out/` em um `.zip`** (selecione os
+   arquivos de dentro de `out`, não a pasta).
+4. **Upload** do `.zip` para `public_html` e use **Extrair** (Extract) ali mesmo.
+5. Apague o `.zip` depois de extrair.
+
+### Opção B — FTP (bom para reenvios grandes/parciais)
+1. No hPanel › **Arquivos › Contas FTP**, crie/veja as credenciais.
+2. Conecte com **FileZilla** (host, usuário, senha, porta 21).
+3. Arraste **todo o conteúdo de `out/`** para `public_html`.
+
+## 5. Domínio, HTTPS e ajustes finais
+
+- **Domínio:** aponte o domínio para a hospedagem (se comprou o domínio na própria
+  Hostinger, já vem apontado). Confirme o domínio final em `src/config/site.ts`
+  (`site.url`) **antes do build** — ele alimenta `sitemap.xml`, `robots.txt` e as
+  tags OpenGraph.
+- **SSL/HTTPS:** hPanel › **Segurança › SSL** — ative o certificado grátis e, em
+  seguida, **force HTTPS** (redirecionar http→https).
+- **Página 404:** o build já gera `404.html`. Para o Apache da Hostinger usá-la,
+  crie um arquivo **`.htaccess`** em `public_html` com:
+  ```apache
+  ErrorDocument 404 /404.html
+  ```
+  As URLs internas já terminam em barra (`/sobre/`), então funcionam sem regras de
+  rewrite.
+
+## 6. Conferir depois de publicar
+
+- Abra o domínio e navegue por: Home, Sobre, Equipe, Portfólio (com filtros
+  Arquitetônico/Comercial/Interiores), uma página de projeto, Contato.
+- Teste em celular (menu, formulário, WhatsApp).
+- `https://SEU-DOMINIO/sitemap.xml` e `/robots.txt` devem abrir.
+- Cole a URL no **compartilhamento** do WhatsApp/Instagram/Facebook para ver o card
+  (og:image). Se um card antigo aparecer, use o depurador do
+  [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) para
+  forçar releitura.
+
+## 7. Atualizações futuras
+
+Toda mudança de conteúdo/foto: edite → `npm run build` → suba o novo conteúdo de
+`out/` (pode substituir tudo). Os nomes de arquivos de CSS/JS têm hash, então o
+navegador do visitante não fica com versão velha em cache.
+
+---
+
+### Referência rápida
+| Item | Onde |
+|---|---|
+| Textos, contatos, redes, formulário | `src/config/site.ts` |
+| Projetos do portfólio | `src/data/projetos.ts` + `public/images/projetos/<slug>/` |
+| Equipe | `src/data/equipe.ts` + `public/images/equipe/` |
+| Imagem de compartilhamento | `public/og-image.jpg` |
+| Favicon | `src/app/icon.png` |
+| Domínio (SEO/OG/sitemap) | `src/config/site.ts` → `site.url` |

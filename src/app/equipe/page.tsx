@@ -6,7 +6,11 @@ import BrandPlaceholder from "@/components/BrandPlaceholder";
 import { equipe } from "@/data/equipe";
 import { pendente } from "@/config/site";
 
-export const metadata: Metadata = { title: "Equipe" };
+export const metadata: Metadata = {
+  title: "Equipe",
+  description:
+    "Direção criativa e rigor técnico: conheça quem assina os projetos da Helo Trindade Arquitetura.",
+};
 
 export default function EquipePage() {
   return (
