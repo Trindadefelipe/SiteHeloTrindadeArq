@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import Image from "next/image";
 
 const slides = [
@@ -16,6 +16,10 @@ const slides = [
 export default function HeroCarousel() {
   const [current, setCurrent] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
+  const [isInView, setIsInView] = useState(true);
+  const [isPageVisible, setIsPageVisible] = useState(true);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const previousSlideRef = useRef(0);
 
   const next = useCallback(() => {
     setCurrent((prev) => (prev + 1) % slides.length);
@@ -26,27 +30,45 @@ export default function HeroCarousel() {
   }, []);
 
   useEffect(() => {
-    if (isPaused) return;
+    if (isPaused || !isInView || !isPageVisible) return;
     const timer = setInterval(next, 5000);
     return () => clearInterval(timer);
-  }, [isPaused, next]);
+  }, [isPaused, isInView, isPageVisible, next]);
 
-  // carrega apenas o slide atual (e o próximo, para transição suave),
-  // além dos já vistos — evita baixar as 7 imagens de uma vez.
+  // Evita trocar e preparar slides enquanto o hero nao esta visivel.
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsInView(entry.isIntersecting),
+      { threshold: 0.01 }
+    );
+    observer.observe(section);
+
+    const onVisibilityChange = () =>
+      setIsPageVisible(document.visibilityState === "visible");
+    onVisibilityChange();
+    document.addEventListener("visibilitychange", onVisibilityChange);
+
+    return () => {
+      observer.disconnect();
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+    };
+  }, []);
+
+  // Mantem apenas o anterior, o atual e o proximo para preservar o crossfade
+  // sem acumular as sete fotos decodificadas na memoria.
   const [loaded, setLoaded] = useState<Set<number>>(() => new Set([0, 1]));
   useEffect(() => {
     const nextIndex = (current + 1) % slides.length;
-    setLoaded((prevSet) => {
-      if (prevSet.has(current) && prevSet.has(nextIndex)) return prevSet;
-      const s = new Set(prevSet);
-      s.add(current);
-      s.add(nextIndex);
-      return s;
-    });
+    setLoaded(new Set([previousSlideRef.current, current, nextIndex]));
+    previousSlideRef.current = current;
   }, [current]);
 
   return (
     <section
+      ref={sectionRef}
       className="relative h-screen w-full overflow-hidden"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}

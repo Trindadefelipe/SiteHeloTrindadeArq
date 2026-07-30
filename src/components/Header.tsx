@@ -12,10 +12,20 @@ export default function Header() {
   const pathname = usePathname();
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 50);
+    let frame = 0;
+    const update = () => {
+      setScrolled(window.scrollY > 50);
+      frame = 0;
+    };
+    const onScroll = () => {
+      if (!frame) frame = window.requestAnimationFrame(update);
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
   }, []);
 
   // trava o scroll do corpo com o menu mobile aberto
@@ -45,10 +55,8 @@ export default function Header() {
   return (
     <>
     <header
-      className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
-        solid
-          ? "bg-background/95 backdrop-blur-sm border-b border-border"
-          : "bg-transparent"
+      className={`fixed left-0 top-0 z-50 w-full transition-colors duration-150 ease-out ${
+        solid ? "bg-background" : "bg-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-20">
@@ -59,7 +67,7 @@ export default function Header() {
             alt={site.nome}
             width={297}
             height={66}
-            className="h-7 md:h-8 w-auto transition-opacity duration-500"
+            className="h-7 w-auto md:h-8"
             priority
           />
         </Link>
@@ -70,7 +78,7 @@ export default function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className={`font-[family-name:var(--font-body)] text-xs tracking-[0.2em] uppercase transition-colors duration-300 hover:opacity-60 ${
+              className={`font-[family-name:var(--font-body)] text-xs tracking-[0.2em] uppercase transition-colors duration-150 hover:opacity-60 ${
                 solid ? "text-foreground" : "text-white"
               }`}
             >
