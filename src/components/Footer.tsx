@@ -22,7 +22,9 @@ export default function Footer() {
             height={66}
             className="h-9 w-auto"
           />
-          <p className="max-w-md text-sm text-algodao/60">{site.slogan}</p>
+          <p className="mx-auto w-full max-w-md text-center text-sm text-algodao/60">
+            {site.slogan}
+          </p>
           <a
             href={site.redes.instagram.url}
             target="_blank"
@@ -42,12 +44,21 @@ export default function Footer() {
             <ul className="flex flex-col">
               {site.nav.map((link) => (
                 <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="flex min-h-11 items-center text-sm text-algodao/70 transition-colors hover:text-algodao"
-                  >
-                    {link.label}
-                  </Link>
+                  {link.href === "/" ? (
+                    <a
+                      href="/"
+                      className="flex min-h-11 items-center text-sm text-algodao/70 transition-colors hover:text-algodao"
+                    >
+                      {link.label}
+                    </a>
+                  ) : (
+                    <Link
+                      href={link.href}
+                      className="flex min-h-11 items-center text-sm text-algodao/70 transition-colors hover:text-algodao"
+                    >
+                      {link.label}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>
@@ -117,12 +128,14 @@ export default function Footer() {
 
       {/* Barra inferior */}
       <div className="border-t border-algodao/10">
-        <div className="max-w-7xl mx-auto px-6 md:px-12 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-algodao/40 tracking-wide text-center">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-3 px-6 py-6 sm:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] md:px-12">
+          <p className="text-center text-xs tracking-wide text-algodao/40 sm:col-start-2">
             © {ano} {site.footer.copyright} — Todos os direitos reservados
           </p>
           {!pendente(site.footer.creditoDesenvolvimento) && (
-            <p className="text-xs text-algodao/40">{site.footer.creditoDesenvolvimento}</p>
+            <p className="text-center text-xs text-algodao/40 sm:col-start-3 sm:justify-self-end sm:text-right">
+              {site.footer.creditoDesenvolvimento}
+            </p>
           )}
         </div>
       </div>

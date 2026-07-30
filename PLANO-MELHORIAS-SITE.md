@@ -222,6 +222,21 @@ são suficientes para afirmar compatibilidade completa.
 
 ## Etapa 4 — Footer e navegação
 
+### Status de execução — concluída em 29/07/2026
+
+- Slogan institucional centralizado explicitamente em toda a largura disponível.
+- Barra inferior reorganizada em três colunas no desktop, mantendo o copyright
+  no centro mesmo quando houver crédito de desenvolvimento; no mobile, os dois
+  textos permanecem centralizados e empilhados.
+- Link Home do footer convertido em navegação HTML direta para `/`, forçando o
+  carregamento do `index.html` na raiz de `public_html` e evitando dependência da
+  navegação client-side do Next.js no ambiente estático.
+- Foco visível por teclado confirmado para links, botões e campos na folha de
+  estilos global.
+- TypeScript e build estático aprovados com 26 rotas geradas.
+- Auditoria dos arquivos finais percorreu 24 documentos HTML e 726 referências
+  internas: nenhum destino ausente e todos os footers com o link Home direto.
+
 ### Implementação
 
 - Centralizar o slogan institucional do footer.
