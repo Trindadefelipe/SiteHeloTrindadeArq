@@ -60,11 +60,9 @@ raiz de `public_html`.
   tags OpenGraph.
 - **SSL/HTTPS:** hPanel › **Segurança › SSL** — ative o certificado grátis e, em
   seguida, **force HTTPS** (redirecionar http→https).
-- **Página 404:** o build já gera `404.html`. Para o Apache da Hostinger usá-la,
-  crie um arquivo **`.htaccess`** em `public_html` com:
-  ```apache
-  ErrorDocument 404 /404.html
-  ```
+- **Página 404, cache e compressão:** o projeto já inclui `public/.htaccess`.
+  O build o envia para `out/`; confirme que o arquivo oculto também foi copiado
+  para `public_html` durante o upload.
   As URLs internas já terminam em barra (`/sobre/`), então funcionam sem regras de
   rewrite.
 
