@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import { projetos, categoriaLabel } from "@/data/projetos";
 import { site } from "@/config/site";
 import Reveal from "@/components/Reveal";
 import GaleriaProjeto from "@/components/GaleriaProjeto";
+import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
 
 export function generateStaticParams() {
   return projetos.map((projeto) => ({ id: projeto.id }));
@@ -18,6 +18,7 @@ export async function generateMetadata({
   const { id } = await params;
   const projeto = projetos.find((p) => p.id === id);
   if (!projeto) return { title: "Projeto" };
+  const imagemSocial = projeto.destaque.webp.at(-1)?.src ?? projeto.destaque.lightbox.src;
   return {
     title: projeto.nome,
     description: projeto.descricao,
@@ -28,13 +29,13 @@ export async function generateMetadata({
       url: `/portfolio/${projeto.id}/`,
       title: `${projeto.nome} — ${categoriaLabel(projeto.categoria)}`,
       description: projeto.descricao,
-      images: [{ url: projeto.destaque, alt: projeto.nome }],
+      images: [{ url: imagemSocial, alt: projeto.nome }],
     },
     twitter: {
       card: "summary_large_image",
       title: `${projeto.nome} — ${categoriaLabel(projeto.categoria)}`,
       description: projeto.descricao,
-      images: [projeto.destaque],
+      images: [imagemSocial],
     },
   };
 }
@@ -76,8 +77,8 @@ export default async function ProjetoPage({
     <main className="min-h-screen">
       {/* Hero */}
       <div className="relative h-[60vh] w-full">
-        <Image
-          src={projeto.destaque}
+        <ResponsiveProjectImage
+          imagem={projeto.destaque}
           alt={projeto.nome}
           fill
           className="object-cover"
@@ -174,8 +175,8 @@ export default async function ProjetoPage({
                   <Reveal key={p.id} delay={i * 100}>
                     <Link href={`/portfolio/${p.id}`} className="group block">
                       <div className="relative aspect-[4/3] overflow-hidden bg-marrom">
-                        <Image
-                          src={p.capa}
+                        <ResponsiveProjectImage
+                          imagem={p.capa}
                           alt={p.nome}
                           fill
                           className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"

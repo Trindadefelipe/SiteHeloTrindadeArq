@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
 import { projetos, categoriaLabel } from "@/data/projetos";
 import { site } from "@/config/site";
 import Reveal from "@/components/Reveal";
@@ -27,8 +27,8 @@ export default function ProjetosRecentes() {
                 href={`/portfolio/${projeto.id}`}
                 className="group relative block aspect-[4/5] overflow-hidden"
               >
-                <Image
-                  src={projeto.capa}
+                <ResponsiveProjectImage
+                  imagem={projeto.capa}
                   alt={projeto.nome}
                   fill
                   className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"

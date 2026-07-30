@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
 import { site, pendente } from "@/config/site";
 import { projetos } from "@/data/projetos";
 import { InstagramIcon } from "@/components/icons";
@@ -63,8 +64,8 @@ export default function Footer() {
                     className="group flex items-center gap-3"
                   >
                     <span className="relative h-12 w-12 flex-none overflow-hidden bg-marrom">
-                      <Image
-                        src={p.capa}
+                      <ResponsiveProjectImage
+                        imagem={p.capa}
                         alt={p.nome}
                         fill
                         sizes="48px"

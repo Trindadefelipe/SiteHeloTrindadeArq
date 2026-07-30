@@ -1,5 +1,6 @@
-import Image from "next/image";
-import { site, instagramTiles } from "@/config/site";
+import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
+import { site } from "@/config/site";
+import { instagramTiles } from "@/data/instagram";
 import Reveal from "@/components/Reveal";
 import { InstagramIcon, PlayIcon } from "@/components/icons";
 
@@ -36,8 +37,8 @@ export default function InstagramSection() {
                 aria-label={tile.alt}
                 className="group relative block aspect-square overflow-hidden bg-marrom"
               >
-                <Image
-                  src={tile.img}
+                <ResponsiveProjectImage
+                  imagem={tile.img}
                   alt={tile.alt}
                   fill
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 12vw"

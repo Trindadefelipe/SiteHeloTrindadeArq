@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
+import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
 import { projetos, categoriasFiltro, categoriaLabel } from "@/data/projetos";
 import PageHeader from "@/components/PageHeader";
 import { site } from "@/config/site";
@@ -56,8 +56,8 @@ export default function PortfolioPage() {
               className="group block"
             >
               <div className="relative aspect-square overflow-hidden bg-marrom">
-                <Image
-                  src={projeto.capa}
+                <ResponsiveProjectImage
+                  imagem={projeto.capa}
                   alt={projeto.nome}
                   fill
                   className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"

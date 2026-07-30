@@ -1,6 +1,8 @@
 "use client";
 
 import { useState, useEffect, useCallback, useRef } from "react";
+import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
+import type { ImagemProjetoOtimizada } from "@/data/projetos.imagens.generated";
 
 /**
  * Galeria de projeto em masonry (colunas CSS) com lightbox.
@@ -13,7 +15,7 @@ export default function GaleriaProjeto({
   imagens,
   nome,
 }: {
-  imagens: string[];
+  imagens: readonly ImagemProjetoOtimizada[];
   nome: string;
 }) {
   const [aberto, setAberto] = useState<number | null>(null);
@@ -63,6 +65,16 @@ export default function GaleriaProjeto({
     };
   }, [aberto, fechar, proxima, anterior]);
 
+  // Depois que o lightbox abre, antecipa somente as fotos vizinhas em alta.
+  useEffect(() => {
+    if (aberto === null || total < 2) return;
+    const vizinhas = [(aberto - 1 + total) % total, (aberto + 1) % total];
+    vizinhas.forEach((indice) => {
+      const preload = new window.Image();
+      preload.src = imagens[indice].lightbox.src;
+    });
+  }, [aberto, imagens, total]);
+
   const abrir = (i: number) => setAberto(i);
 
   // devolve o foco ao thumbnail que abriu o lightbox
@@ -76,9 +88,9 @@ export default function GaleriaProjeto({
     <>
       {/* Masonry */}
       <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
-        {imagens.map((src, i) => (
+        {imagens.map((imagem, i) => (
           <button
-            key={i}
+            key={imagem.assetId}
             ref={(el) => {
               gatilhos.current[i] = el;
             }}
@@ -86,12 +98,10 @@ export default function GaleriaProjeto({
             aria-label={`Ampliar foto ${i + 1} de ${nome}`}
             className="group mb-4 block w-full cursor-zoom-in overflow-hidden break-inside-avoid"
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={src}
+            <ResponsiveProjectImage
+              imagem={imagem}
               alt={`${nome} — foto ${i + 1}`}
-              loading="lazy"
-              decoding="async"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
               className="h-auto w-full transition-transform duration-700 ease-out group-hover:scale-[1.03]"
             />
           </button>
@@ -136,8 +146,11 @@ export default function GaleriaProjeto({
 
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={imagens[aberto]}
+            src={imagens[aberto].lightbox.src}
+            width={imagens[aberto].lightbox.largura}
+            height={imagens[aberto].lightbox.altura}
             alt={`${nome} — foto ${aberto + 1}`}
+            decoding="async"
             onClick={(e) => e.stopPropagation()}
             className="max-h-[85vh] w-auto max-w-full object-contain"
           />

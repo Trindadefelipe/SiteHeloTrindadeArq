@@ -1,0 +1,106 @@
+{
+  "geradoEm": "2026-07-30T00:47:47.364Z",
+  "largurasResponsivas": [
+    480,
+    960,
+    1600
+  ],
+  "lightboxMaximo": 3200,
+  "totalProjetos": 15,
+  "totalImagens": 409,
+  "bytesFonte": 3423494065,
+  "bytesPublicados": 574319732,
+  "reducaoPercentual": 83.22,
+  "projetos": [
+    {
+      "id": "recanto-do-salto-ab",
+      "totalImagens": 47,
+      "bytesFonte": 298361193,
+      "bytesPublicados": 77832228
+    },
+    {
+      "id": "le-reve-jr",
+      "totalImagens": 25,
+      "bytesFonte": 144156038,
+      "bytesPublicados": 31394550
+    },
+    {
+      "id": "clinica-jr",
+      "totalImagens": 20,
+      "bytesFonte": 186318008,
+      "bytesPublicados": 20440230
+    },
+    {
+      "id": "sun-lake-fs",
+      "totalImagens": 14,
+      "bytesFonte": 282831361,
+      "bytesPublicados": 14931585
+    },
+    {
+      "id": "grand-palais-aj",
+      "totalImagens": 35,
+      "bytesFonte": 417424746,
+      "bytesPublicados": 63741182
+    },
+    {
+      "id": "escritorio-ht",
+      "totalImagens": 9,
+      "bytesFonte": 14665029,
+      "bytesPublicados": 6742987
+    },
+    {
+      "id": "recanto-do-salto-jr",
+      "totalImagens": 42,
+      "bytesFonte": 575465480,
+      "bytesPublicados": 74867123
+    },
+    {
+      "id": "the-euro-royal",
+      "totalImagens": 11,
+      "bytesFonte": 77226756,
+      "bytesPublicados": 24246643
+    },
+    {
+      "id": "sun-lake-vs",
+      "totalImagens": 14,
+      "bytesFonte": 304416142,
+      "bytesPublicados": 17343799
+    },
+    {
+      "id": "clinica-pm",
+      "totalImagens": 26,
+      "bytesFonte": 1787983,
+      "bytesPublicados": 4656793
+    },
+    {
+      "id": "gt-engenharia",
+      "totalImagens": 13,
+      "bytesFonte": 81813401,
+      "bytesPublicados": 24527508
+    },
+    {
+      "id": "lumini",
+      "totalImagens": 21,
+      "bytesFonte": 116154229,
+      "bytesPublicados": 31246977
+    },
+    {
+      "id": "trianon",
+      "totalImagens": 36,
+      "bytesFonte": 172479392,
+      "bytesPublicados": 38693256
+    },
+    {
+      "id": "grand-palais-gc",
+      "totalImagens": 52,
+      "bytesFonte": 296930608,
+      "bytesPublicados": 67712734
+    },
+    {
+      "id": "le-reve-mal",
+      "totalImagens": 44,
+      "bytesFonte": 453463699,
+      "bytesPublicados": 75942137
+    }
+  ]
+}

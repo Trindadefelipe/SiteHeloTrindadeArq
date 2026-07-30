@@ -33,3 +33,7 @@ next-env.d.ts
 # entrega do cliente (4,2 GB de fotos brutas do Google Drive): mesma regra,
 # só as versões curadas/otimizadas entram em public/images
 /img
+
+# Fotografias originais dos projetos (fontes locais, nao publicadas).
+# As versoes WebP/AVIF geradas ficam em public/images/projetos.
+/assets-source/projetos/

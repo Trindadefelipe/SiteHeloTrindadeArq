@@ -193,27 +193,4 @@ export const pilares = [
   },
 ] as const;
 
-// ---- Seção Instagram (grade estática) ---------------------------------------
-// Cada tile aponta para um post específico. Enquanto os links não forem
-// fornecidos, usamos o perfil como fallback (site.redes.instagram.url).
-// `video: true` exibe o ícone de "play" sobre o tile.
-// As miniaturas usam fotos de projeto como placeholder até virem imagens do feed.
-export interface InstagramTile {
-  img: string;
-  url: string;
-  video?: boolean;
-  alt: string;
-}
-
-export const instagramTiles: InstagramTile[] = [
-  { img: "/images/projetos/la-torre/1.jpg", url: site.redes.instagram.url, alt: "Post do Instagram — projeto de interiores" },
-  { img: "/images/projetos/epic/1.jpg", url: site.redes.instagram.url, alt: "Post do Instagram — projeto de interiores" },
-  { img: "/images/projetos/loja-vera-guirro/1.jpg", url: site.redes.instagram.url, alt: "Post do Instagram — projeto comercial" },
-  { img: "/images/projetos/clinica-pm/1.jpg", url: site.redes.instagram.url, alt: "Post do Instagram — projeto comercial" },
-  { img: "/images/projetos/gt-engenharia/1.jpg", url: site.redes.instagram.url, alt: "Post do Instagram — projeto corporativo" },
-  { img: "/images/projetos/clinica-jr/1.jpg", url: site.redes.instagram.url, alt: "Post do Instagram — projeto comercial" },
-  { img: "/images/projetos/la-torre/5.jpg", url: site.redes.instagram.url, alt: "Post do Instagram — detalhe de projeto" },
-  { img: "/images/projetos/escritorio-ht/1.jpg", url: site.redes.instagram.url, alt: "Post do Instagram — escritório Helo Trindade" },
-];
-
 export type Site = typeof site;
