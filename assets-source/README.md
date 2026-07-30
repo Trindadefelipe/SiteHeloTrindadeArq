@@ -8,8 +8,12 @@ Para gerar novamente as imagens usadas pelo site:
 
 ```bash
 npm run optimize:projects
+npm run optimize:hero
 ```
 
-O comando cria as variantes WebP/AVIF em `public/images/projetos` e atualiza o
-manifesto tecnico consumido pelos componentes. Mantenha um backup externo desta
-pasta: os arquivos daqui sao as fontes de maior qualidade.
+Os comandos criam as variantes WebP/AVIF em `public/images` e atualizam os
+manifestos tecnicos consumidos pelos componentes. Mantenha um backup externo
+desta pasta: os arquivos daqui sao as fontes de maior qualidade.
+
+As sete fontes do carrossel ficam em `assets-source/hero` e permanecem
+versionadas; `npm run optimize:hero` recria suas variantes responsivas.

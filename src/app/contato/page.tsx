@@ -28,7 +28,7 @@ export default function ContatoPage() {
         descricao="Conte sobre o seu projeto. Toda boa arquitetura começa por uma escuta atenta — do seu tempo, do seu espaço e da forma como você quer viver."
       />
 
-      <section className="px-6 pb-24 md:px-12 md:pb-32 lg:px-24">
+      <section className="px-6 pb-16 md:px-12 md:pb-32 lg:px-24">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-14 md:grid-cols-2 md:gap-20">
           {/* Canais e localização */}
           <Reveal direction="left">
@@ -40,7 +40,7 @@ export default function ContatoPage() {
                     <li>
                       <a
                         href={`tel:${c.telefone.replace(/\D/g, "")}`}
-                        className="transition-colors hover:text-muted"
+                        className="flex min-h-11 items-center transition-colors hover:text-muted"
                       >
                         {c.telefone}
                       </a>
@@ -50,7 +50,7 @@ export default function ContatoPage() {
                     <li>
                       <a
                         href={`mailto:${c.email}`}
-                        className="transition-colors hover:text-muted"
+                        className="flex min-h-11 items-center break-all transition-colors hover:text-muted"
                       >
                         {c.email}
                       </a>
@@ -61,7 +61,7 @@ export default function ContatoPage() {
                       href={site.redes.instagram.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 transition-colors hover:text-muted"
+                      className="inline-flex min-h-11 items-center gap-2 transition-colors hover:text-muted"
                     >
                       <InstagramIcon className="h-4 w-4" />
                       {site.redes.instagram.handle}
@@ -74,7 +74,7 @@ export default function ContatoPage() {
                     href={whatsappLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-6 inline-flex items-center gap-2 bg-foreground px-6 py-3 text-xs uppercase tracking-[0.2em] text-background transition-opacity hover:opacity-90"
+                    className="mt-6 inline-flex min-h-11 items-center gap-2 bg-foreground px-6 py-3 text-xs uppercase tracking-[0.2em] text-background transition-opacity hover:opacity-90"
                   >
                     <WhatsappIcon className="h-4 w-4" />
                     WhatsApp
@@ -90,7 +90,7 @@ export default function ContatoPage() {
                     href={c.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-3 inline-block border-b border-foreground pb-1 text-xs uppercase tracking-[0.2em] transition-colors hover:text-muted"
+                    className="mt-3 inline-flex min-h-11 items-center border-b border-foreground text-xs uppercase tracking-[0.2em] transition-colors hover:text-muted"
                   >
                     Como chegar →
                   </a>

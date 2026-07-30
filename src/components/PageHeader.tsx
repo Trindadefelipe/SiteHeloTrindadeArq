@@ -14,10 +14,10 @@ export default function PageHeader({
   descricao?: string;
 }) {
   return (
-    <section className="px-6 pb-12 pt-36 md:px-12 md:pb-16 md:pt-40 lg:px-24">
+    <section className="px-6 pb-10 pt-28 md:px-12 md:pb-16 md:pt-40 lg:px-24">
       <Reveal>
         {eyebrow && <p className="eyebrow mb-4">{eyebrow}</p>}
-        <h1 className="text-4xl tracking-wide md:text-5xl lg:text-6xl">{titulo}</h1>
+        <h1 className="text-4xl tracking-wide sm:text-5xl lg:text-6xl">{titulo}</h1>
         {descricao && (
           <p className="mt-5 max-w-xl text-sm leading-relaxed text-muted md:text-base">
             {descricao}

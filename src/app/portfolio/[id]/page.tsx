@@ -4,7 +4,7 @@ import { projetos, categoriaLabel } from "@/data/projetos";
 import { site } from "@/config/site";
 import Reveal from "@/components/Reveal";
 import GaleriaProjeto from "@/components/GaleriaProjeto";
-import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
+import ResponsiveImage from "@/components/ResponsiveImage";
 
 export function generateStaticParams() {
   return projetos.map((projeto) => ({ id: projeto.id }));
@@ -76,8 +76,8 @@ export default async function ProjetoPage({
   return (
     <main className="min-h-screen">
       {/* Hero */}
-      <div className="relative h-[60vh] w-full">
-        <ResponsiveProjectImage
+      <div className="relative h-[52svh] min-h-80 w-full md:h-[60svh]">
+        <ResponsiveImage
           imagem={projeto.destaque}
           alt={projeto.nome}
           fill
@@ -87,12 +87,12 @@ export default async function ProjetoPage({
         />
       </div>
 
-      <section className="px-6 py-16 md:px-12 md:py-24 lg:px-24">
+      <section className="px-6 py-12 md:px-12 md:py-24 lg:px-24">
         <div className="mx-auto max-w-6xl">
           {/* Breadcrumb */}
           <nav
             aria-label="Você está aqui"
-            className="mb-10 text-xs uppercase tracking-[0.18em] text-muted"
+            className="mb-8 text-[0.6875rem] uppercase tracking-[0.14em] text-muted sm:text-xs sm:tracking-[0.18em]"
           >
             <ol className="flex flex-wrap items-center gap-2">
               <li>
@@ -114,7 +114,7 @@ export default async function ProjetoPage({
           </nav>
 
           {/* Título */}
-          <Reveal className="mb-12">
+          <Reveal className="mb-10 md:mb-12">
             <p className="eyebrow mb-3">{categoriaLabel(projeto.categoria)}</p>
             <h1 className="text-4xl tracking-wide md:text-5xl lg:text-6xl">
               {projeto.nome}
@@ -123,7 +123,7 @@ export default async function ProjetoPage({
 
           {/* Ficha técnica (só se houver dados) */}
           {temFicha && (
-            <div className="mb-16 grid grid-cols-2 gap-8 border-b border-border pb-16 md:grid-cols-4">
+            <div className="mb-12 grid grid-cols-1 gap-6 border-b border-border pb-12 sm:grid-cols-2 md:mb-16 md:grid-cols-4 md:gap-8 md:pb-16">
               {projeto.localizacao && (
                 <div>
                   <p className="eyebrow mb-2">Localização</p>
@@ -147,7 +147,7 @@ export default async function ProjetoPage({
 
           {/* Descrição */}
           {projeto.descricao && (
-            <Reveal className="mb-20 max-w-2xl">
+            <Reveal className="mb-14 max-w-2xl md:mb-20">
               <h2 className="mb-6 text-2xl tracking-wide md:text-3xl">Sobre o projeto</h2>
               <p className="text-sm leading-relaxed text-muted md:text-base">
                 {projeto.descricao}
@@ -156,7 +156,7 @@ export default async function ProjetoPage({
           )}
 
           {/* Galeria masonry + lightbox */}
-          <div className="mb-24">
+          <div className="mb-16 md:mb-24">
             <Reveal className="mb-8">
               <h2 className="text-2xl tracking-wide md:text-3xl">Galeria</h2>
             </Reveal>
@@ -175,7 +175,7 @@ export default async function ProjetoPage({
                   <Reveal key={p.id} delay={i * 100}>
                     <Link href={`/portfolio/${p.id}`} className="group block">
                       <div className="relative aspect-[4/3] overflow-hidden bg-marrom">
-                        <ResponsiveProjectImage
+                        <ResponsiveImage
                           imagem={p.capa}
                           alt={p.nome}
                           fill

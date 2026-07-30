@@ -160,6 +160,28 @@ Criar um processo automatizado com `sharp` para:
 
 ## Etapa 3 — Otimização completa para dispositivos móveis
 
+### Status de execução — implementação concluída em 29/07/2026
+
+- Viewport configurado com `viewport-fit=cover`, `svh`/`dvh` e safe areas para
+  aparelhos com notch.
+- Header mobile reduzido, menu em tela cheia com transição de 200 ms, fechamento
+  por `Esc` e alvos de toque de pelo menos 44 px.
+- Hero e lightbox com navegação por swipe, pausa acessível e respeito a
+  `prefers-reduced-motion`.
+- Campos do formulário ajustados para 16 px e altura mínima de 44 px, evitando
+  zoom automático no iPhone.
+- Cards essenciais independentes de hover em dispositivos de toque.
+- Galeria adaptada por breakpoint; lightbox ajustado para orientação, safe areas,
+  foco, teclado e pré-carga controlada.
+- Seções abaixo da dobra usam `content-visibility` para adiar pintura.
+- Sete imagens do hero convertidas para AVIF/WebP em 480, 960, 1600 e 2200 px;
+  variantes AVIF de 480 px ficaram entre aproximadamente 10 e 30 KB.
+- TypeScript e build estático aprovados com 26 páginas geradas.
+
+> A homologação final em aparelhos físicos iOS/Android continua recomendada
+> antes da publicação. O Edge headless local permitiu carregar o pacote, mas o
+> sandbox gráfico do Windows impediu uma matriz automatizada confiável em 390 px.
+
 ### Ajustes
 
 - Usar unidades `svh`/`dvh` no hero para evitar oscilações causadas pelas barras

@@ -1,4 +1,4 @@
-import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
+import ResponsiveImage from "@/components/ResponsiveImage";
 import { site } from "@/config/site";
 import { instagramTiles } from "@/data/instagram";
 import Reveal from "@/components/Reveal";
@@ -11,7 +11,7 @@ import { InstagramIcon, PlayIcon } from "@/components/icons";
  */
 export default function InstagramSection() {
   return (
-    <section className="py-20 md:py-28 px-6 md:px-12 bg-background">
+    <section className="defer-render bg-background px-6 py-16 md:px-12 md:py-28">
       <div className="max-w-7xl mx-auto">
         <Reveal className="text-center mb-12">
           <p className="eyebrow mb-3">Instagram</p>
@@ -20,7 +20,7 @@ export default function InstagramSection() {
             href={site.redes.instagram.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm text-muted hover:text-foreground transition-colors"
+            className="inline-flex min-h-11 items-center gap-2 text-sm text-muted transition-colors hover:text-foreground"
           >
             <InstagramIcon className="w-4 h-4" />
             {site.redes.instagram.handle}
@@ -37,7 +37,7 @@ export default function InstagramSection() {
                 aria-label={tile.alt}
                 className="group relative block aspect-square overflow-hidden bg-marrom"
               >
-                <ResponsiveProjectImage
+                <ResponsiveImage
                   imagem={tile.img}
                   alt={tile.alt}
                   fill

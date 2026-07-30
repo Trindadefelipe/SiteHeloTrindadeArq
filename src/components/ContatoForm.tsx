@@ -5,7 +5,7 @@ import { useState } from "react";
 type Status = "idle" | "enviando" | "ok" | "erro" | "sem-endpoint";
 
 const inputClass =
-  "w-full border-0 border-b border-border bg-transparent py-2 text-sm text-foreground outline-none transition-colors placeholder:text-muted/60 focus:border-foreground";
+  "min-h-11 w-full border-0 border-b border-border bg-transparent py-3 text-base text-foreground outline-none transition-colors placeholder:text-muted/60 focus:border-foreground";
 const labelClass =
   "block text-xs uppercase tracking-[0.18em] text-muted mb-2";
 
@@ -42,7 +42,7 @@ export default function ContatoForm({ endpoint }: { endpoint: string | null }) {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-6" noValidate={false}>
+    <form onSubmit={handleSubmit} className="space-y-7" noValidate={false}>
       <p className="eyebrow">Enviar mensagem</p>
 
       <div>
@@ -70,13 +70,13 @@ export default function ContatoForm({ endpoint }: { endpoint: string | null }) {
         <label htmlFor="mensagem" className={labelClass}>
           Mensagem
         </label>
-        <textarea id="mensagem" name="mensagem" required rows={4} className={`${inputClass} resize-none`} />
+        <textarea id="mensagem" name="mensagem" required rows={5} className={`${inputClass} min-h-32 resize-y`} />
       </div>
 
       <button
         type="submit"
         disabled={status === "enviando"}
-        className="inline-block border border-foreground px-8 py-3 text-xs uppercase tracking-[0.2em] transition-colors duration-300 hover:bg-foreground hover:text-background disabled:opacity-50"
+        className="min-h-11 w-full border border-foreground px-8 py-3 text-xs uppercase tracking-[0.2em] transition-colors duration-200 hover:bg-foreground hover:text-background disabled:opacity-50 sm:w-auto"
       >
         {status === "enviando" ? "Enviando…" : "Enviar"}
       </button>

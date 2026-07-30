@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
+import ResponsiveImage from "@/components/ResponsiveImage";
 import { projetos, categoriasFiltro, categoriaLabel } from "@/data/projetos";
 import PageHeader from "@/components/PageHeader";
 import { site } from "@/config/site";
@@ -25,13 +25,13 @@ export default function PortfolioPage() {
 
       {/* Filtros */}
       <section className="px-6 pb-10 md:px-12 lg:px-24">
-        <div className="mx-auto flex max-w-6xl flex-wrap gap-6 md:gap-8">
+        <div className="mx-auto flex max-w-6xl flex-wrap gap-x-5 gap-y-1 md:gap-8">
           {categoriasFiltro.map((cat) => (
             <button
               key={cat.value}
               onClick={() => setFiltro(cat.value)}
               aria-pressed={filtro === cat.value}
-              className={`cursor-pointer border-b pb-1 text-xs uppercase tracking-[0.2em] transition-colors duration-300 md:text-sm ${
+              className={`min-h-11 cursor-pointer border-b text-xs uppercase tracking-[0.18em] transition-colors duration-200 md:text-sm md:tracking-[0.2em] ${
                 filtro === cat.value
                   ? "border-foreground text-foreground"
                   : "border-transparent text-muted hover:text-foreground"
@@ -44,7 +44,7 @@ export default function PortfolioPage() {
       </section>
 
       {/* Grade */}
-      <section className="px-6 pb-24 md:px-12 md:pb-32 lg:px-24">
+      <section className="px-6 pb-16 md:px-12 md:pb-32 lg:px-24">
         <div
           key={filtro}
           className="animate-fade-in mx-auto grid max-w-6xl grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8 lg:grid-cols-3"
@@ -56,7 +56,7 @@ export default function PortfolioPage() {
               className="group block"
             >
               <div className="relative aspect-square overflow-hidden bg-marrom">
-                <ResponsiveProjectImage
+                <ResponsiveImage
                   imagem={projeto.capa}
                   alt={projeto.nome}
                   fill

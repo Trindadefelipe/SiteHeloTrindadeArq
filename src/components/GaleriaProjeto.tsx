@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback, useRef } from "react";
-import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
+import ResponsiveImage from "@/components/ResponsiveImage";
 import type { ImagemProjetoOtimizada } from "@/data/projetos.imagens.generated";
 
 /**
@@ -21,10 +21,19 @@ export default function GaleriaProjeto({
   const [aberto, setAberto] = useState<number | null>(null);
   const total = imagens.length;
   const gatilhos = useRef<(HTMLButtonElement | null)[]>([]);
+  const origemRef = useRef<number | null>(null);
   const fecharRef = useRef<HTMLButtonElement | null>(null);
   const dialogRef = useRef<HTMLDivElement | null>(null);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
 
-  const fechar = useCallback(() => setAberto(null), []);
+  const fechar = useCallback(() => {
+    const origem = origemRef.current;
+    setAberto(null);
+    origemRef.current = null;
+    if (origem !== null) {
+      window.requestAnimationFrame(() => gatilhos.current[origem]?.focus());
+    }
+  }, []);
   const proxima = useCallback(
     () => setAberto((i) => (i === null ? i : (i + 1) % total)),
     [total]
@@ -37,6 +46,7 @@ export default function GaleriaProjeto({
   // teclado + trava de scroll enquanto aberto
   useEffect(() => {
     if (aberto === null) return;
+    const overflowAnterior = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     fecharRef.current?.focus();
     const onKey = (e: KeyboardEvent) => {
@@ -61,7 +71,7 @@ export default function GaleriaProjeto({
     window.addEventListener("keydown", onKey);
     return () => {
       window.removeEventListener("keydown", onKey);
-      document.body.style.overflow = "";
+      document.body.style.overflow = overflowAnterior;
     };
   }, [aberto, fechar, proxima, anterior]);
 
@@ -75,13 +85,26 @@ export default function GaleriaProjeto({
     });
   }, [aberto, imagens, total]);
 
-  const abrir = (i: number) => setAberto(i);
+  const abrir = (i: number) => {
+    origemRef.current = i;
+    setAberto(i);
+  };
 
-  // devolve o foco ao thumbnail que abriu o lightbox
-  const aoFechar = () => {
-    const idx = aberto;
-    fechar();
-    if (idx !== null) gatilhos.current[idx]?.focus();
+  const handleTouchStart = (event: React.TouchEvent<HTMLDivElement>) => {
+    const touch = event.touches[0];
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  const handleTouchEnd = (event: React.TouchEvent<HTMLDivElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start || total < 2) return;
+    const touch = event.changedTouches[0];
+    const deltaX = touch.clientX - start.x;
+    const deltaY = touch.clientY - start.y;
+    if (Math.abs(deltaX) < 50 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+    if (deltaX < 0) proxima();
+    else anterior();
   };
 
   return (
@@ -90,6 +113,7 @@ export default function GaleriaProjeto({
       <div className="columns-1 gap-4 sm:columns-2 lg:columns-3">
         {imagens.map((imagem, i) => (
           <button
+            type="button"
             key={imagem.assetId}
             ref={(el) => {
               gatilhos.current[i] = el;
@@ -98,7 +122,7 @@ export default function GaleriaProjeto({
             aria-label={`Ampliar foto ${i + 1} de ${nome}`}
             className="group mb-4 block w-full cursor-zoom-in overflow-hidden break-inside-avoid"
           >
-            <ResponsiveProjectImage
+            <ResponsiveImage
               imagem={imagem}
               alt={`${nome} — foto ${i + 1}`}
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
@@ -115,14 +139,20 @@ export default function GaleriaProjeto({
           role="dialog"
           aria-modal="true"
           aria-label={`Foto ${aberto + 1} de ${total} — ${nome}`}
-          onClick={aoFechar}
-          className="fixed inset-0 z-[70] flex items-center justify-center bg-cafe/95 p-4 md:p-12"
+          onClick={fechar}
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
+          className="lightbox-viewport lightbox-shell fixed inset-0 z-[70] flex touch-pan-y items-center justify-center bg-cafe/95 md:p-12"
         >
           <button
+            type="button"
             ref={fecharRef}
-            onClick={aoFechar}
+            onClick={(event) => {
+              event.stopPropagation();
+              fechar();
+            }}
             aria-label="Fechar"
-            className="absolute right-5 top-5 z-10 text-white/70 transition-colors hover:text-white"
+            className="lightbox-close touch-target absolute z-10 flex items-center justify-center text-white/80 transition-colors hover:text-white"
           >
             <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth={1.5}>
               <path strokeLinecap="round" d="M6 6l12 12M18 6L6 18" />
@@ -131,12 +161,13 @@ export default function GaleriaProjeto({
 
           {total > 1 && (
             <button
+              type="button"
               onClick={(e) => {
                 e.stopPropagation();
                 anterior();
               }}
               aria-label="Foto anterior"
-              className="absolute left-3 top-1/2 z-10 -translate-y-1/2 text-white/60 transition-colors hover:text-white md:left-6"
+              className="touch-target absolute left-1 top-1/2 z-10 flex -translate-y-1/2 items-center justify-center text-white/75 transition-colors hover:text-white md:left-6"
             >
               <svg viewBox="0 0 24 24" className="h-9 w-9" fill="none" stroke="currentColor" strokeWidth={1}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
@@ -151,18 +182,20 @@ export default function GaleriaProjeto({
             height={imagens[aberto].lightbox.altura}
             alt={`${nome} — foto ${aberto + 1}`}
             decoding="async"
+            draggable={false}
             onClick={(e) => e.stopPropagation()}
-            className="max-h-[85vh] w-auto max-w-full object-contain"
+            className="lightbox-image h-auto w-auto max-w-full select-none object-contain"
           />
 
           {total > 1 && (
             <button
+              type="button"
               onClick={(e) => {
                 e.stopPropagation();
                 proxima();
               }}
               aria-label="Próxima foto"
-              className="absolute right-3 top-1/2 z-10 -translate-y-1/2 text-white/60 transition-colors hover:text-white md:right-6"
+              className="touch-target absolute right-1 top-1/2 z-10 flex -translate-y-1/2 items-center justify-center text-white/75 transition-colors hover:text-white md:right-6"
             >
               <svg viewBox="0 0 24 24" className="h-9 w-9" fill="none" stroke="currentColor" strokeWidth={1}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
@@ -170,7 +203,7 @@ export default function GaleriaProjeto({
             </button>
           )}
 
-          <span className="absolute bottom-5 left-1/2 -translate-x-1/2 text-xs tracking-[0.2em] text-white/60">
+          <span className="lightbox-counter absolute left-1/2 -translate-x-1/2 text-xs tracking-[0.2em] text-white/70">
             {aberto + 1} / {total}
           </span>
         </div>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
+import ResponsiveImage from "@/components/ResponsiveImage";
 import { site, pendente } from "@/config/site";
 import { projetos } from "@/data/projetos";
 import { InstagramIcon } from "@/components/icons";
@@ -11,7 +11,7 @@ export default function Footer() {
   const c = site.contato;
 
   return (
-    <footer className="bg-surface-dark text-algodao/70">
+    <footer className="defer-render bg-surface-dark text-algodao/70">
       <div className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-20">
         {/* Marca */}
         <div className="flex flex-col items-center text-center gap-5 pb-14 border-b border-algodao/10">
@@ -28,7 +28,7 @@ export default function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Instagram ${site.redes.instagram.handle}`}
-            className="mt-1 text-algodao/70 hover:text-algodao transition-colors"
+            className="touch-target mt-1 flex items-center justify-center text-algodao/70 transition-colors hover:text-algodao"
           >
             <InstagramIcon className="w-5 h-5" />
           </a>
@@ -39,12 +39,12 @@ export default function Footer() {
           {/* Menu */}
           <nav aria-label="Rodapé — navegação">
             <h3 className="font-[family-name:var(--font-body)] text-xs tracking-[0.2em] uppercase text-algodao/50 mb-6">Menu</h3>
-            <ul className="flex flex-col gap-3">
+            <ul className="flex flex-col">
               {site.nav.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-algodao/70 hover:text-algodao transition-colors"
+                    className="flex min-h-11 items-center text-sm text-algodao/70 transition-colors hover:text-algodao"
                   >
                     {link.label}
                   </Link>
@@ -64,7 +64,7 @@ export default function Footer() {
                     className="group flex items-center gap-3"
                   >
                     <span className="relative h-12 w-12 flex-none overflow-hidden bg-marrom">
-                      <ResponsiveProjectImage
+                      <ResponsiveImage
                         imagem={p.capa}
                         alt={p.nome}
                         fill
@@ -87,12 +87,12 @@ export default function Footer() {
             <div className="flex flex-col gap-3 text-sm text-algodao/70">
               <p>{c.endereco}</p>
               {!pendente(c.telefone) && (
-                <a href={`tel:${c.telefone.replace(/\D/g, "")}`} className="hover:text-algodao transition-colors">
+                <a href={`tel:${c.telefone.replace(/\D/g, "")}`} className="flex min-h-11 items-center transition-colors hover:text-algodao">
                   {c.telefone}
                 </a>
               )}
               {!pendente(c.email) && (
-                <a href={`mailto:${c.email}`} className="hover:text-algodao transition-colors">
+                <a href={`mailto:${c.email}`} className="flex min-h-11 items-center break-all transition-colors hover:text-algodao">
                   {c.email}
                 </a>
               )}
@@ -100,13 +100,13 @@ export default function Footer() {
                 href={site.redes.instagram.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-algodao transition-colors"
+                className="flex min-h-11 items-center transition-colors hover:text-algodao"
               >
                 {site.redes.instagram.handle}
               </a>
               <Link
                 href="/contato"
-                className="mt-2 inline-block text-algodao border-b border-algodao/40 pb-0.5 w-fit hover:border-algodao transition-colors"
+                className="mt-2 inline-flex min-h-11 w-fit items-center border-b border-algodao/40 text-algodao transition-colors hover:border-algodao"
               >
                 Entrar em contato
               </Link>

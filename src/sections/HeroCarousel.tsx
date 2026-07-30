@@ -1,25 +1,20 @@
 "use client";
 
 import { useState, useEffect, useCallback, useRef } from "react";
-import Image from "next/image";
+import ResponsiveImage from "@/components/ResponsiveImage";
+import { heroImages } from "@/data/hero.imagens.generated";
 
-const slides = [
-  { image: "/images/hero/hero-1.jpg" },
-  { image: "/images/hero/hero-2.jpg" },
-  { image: "/images/hero/hero-3.jpg" },
-  { image: "/images/hero/hero-4.jpg" },
-  { image: "/images/hero/hero-5.jpg" },
-  { image: "/images/hero/hero-6.jpg" },
-  { image: "/images/hero/hero-7.jpg" },
-];
+const slides = heroImages.map((image) => ({ image }));
 
 export default function HeroCarousel() {
   const [current, setCurrent] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
   const [isInView, setIsInView] = useState(true);
   const [isPageVisible, setIsPageVisible] = useState(true);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const sectionRef = useRef<HTMLElement | null>(null);
   const previousSlideRef = useRef(0);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
 
   const next = useCallback(() => {
     setCurrent((prev) => (prev + 1) % slides.length);
@@ -30,10 +25,18 @@ export default function HeroCarousel() {
   }, []);
 
   useEffect(() => {
-    if (isPaused || !isInView || !isPageVisible) return;
+    if (isPaused || !isInView || !isPageVisible || prefersReducedMotion) return;
     const timer = setInterval(next, 5000);
     return () => clearInterval(timer);
-  }, [isPaused, isInView, isPageVisible, next]);
+  }, [isPaused, isInView, isPageVisible, prefersReducedMotion, next]);
+
+  useEffect(() => {
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const update = () => setPrefersReducedMotion(media.matches);
+    update();
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
 
   // Evita trocar e preparar slides enquanto o hero nao esta visivel.
   useEffect(() => {
@@ -66,27 +69,51 @@ export default function HeroCarousel() {
     previousSlideRef.current = current;
   }, [current]);
 
+  const handleTouchStart = (event: React.TouchEvent<HTMLElement>) => {
+    const touch = event.touches[0];
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  const handleTouchEnd = (event: React.TouchEvent<HTMLElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start) return;
+    const touch = event.changedTouches[0];
+    const deltaX = touch.clientX - start.x;
+    const deltaY = touch.clientY - start.y;
+    if (Math.abs(deltaX) < 50 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+    if (deltaX < 0) next();
+    else prev();
+  };
+
   return (
     <section
       ref={sectionRef}
-      className="relative h-screen w-full overflow-hidden"
+      className="hero-viewport relative w-full touch-pan-y overflow-hidden"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
+      onFocusCapture={() => setIsPaused(true)}
+      onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) setIsPaused(false);
+      }}
+      onTouchStart={handleTouchStart}
+      onTouchEnd={handleTouchEnd}
       aria-roledescription="carrossel"
       aria-label="Projetos em destaque"
+      aria-live="off"
     >
       {/* Slides */}
       {slides.map((slide, index) => (
         <div
           key={index}
-          className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
+          className={`absolute inset-0 transition-opacity duration-700 ease-in-out md:duration-1000 ${
             index === current ? "opacity-100" : "opacity-0"
           }`}
           aria-hidden={index !== current}
         >
           {(loaded.has(index) || index === current) && (
-            <Image
-              src={slide.image}
+            <ResponsiveImage
+              imagem={slide.image}
               alt={`Projeto Helo Trindade ${index + 1}`}
               fill
               className="object-cover"
@@ -103,7 +130,7 @@ export default function HeroCarousel() {
       <button
         onClick={prev}
         aria-label="Slide anterior"
-        className="absolute left-6 top-1/2 z-20 -translate-y-1/2 cursor-pointer text-white/50 transition-colors duration-300 hover:text-white"
+        className="touch-target absolute left-1 top-1/2 z-20 flex -translate-y-1/2 cursor-pointer items-center justify-center text-white/70 transition-colors duration-200 hover:text-white sm:left-6"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -121,7 +148,7 @@ export default function HeroCarousel() {
       <button
         onClick={next}
         aria-label="Próximo slide"
-        className="absolute right-6 top-1/2 z-20 -translate-y-1/2 cursor-pointer text-white/50 transition-colors duration-300 hover:text-white"
+        className="touch-target absolute right-1 top-1/2 z-20 flex -translate-y-1/2 cursor-pointer items-center justify-center text-white/70 transition-colors duration-200 hover:text-white sm:right-6"
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -136,17 +163,21 @@ export default function HeroCarousel() {
       </button>
 
       {/* Indicadores */}
-      <div className="absolute bottom-8 left-1/2 z-20 flex -translate-x-1/2 gap-3">
+      <div className="absolute bottom-[max(1rem,env(safe-area-inset-bottom))] left-1/2 z-20 flex -translate-x-1/2">
         {slides.map((_, index) => (
           <button
             key={index}
             onClick={() => setCurrent(index)}
             aria-label={`Ir para slide ${index + 1}`}
             aria-current={index === current}
-            className={`h-2 cursor-pointer rounded-full transition-all duration-500 ${
-              index === current ? "w-8 bg-white" : "w-2 bg-white/40 hover:bg-white/70"
-            }`}
-          />
+            className="touch-target flex cursor-pointer items-center justify-center"
+          >
+            <span
+              className={`h-2 rounded-full transition-all duration-300 ${
+                index === current ? "w-7 bg-white" : "w-2 bg-white/40"
+              }`}
+            />
+          </button>
         ))}
       </div>
     </section>

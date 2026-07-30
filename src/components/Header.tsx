@@ -30,10 +30,21 @@ export default function Header() {
 
   // trava o scroll do corpo com o menu mobile aberto
   useEffect(() => {
-    document.body.style.overflow = menuOpen ? "hidden" : "";
+    if (!menuOpen) return;
+    const overflowAnterior = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     return () => {
-      document.body.style.overflow = "";
+      document.body.style.overflow = overflowAnterior;
     };
+  }, [menuOpen]);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
   }, [menuOpen]);
 
   // fecha o menu ao navegar
@@ -55,13 +66,13 @@ export default function Header() {
   return (
     <>
     <header
-      className={`fixed left-0 top-0 z-50 w-full transition-colors duration-150 ease-out ${
+      className={`safe-header fixed left-0 top-0 z-50 w-full transition-colors duration-150 ease-out ${
         solid ? "bg-background" : "bg-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-20">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 md:h-20 md:px-12">
         {/* Logo — wordmark oficial (claro sobre o hero, escuro ao rolar) */}
-        <Link href="/" className="relative z-50" aria-label={`${site.nome} — início`}>
+        <Link href="/" className="relative z-50 flex min-h-11 items-center" aria-label={`${site.nome} — início`}>
           <Image
             src={solid ? site.logos.principalEscuro : site.logos.principalClaro}
             alt={site.nome}
@@ -92,14 +103,15 @@ export default function Header() {
         {/* Botão hambúrguer (mobile) */}
         <button
           onClick={() => setMenuOpen((v) => !v)}
-          className="md:hidden relative z-50 flex flex-col justify-center items-center w-8 h-8 gap-1.5"
+          className="touch-target relative z-50 flex flex-col items-center justify-center gap-1.5 md:hidden"
           aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
           aria-expanded={menuOpen}
+          aria-controls="menu-mobile"
         >
           {[0, 1, 2].map((i) => (
             <span
               key={i}
-              className={`block w-6 h-[1.5px] transition-all duration-300 ${
+              className={`block h-[1.5px] w-6 transition-all duration-200 ${
                 solid ? "bg-foreground" : "bg-white"
               } ${
                 menuOpen && i === 0 ? "rotate-45 translate-y-[4.5px]" : ""
@@ -115,18 +127,20 @@ export default function Header() {
       {/* Menu mobile em tela cheia (irmão do header: cobre a viewport,
           não fica preso ao containing block do backdrop-blur) */}
       <div
+        id="menu-mobile"
         inert={!menuOpen}
         aria-hidden={!menuOpen}
-        className={`fixed inset-0 bg-background z-40 flex flex-col items-center justify-center gap-8 transition-all duration-500 md:hidden ${
+        className={`mobile-menu-viewport safe-menu fixed inset-0 z-40 flex flex-col items-center justify-center gap-6 bg-background transition-all duration-200 md:hidden ${
           menuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
       >
-        <nav className="flex flex-col items-center gap-8">
+        <nav className="flex flex-col items-center gap-3">
           {site.nav.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              className={`font-[family-name:var(--font-heading)] text-3xl tracking-wide transition-colors duration-300 hover:text-muted ${
+              onClick={() => setMenuOpen(false)}
+              className={`flex min-h-11 items-center px-4 font-[family-name:var(--font-heading)] text-2xl tracking-wide transition-colors duration-200 hover:text-muted sm:text-3xl ${
                 isActive(link.href) ? "text-muted" : "text-foreground"
               }`}
             >
@@ -138,7 +152,7 @@ export default function Header() {
           href={site.redes.instagram.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="eyebrow mt-4 hover:text-foreground transition-colors"
+          className="eyebrow mt-4 flex min-h-11 items-center px-4 transition-colors hover:text-foreground"
         >
           {site.redes.instagram.handle}
         </a>

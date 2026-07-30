@@ -31,7 +31,7 @@ export default function CookieBanner() {
     <div
       role="dialog"
       aria-label="Aviso de cookies"
-      className="fixed inset-x-0 bottom-0 z-30 px-4 pb-4"
+      className="safe-cookie fixed inset-x-0 bottom-0 z-30"
     >
       <div className="max-w-3xl mx-auto bg-cafe text-algodao/90 shadow-lg rounded-sm px-5 py-4 flex flex-col sm:flex-row items-center gap-4">
         <p className="text-xs sm:text-sm leading-relaxed text-center sm:text-left">
@@ -44,7 +44,7 @@ export default function CookieBanner() {
         </p>
         <button
           onClick={aceitar}
-          className="flex-none text-xs tracking-[0.2em] uppercase bg-algodao text-cafe px-5 py-2.5 hover:bg-algodao/90 transition-colors"
+          className="min-h-11 w-full flex-none bg-algodao px-5 py-2.5 text-xs uppercase tracking-[0.2em] text-cafe transition-colors hover:bg-algodao/90 sm:w-auto"
         >
           Aceitar
         </button>

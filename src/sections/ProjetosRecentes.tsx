@@ -1,5 +1,5 @@
 import Link from "next/link";
-import ResponsiveProjectImage from "@/components/ResponsiveProjectImage";
+import ResponsiveImage from "@/components/ResponsiveImage";
 import { projetos, categoriaLabel } from "@/data/projetos";
 import { site } from "@/config/site";
 import Reveal from "@/components/Reveal";
@@ -8,7 +8,7 @@ export default function ProjetosRecentes() {
   const destaque = projetos.slice(0, 6);
 
   return (
-    <section className="bg-surface px-6 py-24 md:py-32 lg:py-40">
+    <section className="defer-render bg-surface px-6 py-16 md:py-32 lg:py-40">
       <div className="mx-auto max-w-6xl">
         {/* Título */}
         <Reveal className="mb-16 text-center md:mb-20">
@@ -27,16 +27,16 @@ export default function ProjetosRecentes() {
                 href={`/portfolio/${projeto.id}`}
                 className="group relative block aspect-[4/5] overflow-hidden"
               >
-                <ResponsiveProjectImage
+                <ResponsiveImage
                   imagem={projeto.capa}
                   alt={projeto.nome}
                   fill
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  className="project-card-image object-cover"
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
                 {/* Overlay no hover */}
-                <div className="absolute inset-0 bg-cafe/0 transition-colors duration-500 group-hover:bg-cafe/55" />
-                <div className="absolute inset-0 flex flex-col items-center justify-center px-4 text-center text-white opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+                <div className="project-card-shade absolute inset-0" />
+                <div className="project-card-content absolute inset-0 flex flex-col items-center justify-center px-4 text-center text-white">
                   <span className="mb-2 text-xs uppercase tracking-[0.2em] text-white/70">
                     {categoriaLabel(projeto.categoria)}
                   </span>
@@ -56,7 +56,7 @@ export default function ProjetosRecentes() {
         <Reveal className="mt-16 text-center">
           <Link
             href="/portfolio"
-            className="inline-block border border-foreground px-8 py-3 text-xs uppercase tracking-[0.2em] text-foreground transition-colors duration-300 hover:bg-foreground hover:text-background"
+            className="inline-flex min-h-11 items-center border border-foreground px-8 py-3 text-xs uppercase tracking-[0.2em] text-foreground transition-colors duration-200 hover:bg-foreground hover:text-background"
           >
             {site.labels.maisProjetos}
           </Link>

@@ -30,6 +30,7 @@
 /* ---- Base ---------------------------------------------------------------- */
 html {
   scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
   /* impede scroll horizontal causado pelo estado pré-revelação dos slide-ins
      (Reveal direcionais entram deslizando de fora da viewport).
      `clip` — e não `hidden` — não estabelece um contêiner de rolagem
@@ -45,9 +46,25 @@ body {
   font-weight: 400;
   line-height: 1.65;
   overflow-x: clip;
+  min-width: 320px;
+  min-height: 100svh;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
 }
 
 h1,
@@ -60,6 +77,125 @@ h6 {
   font-weight: 300; /* leveza elegante, típica de alto padrão */
   line-height: 1.12;
   letter-spacing: 0.01em;
+  overflow-wrap: break-word;
+}
+
+/* ---- Viewports e areas seguras em dispositivos moveis ------------------- */
+.hero-viewport,
+.mobile-menu-viewport,
+.lightbox-viewport {
+  height: 100vh;
+  height: 100svh;
+}
+
+@supports (height: 100dvh) {
+  .hero-viewport,
+  .mobile-menu-viewport,
+  .lightbox-viewport {
+    height: 100dvh;
+  }
+}
+
+.safe-header {
+  padding-top: env(safe-area-inset-top);
+}
+
+.safe-menu {
+  padding:
+    max(5rem, calc(env(safe-area-inset-top) + 4rem))
+    max(1.5rem, env(safe-area-inset-right))
+    max(2rem, calc(env(safe-area-inset-bottom) + 1rem))
+    max(1.5rem, env(safe-area-inset-left));
+}
+
+.safe-cookie {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+
+.lightbox-shell {
+  padding:
+    max(0.75rem, calc(env(safe-area-inset-top) + 0.5rem))
+    max(0.75rem, env(safe-area-inset-right))
+    max(0.75rem, calc(env(safe-area-inset-bottom) + 0.5rem))
+    max(0.75rem, env(safe-area-inset-left));
+}
+
+.lightbox-image {
+  max-height: calc(100svh - 7rem);
+}
+
+@supports (height: 100dvh) {
+  .lightbox-image {
+    max-height: calc(100dvh - 7rem);
+  }
+}
+
+.lightbox-close {
+  top: max(0.75rem, env(safe-area-inset-top));
+  right: max(0.75rem, env(safe-area-inset-right));
+}
+
+.lightbox-counter {
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.touch-target {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.defer-render {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 800px;
+}
+
+/* Conteudo essencial dos cards permanece visivel em telas sem hover. */
+.project-card-shade {
+  background-color: rgb(33 32 31 / 42%);
+}
+
+.project-card-content {
+  opacity: 1;
+  transform: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project-card-image,
+  .project-card-shade,
+  .project-card-content {
+    transition-duration: 500ms;
+    transition-timing-function: ease-out;
+  }
+
+  .project-card-image {
+    transition-property: transform;
+  }
+
+  .project-card-shade {
+    background-color: transparent;
+    transition-property: background-color;
+  }
+
+  .project-card-content {
+    opacity: 0;
+    transform: translateY(0.75rem);
+    transition-property: opacity, transform;
+  }
+
+  .group:hover .project-card-image {
+    transform: scale(1.05);
+  }
+
+  .group:hover .project-card-shade {
+    background-color: rgb(33 32 31 / 55%);
+  }
+
+  .group:hover .project-card-content {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 /* Rótulos/eyebrows em caixa alta com tracking amplo */
@@ -116,6 +252,17 @@ summary:focus-visible,
 @media (scripting: none) {
   .reveal {
     opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .reveal[data-direction="left"],
+  .reveal[data-direction="right"] {
+    transform: translateY(20px);
+  }
+
+  .reveal.is-visible {
     transform: none;
   }
 }

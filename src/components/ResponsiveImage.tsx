@@ -1,7 +1,17 @@
-import type { ImagemProjetoOtimizada } from "@/data/projetos.imagens.generated";
+export interface ResponsiveImageVariant {
+  src: string;
+  largura: number;
+  altura: number;
+  bytes: number;
+}
 
-interface ResponsiveProjectImageProps {
-  imagem: ImagemProjetoOtimizada;
+export interface ResponsiveImageData {
+  webp: readonly ResponsiveImageVariant[];
+  avif: readonly ResponsiveImageVariant[];
+}
+
+interface ResponsiveImageProps {
+  imagem: ResponsiveImageData;
   alt: string;
   sizes: string;
   className?: string;
@@ -9,18 +19,18 @@ interface ResponsiveProjectImageProps {
   priority?: boolean;
 }
 
-function srcSet(variants: ImagemProjetoOtimizada["webp"]) {
+function srcSet(variants: readonly ResponsiveImageVariant[]) {
   return variants.map((variant) => `${variant.src} ${variant.largura}w`).join(", ");
 }
 
-export default function ResponsiveProjectImage({
+export default function ResponsiveImage({
   imagem,
   alt,
   sizes,
   className = "",
   fill = false,
   priority = false,
-}: ResponsiveProjectImageProps) {
+}: ResponsiveImageProps) {
   const fallback = imagem.webp.at(-1);
   if (!fallback) return null;
 

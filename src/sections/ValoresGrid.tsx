@@ -10,7 +10,7 @@ const icones = [FuncionalidadeIcon, EsteticaIcon, BemEstarIcon];
 
 export default function ValoresGrid() {
   return (
-    <section className="bg-background px-6 py-24 md:py-32 lg:py-40">
+    <section className="defer-render bg-background px-6 py-16 md:py-32 lg:py-40">
       <div className="mx-auto max-w-6xl">
         {/* Título */}
         <Reveal className="mb-16 text-center md:mb-20">
