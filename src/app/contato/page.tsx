@@ -90,18 +90,20 @@ export default function ContatoPage() {
                     href={c.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label="Abrir o endereço do escritório no Google Maps"
                     className="mt-3 inline-flex min-h-11 items-center border-b border-foreground text-xs uppercase tracking-[0.2em] transition-colors hover:text-muted"
                   >
                     Como chegar →
                   </a>
                 )}
                 {!pendente(c.mapsEmbed) ? (
-                  <div className="mt-6 aspect-video w-full overflow-hidden">
+                  <div className="mt-6 aspect-[4/3] w-full overflow-hidden bg-fendi/20 sm:aspect-video">
                     <iframe
                       src={c.mapsEmbed}
-                      title="Localização do escritório"
+                      title={`Mapa do escritório — ${c.endereco}`}
                       className="h-full w-full border-0"
                       loading="lazy"
+                      allowFullScreen
                       referrerPolicy="no-referrer-when-downgrade"
                     />
                   </div>

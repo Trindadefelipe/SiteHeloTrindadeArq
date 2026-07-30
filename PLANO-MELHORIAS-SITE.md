@@ -258,11 +258,35 @@ são suficientes para afirmar compatibilidade completa.
 
 ## Etapa 5 — Formulário de contato e mapa
 
+### Status de execução — implementação concluída; ativação pendente
+
+- Formulário preparado para envio AJAX ao Formspree, com endpoint incorporado
+  no build por `NEXT_PUBLIC_FORMSPREE_ENDPOINT` e exemplo em `.env.example`.
+- Validações implementadas para nome, e-mail, telefone opcional e mensagem, com
+  erros associados aos campos e foco automático no primeiro campo inválido.
+- Honeypot `_gotcha`, timeout de 15 segundos e trava por referência impedem spam
+  básico e submissões simultâneas ou duplicadas pelo botão.
+- Estados de envio, sucesso, falha e ausência de endpoint são anunciados por
+  tecnologias assistivas.
+- Consentimento expresso para retorno do contato foi incluído, com link para a
+  Política de Privacidade.
+- Link “Como chegar” e iframe responsivo do Google Maps são gerados a partir do
+  endereço confirmado e o mapa usa carregamento sob demanda. A URL do iframe
+  respondeu HTTP 200 na validação.
+- Builds com e sem variável de ambiente foram aprovados; o teste confirmou que
+  o endpoint configurado é incorporado ao HTML e não permanece no build seguinte.
+
+> Para cumprir integralmente o critério de aceite ainda são necessários o e-mail
+> destinatário, a criação/confirmação do formulário no Formspree, o texto final da
+> Política de Privacidade e uma mensagem real recebida após a publicação. Esses
+> dados externos não estão disponíveis no repositório e não foram inventados.
+
 ### Situação atual do formulário
 
-O formulário não envia mensagens. O componente está preparado para chamar um
-serviço externo, mas `site.formulario.endpoint` ainda está como `[PREENCHER]`.
-Sem endpoint, o botão somente mostra o aviso de que o envio não foi conectado.
+O formulário envia mensagens quando `NEXT_PUBLIC_FORMSPREE_ENDPOINT` está
+definido durante o build. No ambiente atual essa variável ainda não existe,
+porque o formulário e o e-mail destinatário precisam ser criados e confirmados
+na conta do cliente. Sem endpoint, o botão informa que o canal aguarda ativação.
 
 ### Estratégia recomendada para o formulário
 

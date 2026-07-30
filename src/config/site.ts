@@ -20,6 +20,13 @@ export const P = (descricao: string) => `[PREENCHER: ${descricao}]`;
 /** Retorna true se o valor ainda é um placeholder [PREENCHER]. Útil para esconder blocos vazios. */
 export const pendente = (valor: string) => valor.startsWith("[PREENCHER");
 
+const enderecoEscritorio =
+  "Av. Ayrton Senna da Silva, 1055 — Sala 1502, Londrina/PR";
+const enderecoMaps = encodeURIComponent(enderecoEscritorio);
+const endpointFormulario =
+  process.env.NEXT_PUBLIC_FORMSPREE_ENDPOINT?.trim() ||
+  P("endpoint do Formspree, ex.: https://formspree.io/f/xxxx");
+
 export const site = {
   // ---- Identidade -----------------------------------------------------------
   nome: "Helo Trindade Arquitetura",
@@ -131,7 +138,7 @@ export const site = {
   // ---- Contato --------------------------------------------------------------
   contato: {
     // Endereço real (manual de marca)
-    endereco: "Av. Ayrton Senna da Silva, 1055 — Sala 1502, Londrina/PR",
+    endereco: enderecoEscritorio,
     // Pendentes de confirmação com o cliente:
     telefone: P("telefone de contato, ex.: (43) 99999-9999"),
     email: P("e-mail de contato, ex.: contato@helotrindadearq.com.br"),
@@ -141,9 +148,9 @@ export const site = {
     whatsappMensagem:
       "Olá, vim pelo site e gostaria de conversar sobre um projeto de arquitetura.",
     // Link "Como Chegar" (Google Maps)
-    mapsUrl: P("link do Google Maps do escritório (Como Chegar)"),
-    // Embed do mapa (iframe src) — opcional
-    mapsEmbed: P("URL de embed do Google Maps (iframe), opcional"),
+    mapsUrl: `https://www.google.com/maps/search/?api=1&query=${enderecoMaps}`,
+    // Busca incorporada sem chave de API; o iframe é carregado sob demanda.
+    mapsEmbed: `https://www.google.com/maps?q=${enderecoMaps}&output=embed`,
   },
 
   // ---- Redes sociais --------------------------------------------------------
@@ -167,10 +174,10 @@ export const site = {
   },
 
   // ---- Formulário de contato ------------------------------------------------
-  // Sem back-end no plano estático (Hostinger). O envio será conectado a um
-  // serviço externo. Cole aqui o endpoint do Formspree/Web3Forms na Fase 4.
+  // Sem back-end Next.js na Hostinger: o endpoint é incorporado no build a
+  // partir de NEXT_PUBLIC_FORMSPREE_ENDPOINT, definido em `.env.local`.
   formulario: {
-    endpoint: P("endpoint do Formspree/Web3Forms, ex.: https://formspree.io/f/xxxx"),
+    endpoint: endpointFormulario,
   },
 } as const;
 

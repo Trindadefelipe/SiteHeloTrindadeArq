@@ -15,14 +15,19 @@ Depois de preencher, rode `npm run build` e republique (ver
 | `telefone` | Telefone de contato, ex.: `(43) 99999-9999` | Exibe telefone na página Contato |
 | `email` | E-mail, ex.: `contato@helotrindadearq.com.br` | Exibe e-mail e link de envio |
 | `whatsapp` | Número com DDI+DDD só dígitos, ex.: `5543999999999` | Ativa o botão de WhatsApp |
-| `mapsUrl` | Link "Como Chegar" do Google Maps | Ativa o botão "Como Chegar" |
-| `mapsEmbed` | *(opcional)* URL de embed do mapa (iframe) | Mostra o mapa embutido |
-| `endereco` | Confirmar endereço atual (hoje: Av. Ayrton Senna da Silva, 1055 — Sala 1502, Londrina/PR) | Endereço exibido |
+| `endereco` | Confirmar o ponto exato no Google Maps (hoje: Av. Ayrton Senna da Silva, 1055 — Sala 1502, Londrina/PR) | O link e o mapa já são gerados automaticamente pelo endereço |
 
 ## 2. Formulário de contato — `src/config/site.ts › formulario`
-| Campo | O que inserir |
-|---|---|
-| `endpoint` | Endpoint do **Formspree** ou **Web3Forms**, ex.: `https://formspree.io/f/xxxx`. Enquanto vazio, o formulário fica desativado (sem back-end no plano estático). |
+
+1. Criar o formulário no **Formspree** usando o e-mail real que receberá as mensagens.
+2. Confirmar esse e-mail no painel do Formspree e manter a proteção antispam ativa.
+3. Copiar `.env.example` para `.env.local` e substituir `SEU_FORM_ID` no valor
+   `NEXT_PUBLIC_FORMSPREE_ENDPOINT`.
+4. Executar `npm run build` novamente e enviar uma mensagem de teste pelo site.
+
+O endpoint é incorporado ao site no momento do build. Sem `.env.local`, a
+interface permanece disponível, mas informa de forma explícita que o canal de
+envio ainda aguarda ativação.
 
 ## 3. Rodapé — `src/config/site.ts › footer`
 | Campo | O que inserir |
@@ -51,7 +56,9 @@ correto **antes do `npm run build`**.
 
 ## 7. Política de Privacidade
 A página `/privacidade` está com um texto provisório ("será publicado em breve").
-Fornecer o texto final da política (LGPD) para substituir.
+Fornecer o texto final da política (LGPD) para substituir. O formulário já exige
+consentimento explícito e aponta para essa página, portanto o texto final deve ser
+publicado antes de ativar o endpoint em produção.
 
 ---
 

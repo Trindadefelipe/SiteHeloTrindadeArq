@@ -20,6 +20,10 @@ automaticamente ocultos no site — não aparecem quebrados para o visitante.
 
 ## 3. Gerar o site
 
+Se o formulário já estiver cadastrado no Formspree, crie `.env.local` a partir
+de `.env.example` e preencha `NEXT_PUBLIC_FORMSPREE_ENDPOINT` antes do build.
+Esse arquivo é local e não deve ser enviado ao Git nem à Hostinger.
+
 Na raiz do projeto:
 
 ```bash
