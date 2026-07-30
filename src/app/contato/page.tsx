@@ -4,12 +4,14 @@ import Reveal from "@/components/Reveal";
 import ContatoForm from "@/components/ContatoForm";
 import { site, pendente } from "@/config/site";
 import { InstagramIcon, WhatsappIcon } from "@/components/icons";
+import { criarMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contato",
-  description:
-    "Fale com a Helo Trindade Arquitetura e conte sobre o seu projeto de arquitetura e interiores de alto padrão.",
-};
+export const metadata: Metadata = criarMetadata({
+  titulo: "Contato",
+  descricao:
+    "Fale com a Helo Trindade Arquitetura em Londrina e conte sobre seu projeto residencial, comercial ou de interiores. Consulte endereço e canais de atendimento.",
+  caminho: "/contato/",
+});
 
 const c = site.contato;
 

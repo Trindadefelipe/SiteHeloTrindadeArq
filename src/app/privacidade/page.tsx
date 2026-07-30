@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
 import PagePlaceholder from "@/components/PagePlaceholder";
+import { criarMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Política de Privacidade",
-  description:
-    "Política de privacidade do site da Helo Trindade Arquitetura — como tratamos os dados enviados pelo site.",
+  ...criarMetadata({
+    titulo: "Política de Privacidade",
+    descricao:
+      "Política de privacidade do site da Helo Trindade Arquitetura — como tratamos os dados enviados pelo site.",
+    caminho: "/privacidade/",
+  }),
+  robots: { index: false, follow: true },
 };
 
 export default function PrivacidadePage() {

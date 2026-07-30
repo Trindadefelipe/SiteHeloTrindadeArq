@@ -3,11 +3,14 @@ import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import BrandPlaceholder from "@/components/BrandPlaceholder";
 import { site, pendente } from "@/config/site";
+import { criarMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Sobre",
-  description: site.sobre.subtitulo,
-};
+export const metadata: Metadata = criarMetadata({
+  titulo: "Sobre o escritório",
+  descricao:
+    "Conheça a Helo Trindade Arquitetura, escritório autoral em Londrina que une direção criativa, sensibilidade e excelência técnica em arquitetura e interiores.",
+  caminho: "/sobre/",
+});
 
 export default function SobrePage() {
   // não expõe blocos ainda [PREENCHER] (ex.: Visão) ao visitante

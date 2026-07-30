@@ -58,7 +58,7 @@ export default function PortfolioPage() {
               <div className="relative aspect-square overflow-hidden bg-marrom">
                 <ResponsiveImage
                   imagem={projeto.capa}
-                  alt={projeto.nome}
+                  alt={`${projeto.nome} — projeto de ${categoriaLabel(projeto.categoria).toLowerCase()}`}
                   fill
                   className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"

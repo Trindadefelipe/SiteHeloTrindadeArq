@@ -60,6 +60,18 @@ Fornecer o texto final da política (LGPD) para substituir. O formulário já ex
 consentimento explícito e aponta para essa página, portanto o texto final deve ser
 publicado antes de ativar o endpoint em produção.
 
+## 8. SEO local e ferramentas de busca
+
+- Confirmar o nome comercial exatamente como aparece no Google Business Profile.
+- Confirmar telefone, e-mail, horário de atendimento e URL definitiva do domínio.
+- Fornecer acesso administrativo ao Google Business Profile ou acompanhar a revisão.
+- Fornecer acesso ao DNS/domínio para verificar o Google Search Console.
+- Após publicar, enviar o sitemap no Search Console e configurar o Bing Webmaster Tools.
+- Confirmar coordenadas ou o ponto/Place ID exato do escritório no Google Maps.
+
+O procedimento técnico e a matriz de palavras-chave estão em
+[SEO-GEO.md](SEO-GEO.md).
+
 ---
 
 ## Opcionais (melhorias, não bloqueiam o lançamento)

@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { projetos, categoriaLabel } from "@/data/projetos";
-import { site } from "@/config/site";
 import Reveal from "@/components/Reveal";
 import GaleriaProjeto from "@/components/GaleriaProjeto";
 import ResponsiveImage from "@/components/ResponsiveImage";
+import JsonLd from "@/components/JsonLd";
+import {
+  breadcrumbJsonLd,
+  criarMetadata,
+  projetoJsonLd,
+} from "@/lib/seo";
 
 export function generateStaticParams() {
   return projetos.map((projeto) => ({ id: projeto.id }));
@@ -18,26 +23,19 @@ export async function generateMetadata({
   const { id } = await params;
   const projeto = projetos.find((p) => p.id === id);
   if (!projeto) return { title: "Projeto" };
-  const imagemSocial = projeto.destaque.webp.at(-1)?.src ?? projeto.destaque.lightbox.src;
-  return {
-    title: projeto.nome,
-    description: projeto.descricao,
-    openGraph: {
-      type: "article",
-      locale: "pt_BR",
-      siteName: site.nome,
-      url: `/portfolio/${projeto.id}/`,
-      title: `${projeto.nome} — ${categoriaLabel(projeto.categoria)}`,
-      description: projeto.descricao,
-      images: [{ url: imagemSocial, alt: projeto.nome }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: `${projeto.nome} — ${categoriaLabel(projeto.categoria)}`,
-      description: projeto.descricao,
-      images: [imagemSocial],
-    },
-  };
+  const categoria = categoriaLabel(projeto.categoria);
+  const descricao =
+    projeto.descricao ??
+    `${projeto.nome} é um projeto de ${categoria.toLowerCase()} que integra o portfólio da Helo Trindade Arquitetura.`;
+
+  return criarMetadata({
+    titulo: `${projeto.nome} — ${categoria}`,
+    descricao,
+    caminho: `/portfolio/${projeto.id}/`,
+    imagem: `/images/og/projetos/${projeto.id}.jpg`,
+    imagemAlt: `${projeto.nome}, projeto de ${categoria.toLowerCase()}`,
+    tipo: "article",
+  });
 }
 
 export default async function ProjetoPage({
@@ -72,14 +70,26 @@ export default async function ProjetoPage({
   ].slice(0, 2);
 
   const temFicha = projeto.localizacao || projeto.metragem || projeto.ano;
+  const categoria = categoriaLabel(projeto.categoria);
+  const descricao =
+    projeto.descricao ??
+    `${projeto.nome} é um projeto de ${categoria.toLowerCase()} que integra o portfólio da Helo Trindade Arquitetura.`;
 
   return (
     <main className="min-h-screen">
+      <JsonLd dados={projetoJsonLd(projeto, descricao, categoria)} />
+      <JsonLd
+        dados={breadcrumbJsonLd([
+          { nome: "Home", caminho: "/" },
+          { nome: "Portfólio", caminho: "/portfolio/" },
+          { nome: projeto.nome, caminho: `/portfolio/${projeto.id}/` },
+        ])}
+      />
       {/* Hero */}
       <div className="relative h-[52svh] min-h-80 w-full md:h-[60svh]">
         <ResponsiveImage
           imagem={projeto.destaque}
-          alt={projeto.nome}
+          alt={`${projeto.nome} — projeto de ${categoria.toLowerCase()}`}
           fill
           className="object-cover"
           priority
@@ -115,7 +125,7 @@ export default async function ProjetoPage({
 
           {/* Título */}
           <Reveal className="mb-10 md:mb-12">
-            <p className="eyebrow mb-3">{categoriaLabel(projeto.categoria)}</p>
+            <p className="eyebrow mb-3">{categoria}</p>
             <h1 className="text-4xl tracking-wide md:text-5xl lg:text-6xl">
               {projeto.nome}
             </h1>
@@ -146,14 +156,12 @@ export default async function ProjetoPage({
           )}
 
           {/* Descrição */}
-          {projeto.descricao && (
-            <Reveal className="mb-14 max-w-2xl md:mb-20">
-              <h2 className="mb-6 text-2xl tracking-wide md:text-3xl">Sobre o projeto</h2>
-              <p className="text-sm leading-relaxed text-muted md:text-base">
-                {projeto.descricao}
-              </p>
-            </Reveal>
-          )}
+          <Reveal className="mb-14 max-w-2xl md:mb-20">
+            <h2 className="mb-6 text-2xl tracking-wide md:text-3xl">Sobre o projeto</h2>
+            <p className="text-sm leading-relaxed text-muted md:text-base">
+              {descricao}
+            </p>
+          </Reveal>
 
           {/* Galeria masonry + lightbox */}
           <div className="mb-16 md:mb-24">
@@ -177,7 +185,7 @@ export default async function ProjetoPage({
                       <div className="relative aspect-[4/3] overflow-hidden bg-marrom">
                         <ResponsiveImage
                           imagem={p.capa}
-                          alt={p.nome}
+                          alt=""
                           fill
                           className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                           sizes="(max-width: 640px) 100vw, 50vw"

@@ -29,7 +29,7 @@ export default function ProjetosRecentes() {
               >
                 <ResponsiveImage
                   imagem={projeto.capa}
-                  alt={projeto.nome}
+                  alt={`${projeto.nome} — projeto de ${categoriaLabel(projeto.categoria).toLowerCase()}`}
                   fill
                   className="project-card-image object-cover"
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

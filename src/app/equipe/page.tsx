@@ -5,12 +5,14 @@ import Reveal from "@/components/Reveal";
 import BrandPlaceholder from "@/components/BrandPlaceholder";
 import { equipe } from "@/data/equipe";
 import { pendente } from "@/config/site";
+import { criarMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Equipe",
-  description:
-    "Direção criativa e rigor técnico: conheça quem assina os projetos da Helo Trindade Arquitetura.",
-};
+export const metadata: Metadata = criarMetadata({
+  titulo: "Equipe",
+  descricao:
+    "Conheça a equipe da Helo Trindade Arquitetura: direção criativa, gestão e desenvolvimento técnico de projetos de arquitetura e interiores em Londrina.",
+  caminho: "/equipe/",
+});
 
 export default function EquipePage() {
   return (

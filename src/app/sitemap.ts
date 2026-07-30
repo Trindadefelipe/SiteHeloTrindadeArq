@@ -12,20 +12,20 @@ export const dynamic = "force-static";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = site.url.replace(/\/$/, "");
   const url = (rota: string) => `${base}${rota}/`;
+  const ultimaAtualizacao = new Date("2026-07-30T00:00:00-03:00");
 
   const paginas: MetadataRoute.Sitemap = [
-    { url: url(""), changeFrequency: "monthly", priority: 1.0 },
-    { url: url("/portfolio"), changeFrequency: "monthly", priority: 0.9 },
-    { url: url("/sobre"), changeFrequency: "yearly", priority: 0.8 },
-    { url: url("/equipe"), changeFrequency: "yearly", priority: 0.7 },
-    { url: url("/contato"), changeFrequency: "yearly", priority: 0.7 },
-    { url: url("/privacidade"), changeFrequency: "yearly", priority: 0.3 },
+    { url: url(""), lastModified: ultimaAtualizacao },
+    { url: url("/portfolio"), lastModified: ultimaAtualizacao },
+    { url: url("/sobre"), lastModified: ultimaAtualizacao },
+    { url: url("/equipe"), lastModified: ultimaAtualizacao },
+    { url: url("/contato"), lastModified: ultimaAtualizacao },
   ];
 
   const projetosUrls: MetadataRoute.Sitemap = projetos.map((p) => ({
     url: url(`/portfolio/${p.id}`),
-    changeFrequency: "yearly",
-    priority: 0.6,
+    lastModified: ultimaAtualizacao,
+    images: [`${base}/images/og/projetos/${p.id}.jpg`],
   }));
 
   return [...paginas, ...projetosUrls];

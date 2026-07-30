@@ -328,6 +328,33 @@ credenciais protegidas no servidor, configuração de e-mail e manutenção.
 
 ## Etapa 6 — SEO estratégico e GEO
 
+### Status de execução — implementação técnica concluída em 30/07/2026
+
+- Metadados exclusivos e canonicals autorreferentes implementados nas 20 URLs
+  indexáveis; todas receberam Open Graph e Twitter Card coerentes.
+- Foram gerados 15 cards sociais JPEG de 1200 × 630, um para cada projeto, com
+  script reproduzível em `npm run generate:og`.
+- JSON-LD global identifica `Organization`, `ProfessionalService`,
+  `PostalAddress` e `WebSite`; cada case adiciona `CreativeWork` e
+  `BreadcrumbList` coerentes com o conteúdo visível.
+- Sitemap contém somente as 20 URLs canônicas, com `lastmod` real e 15 imagens de
+  projeto. A política provisória recebeu `noindex` e foi removida do sitemap.
+- `robots.txt` foi revisado e continua liberando o rastreamento, informando host e
+  sitemap.
+- Home recebeu conteúdo factual sobre arquitetura residencial, interiores,
+  projetos comerciais, clínicas, processo autoral e localização em Londrina.
+- Textos alternativos foram revisados: imagens informativas identificam projeto e
+  categoria; miniaturas redundantes e imagens decorativas usam alternativa vazia.
+- Build estático aprovado com 26 rotas. Auditoria nos HTML/XML finais encontrou
+  zero canonical ou OG URL divergente, zero título duplicado, zero descrição
+  ausente, zero JSON-LD inválido e cards corretos nos 15 projetos.
+- Estratégia, intenções de busca e operação pós-publicação foram documentadas em
+  `SEO-GEO.md`.
+
+> Search Console, Bing Webmaster Tools, Rich Results Test por URL publicada e
+> revisão do Google Business Profile dependem do domínio no ar e dos acessos do
+> cliente. Permanecem como ativação externa, não como pendência de código.
+
 ### Estratégia de pesquisa
 
 Mapear intenções de busca relevantes, como:

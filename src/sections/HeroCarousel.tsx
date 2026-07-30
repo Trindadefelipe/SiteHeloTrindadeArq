@@ -114,7 +114,7 @@ export default function HeroCarousel() {
           {(loaded.has(index) || index === current) && (
             <ResponsiveImage
               imagem={slide.image}
-              alt={`Projeto Helo Trindade ${index + 1}`}
+              alt=""
               fill
               className="object-cover"
               priority={index === 0}

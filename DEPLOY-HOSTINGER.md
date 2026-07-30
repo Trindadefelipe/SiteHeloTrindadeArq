@@ -76,6 +76,9 @@ raiz de `public_html`.
   Arquitetônico/Comercial/Interiores), uma página de projeto, Contato.
 - Teste em celular (menu, formulário, WhatsApp).
 - `https://SEU-DOMINIO/sitemap.xml` e `/robots.txt` devem abrir.
+- Confirme que a Home e uma página de projeto possuem canonical e dados
+  estruturados no [Rich Results Test](https://search.google.com/test/rich-results).
+- Envie `/sitemap.xml` no Google Search Console e acompanhe a indexação.
 - Cole a URL no **compartilhamento** do WhatsApp/Instagram/Facebook para ver o card
   (og:image). Se um card antigo aparecer, use o depurador do
   [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) para

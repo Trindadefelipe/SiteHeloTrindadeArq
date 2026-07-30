@@ -4,7 +4,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import InstagramSection from "@/components/InstagramSection";
 import CookieBanner from "@/components/CookieBanner";
+import JsonLd from "@/components/JsonLd";
 import { site } from "@/config/site";
+import { organizacaoJsonLd } from "@/lib/seo";
 import "./globals.css";
 
 /**
@@ -57,13 +59,23 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: site.nome }],
   creator: site.nome,
-  robots: { index: true, follow: true },
+  alternates: { canonical: "/" },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    // Sem `url` fixo aqui: seria herdado pelas páginas internas apontando sempre
-    // para a home. As páginas de projeto definem o próprio og:url.
     type: "website",
     locale: "pt_BR",
     siteName: site.nome,
+    url: "/",
     title: tituloPadrao,
     description: site.descricao,
     images: [
@@ -91,6 +103,7 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" data-scroll-behavior="smooth" className={zalando.variable}>
       <body>
+        <JsonLd dados={organizacaoJsonLd()} />
         <Header />
         {children}
         <InstagramSection />

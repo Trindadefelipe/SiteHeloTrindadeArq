@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { criarMetadata } from "@/lib/seo";
+import { site } from "@/config/site";
 
 /**
  * A página de listagem do portfólio é um Client Component (usa filtros com
@@ -6,15 +8,19 @@ import type { Metadata } from "next";
  * a metadata da rota /portfolio. As páginas de projeto (/portfolio/[id])
  * sobrescrevem com o seu próprio `generateMetadata`.
  */
+const metadataPortfolio = criarMetadata({
+  titulo: "Portfólio de arquitetura e interiores",
+  descricao:
+    "Conheça projetos residenciais, comerciais, clínicas e interiores assinados pela Helo Trindade Arquitetura em Londrina, com estética autoral e rigor técnico.",
+  caminho: "/portfolio/",
+});
+
 export const metadata: Metadata = {
-  // `default` cobre a própria /portfolio; `template` propaga o sufixo às páginas
-  // de projeto (/portfolio/[id]), que só definem o nome do projeto como título.
+  ...metadataPortfolio,
   title: {
-    default: "Portfólio",
-    template: "%s · Helo Trindade Arquitetura",
+    default: "Portfólio de arquitetura e interiores",
+    template: `%s · ${site.nome}`,
   },
-  description:
-    "Projetos de arquitetura, interiores e comerciais assinados pela Helo Trindade — leitura estética, sensibilidade e rigor técnico.",
 };
 
 export default function PortfolioLayout({

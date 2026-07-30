@@ -77,7 +77,7 @@ export default function Footer() {
                     <span className="relative h-12 w-12 flex-none overflow-hidden bg-marrom">
                       <ResponsiveImage
                         imagem={p.capa}
-                        alt={p.nome}
+                        alt=""
                         fill
                         sizes="48px"
                         className="object-cover opacity-80 group-hover:opacity-100 transition-opacity"
