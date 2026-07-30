@@ -114,6 +114,10 @@ h6 {
   padding-right: max(1rem, env(safe-area-inset-right));
 }
 
+html[data-cookie-consent="accepted"] .cookie-banner {
+  display: none;
+}
+
 .lightbox-shell {
   padding:
     max(0.75rem, calc(env(safe-area-inset-top) + 0.5rem))

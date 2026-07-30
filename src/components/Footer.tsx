@@ -11,7 +11,7 @@ export default function Footer() {
   const c = site.contato;
 
   return (
-    <footer className="defer-render bg-surface-dark text-algodao/70">
+    <footer className="bg-surface-dark text-algodao/70">
       <div className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-20">
         {/* Marca */}
         <div className="flex flex-col items-center text-center gap-5 pb-14 border-b border-algodao/10">
@@ -129,11 +129,11 @@ export default function Footer() {
       {/* Barra inferior */}
       <div className="border-t border-algodao/10">
         <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-3 px-6 py-6 sm:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] md:px-12">
-          <p className="text-center text-xs tracking-wide text-algodao/40 sm:col-start-2">
+          <p className="text-center text-xs tracking-wide text-algodao/70 sm:col-start-2">
             © {ano} {site.footer.copyright} — Todos os direitos reservados
           </p>
           {!pendente(site.footer.creditoDesenvolvimento) && (
-            <p className="text-center text-xs text-algodao/40 sm:col-start-3 sm:justify-self-end sm:text-right">
+            <p className="text-center text-xs text-algodao/70 sm:col-start-3 sm:justify-self-end sm:text-right">
               {site.footer.creditoDesenvolvimento}
             </p>
           )}

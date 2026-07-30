@@ -67,8 +67,8 @@ export const site = {
   // cada um nas 4 cores da marca. Use a variante clara sobre fundos escuros
   // e a escura sobre fundos claros.
   logos: {
-    principalClaro: "/images/logo/logo-principal-claro.png", // Algodão (fundo escuro)
-    principalEscuro: "/images/logo/logo-principal-escuro.png", // Café (fundo claro)
+    principalClaro: "/images/logo/logo-principal-claro-297.webp", // Algodão (fundo escuro)
+    principalEscuro: "/images/logo/logo-principal-escuro-297.webp", // Café (fundo claro)
     principalFendi: "/images/logo/logo-principal-fendi.png",
     principalMarrom: "/images/logo/logo-principal-marrom.png",
     monogramaClaro: "/images/logo/monograma-claro.png",

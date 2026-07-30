@@ -427,6 +427,34 @@ O trabalho de GEO deve priorizar:
 
 ## Etapa 7 — Homologação, publicação e monitoramento
 
+### Status de execução — homologação técnica concluída em 30/07/2026
+
+- Build estático e TypeScript aprovados com Next.js 16.2.12.
+- Validador automatizado aprovado para 15 projetos, 2.867 imagens
+  manifestadas, 24 arquivos HTML e 20 URLs indexáveis no sitemap.
+- Links internos, redirects, rotas removidas, canonicals, JSON-LD, robots,
+  sitemap, mapa, estrutura do formulário e arquivos de deploy validados.
+- Lighthouse local com acessibilidade, boas práticas e SEO em 100/100 nos
+  perfis mobile e desktop; desempenho desktop em 99/100. A medição mobile
+  deve ser repetida no domínio publicado, onde cache, rede e infraestrutura
+  reais determinam o Core Web Vitals.
+- Auditoria npm das dependências de produção concluída com zero
+  vulnerabilidades conhecidas. Alertas remanescentes pertencem somente às
+  ferramentas locais de lint e não são enviados em `out/`.
+- Versão final de `out/` gerada, incluindo `.htaccess`, compressão, cache e
+  redirects.
+
+Pendências externas para concluir publicação e monitoramento:
+
+- preencher e testar o endpoint real do formulário;
+- receber telefone, e-mail e WhatsApp do cliente;
+- obter aprovação visual e de conteúdo;
+- criar backup e publicar na Hostinger;
+- validar o domínio publicado e configurar Search Console/Business Profile.
+
+Os resultados detalhados e o roteiro de aceite estão em
+[HOMOLOGACAO-ETAPA-7.md](HOMOLOGACAO-ETAPA-7.md).
+
 ### Validações
 
 - Build de produção e TypeScript.

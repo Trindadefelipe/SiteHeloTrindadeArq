@@ -1,6 +1,16 @@
 # Pagina de erro gerada pelo export estatico do Next.js.
 ErrorDocument 404 /404.html
 
+# O export estático do Next 16 grava o payload final de cada rota em
+# `__next.rota/__PAGE__.txt`, mas o prefetch solicita
+# `__next.rota.__PAGE__.txt`. Esta regra entrega o arquivo existente sem gerar
+# 404 no console e preserva a navegação client-side.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^(.*/)?(__next\.[^/]+)\.__PAGE__\.txt$ $1$2/__PAGE__.txt [L]
+</IfModule>
+
 # URLs do portfolio substituidas ou removidas na atualizacao de projetos.
 Redirect 301 /portfolio/le-reve/ /portfolio/le-reve-jr/
 Redirect gone /portfolio/acacia-imperial/

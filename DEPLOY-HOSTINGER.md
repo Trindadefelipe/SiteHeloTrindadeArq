@@ -28,10 +28,21 @@ Na raiz do projeto:
 
 ```bash
 npm run build
+npm run validate:site
 ```
 
 Isso cria/atualiza a pasta **`out/`** com o site completo (HTML de cada página,
 CSS, JS, imagens, `sitemap.xml`, `robots.txt`, `og-image.jpg`, favicon).
+O segundo comando confere manifesto de imagens, links, rotas, redirects,
+canonicals, JSON-LD, sitemap, formulário e arquivos essenciais de publicação.
+
+Para revisar localmente exatamente o conteúdo de `out/`, execute:
+
+```bash
+npm run preview:static
+```
+
+e abra `http://127.0.0.1:4173`.
 
 > Windows: se aparecer `EBUSY` ao limpar a pasta `out`, feche programas que possam
 > estar lendo a pasta (antivírus/indexador/preview) e rode o build de novo.
