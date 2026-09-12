@@ -8,7 +8,7 @@ import PageHeader from "@/components/PageHeader";
 import { site } from "@/config/site";
 
 export default function PortfolioPage() {
-  const [filtro, setFiltro] = useState<string>("todos");
+  const [filtro, setFiltro] = useState<string>("arquitetonico");
 
   const filtrados =
     filtro === "todos"
@@ -21,6 +21,7 @@ export default function PortfolioPage() {
         eyebrow="Portfólio"
         titulo="Projetos"
         descricao="Uma seleção de projetos que refletem quem vive neles — leitura estética, sensibilidade e rigor técnico."
+        center={true}
       />
 
       {/* Filtros */}

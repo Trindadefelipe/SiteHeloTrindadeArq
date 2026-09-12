@@ -11,7 +11,7 @@ import { site } from "@/config/site";
 const metadataPortfolio = criarMetadata({
   titulo: "Portfólio de arquitetura e interiores",
   descricao:
-    "Conheça projetos residenciais, comerciais, clínicas e interiores assinados pela Helo Trindade Arquitetura em Londrina, com estética autoral e rigor técnico.",
+    "Conheça projetos residenciais, comerciais, clínicas e interiores assinados pela H.Trindade Arquitetura em Londrina, com estética autoral e rigor técnico.",
   caminho: "/portfolio/",
 });
 

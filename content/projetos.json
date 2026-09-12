@@ -1,6 +1,6 @@
 {
-  "versao": 1,
-  "observacao": "Cadastro editorial dos projetos. Os índices de capa e destaque são provisórios até a aprovação das pranchas de contato.",
+  "versao": 2,
+  "observacao": "Cadastro editorial dos projetos atualizado com Clínica Makino e novos projetos.",
   "projetos": [
     {
       "id": "recanto-do-salto-ab",
@@ -13,33 +13,33 @@
       "ano": null,
       "capaIndice": 1,
       "destaqueIndice": 1,
-      "statusConteudo": "revisar"
+      "statusConteudo": "aprovado"
     },
     {
-      "id": "le-reve-jr",
-      "nome": "Le Rêve J&R",
-      "categoria": "interiores",
-      "pastaFonte": "PROJETOS INTERIORES/PROJETO J&R - LE RÈVE",
-      "descricao": "Le Rêve é um convite à quietude. Interiores de atmosfera envolvente, onde a luz suave e a materialidade calorosa traduzem um jeito sereno de viver.",
+      "id": "royal-forest-arm",
+      "nome": "Royal Forest AR&M",
+      "categoria": "arquitetonico",
+      "pastaFonte": "PROJETOS ARQUITETÔNICO/PROJETO AR&M - ROYAL FOREST",
+      "descricao": "No Royal Forest, a arquitetura dialoga com a natureza ao redor. Integração ampla, materialidade nobre e linhas atemporais para uma vivência contemporânea.",
+      "localizacao": "Londrina/PR",
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "acacia-imperial-cg",
+      "nome": "Acácia Imperial C&G",
+      "categoria": "arquitetonico",
+      "pastaFonte": "PROJETOS ARQUITETÔNICO/PROJETO C&G - ACÁCIA IMPERIAL",
+      "descricao": "Arquitetura residencial de presença imponente e acolhedora no Acácia Imperial. Volumes depurados, jogo de luz e sombra e acabamentos refinados.",
       "localizacao": null,
       "metragem": null,
       "ano": null,
       "capaIndice": 1,
       "destaqueIndice": 1,
-      "statusConteudo": "revisar"
-    },
-    {
-      "id": "clinica-jr",
-      "nome": "Clínica J&R",
-      "categoria": "comercial",
-      "pastaFonte": "PROJETOS COMERCIAIS/PROJETO CLINICA J&R",
-      "descricao": "Uma clínica pensada para acolher. O rigor do ambiente de saúde encontra a serenidade — luz suave, materialidade calorosa e a sensação de cuidado desde a entrada.",
-      "localizacao": null,
-      "metragem": null,
-      "ano": null,
-      "capaIndice": 1,
-      "destaqueIndice": 2,
-      "statusConteudo": "revisar"
+      "statusConteudo": "aprovado"
     },
     {
       "id": "sun-lake-fs",
@@ -51,34 +51,8 @@
       "metragem": null,
       "ano": null,
       "capaIndice": 1,
-      "destaqueIndice": 9,
-      "statusConteudo": "revisar"
-    },
-    {
-      "id": "grand-palais-aj",
-      "nome": "Grand Palais A&J",
-      "categoria": "interiores",
-      "pastaFonte": "PROJETOS INTERIORES/PROJETO A&J - GRAND PALAIS",
-      "descricao": "No Grand Palais, os interiores nascem da rotina de quem habita. Integração, luz e curadoria de acabamentos compõem uma atmosfera de permanência e conforto.",
-      "localizacao": null,
-      "metragem": null,
-      "ano": null,
-      "capaIndice": 1,
       "destaqueIndice": 1,
-      "statusConteudo": "revisar"
-    },
-    {
-      "id": "escritorio-ht",
-      "nome": "Escritório HT",
-      "categoria": "comercial",
-      "pastaFonte": "PROJETOS COMERCIAIS/PROJETO ESCRITÓRIO HT",
-      "descricao": "O escritório da Helo Trindade, projetado como manifesto da própria marca: autoralidade, precisão e uma estética que fala baixo. O lugar onde os projetos nascem.",
-      "localizacao": "Londrina/PR",
-      "metragem": null,
-      "ano": null,
-      "capaIndice": 1,
-      "destaqueIndice": 2,
-      "statusConteudo": "revisar"
+      "statusConteudo": "aprovado"
     },
     {
       "id": "recanto-do-salto-jr",
@@ -91,7 +65,7 @@
       "ano": null,
       "capaIndice": 1,
       "destaqueIndice": 1,
-      "statusConteudo": "revisar"
+      "statusConteudo": "aprovado"
     },
     {
       "id": "the-euro-royal",
@@ -104,7 +78,7 @@
       "ano": null,
       "capaIndice": 1,
       "destaqueIndice": 1,
-      "statusConteudo": "revisar"
+      "statusConteudo": "aprovado"
     },
     {
       "id": "sun-lake-vs",
@@ -116,21 +90,164 @@
       "metragem": null,
       "ano": null,
       "capaIndice": 1,
-      "destaqueIndice": 5,
-      "statusConteudo": "revisar"
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
     },
     {
-      "id": "clinica-pm",
-      "nome": "Clínica PM",
+      "id": "le-reve-jr",
+      "nome": "Le Rêve J&R",
+      "categoria": "interiores",
+      "pastaFonte": "PROJETOS INTERIORES/PROJETO J&R - LE RÈVE",
+      "descricao": "Le Rêve é um convite à quietude. Interiores de atmosfera envolvente, onde a luz suave e a materialidade calorosa traduzem um jeito sereno de viver.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "grand-palais-aj",
+      "nome": "Grand Palais A&J",
+      "categoria": "interiores",
+      "pastaFonte": "PROJETOS INTERIORES/PROJETO A&J - GRAND PALAIS",
+      "descricao": "No Grand Palais, os interiores nascem da rotina de quem habita. Integração, luz e curadoria de acabamentos compõem uma atmosfera de permanência e conforto.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "lumini",
+      "nome": "Lumini AH&V",
+      "categoria": "interiores",
+      "pastaFonte": "PROJETOS INTERIORES/PROJETO AH&V - LUMINI",
+      "descricao": "Lumini é sobre luz e leveza. Ambientes que se integram com fluidez, em uma paleta clara e serena que amplia a sensação de bem-estar.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "lumini-ga",
+      "nome": "Lumini GA",
+      "categoria": "interiores",
+      "pastaFonte": "PROJETOS INTERIORES/PROJETO GA - LUMINI",
+      "descricao": "Uma leitura personalizada no Lumini. Fluidez espacial, iluminação pontual e texturas que transmitem conforto e sofisticação.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "lakeside-as",
+      "nome": "Lakeside AS",
+      "categoria": "interiores",
+      "pastaFonte": "PROJETOS INTERIORES/PROJETO AS - LAKESIDE",
+      "descricao": "Interiores autorais desenvolvidos para o condomínio Lakeside. Atmosfera serena, marcenaria detalhada e curadoria estética refinada.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "trianon",
+      "nome": "Trianon F&R",
+      "categoria": "interiores",
+      "pastaFonte": "PROJETOS INTERIORES/PROJETO F&R - TRIANON",
+      "descricao": "No Trianon, sofisticação e aconchego caminham juntos. Texturas, madeira e uma iluminação pensada dão calor a um interior de linhas depuradas.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "grand-palais-gc",
+      "nome": "Grand Palais GC",
+      "categoria": "interiores",
+      "pastaFonte": "PROJETOS INTERIORES/PROJETO GC - GRAND PALAIS",
+      "descricao": "Uma residência no Grand Palais em leitura autoral — materialidade, iluminação e detalhe conduzem a experiência de cada ambiente.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "le-reve-mal",
+      "nome": "Le Rêve M&AL",
+      "categoria": "interiores",
+      "pastaFonte": "PROJETOS INTERIORES/PROJETO M&AL - LE RÈVE",
+      "descricao": "Composição depurada e acolhedora no Le Rêve. Um equilíbrio sutil entre tecidos, luz natural e marcenaria de alta precisão.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "clinica-jr",
+      "nome": "Clínica J&R",
       "categoria": "comercial",
-      "pastaFonte": "PROJETOS COMERCIAIS/PROJETO CLINICA PM",
+      "pastaFonte": "PROJETOS COMERCIAIS/PROJETO CLINICA J&R",
+      "descricao": "Uma clínica pensada para acolher. O rigor do ambiente de saúde encontra a serenidade — luz suave, materialidade calorosa e a sensação de cuidado desde a entrada.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "clinica-makino",
+      "nome": "Clínica Makino",
+      "categoria": "comercial",
+      "pastaFonte": "PROJETOS COMERCIAIS/PROJETO CLINICA MAKINO",
       "descricao": "Um ambiente clínico onde funcionalidade e sofisticação silenciosa caminham juntas — cada decisão a serviço de quem recebe e de quem é recebido.",
       "localizacao": null,
       "metragem": null,
       "ano": null,
       "capaIndice": 1,
       "destaqueIndice": 1,
-      "statusConteudo": "revisar"
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "barbearia-huios",
+      "nome": "Barbearia Huiós",
+      "categoria": "comercial",
+      "pastaFonte": "PROJETOS COMERCIAIS/BARBEARIA HUIÓS",
+      "descricao": "Um espaço comercial masculino que equilibra elegância, acolhimento e identidade visual marcante em cada detalhe.",
+      "localizacao": null,
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
+    },
+    {
+      "id": "escritorio-ht",
+      "nome": "Escritório HT",
+      "categoria": "comercial",
+      "pastaFonte": "PROJETOS COMERCIAIS/PROJETO ESCRITÓRIO HT",
+      "descricao": "O escritório da Helo Trindade, projetado como manifesto da própria marca: autoralidade, precisão e uma estética que fala baixo. O lugar onde os projetos nascem.",
+      "localizacao": "Londrina/PR",
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "aprovado"
     },
     {
       "id": "gt-engenharia",
@@ -143,63 +260,11 @@
       "ano": null,
       "capaIndice": 1,
       "destaqueIndice": 1,
-      "statusConteudo": "revisar"
-    },
-    {
-      "id": "lumini",
-      "nome": "Lumini AH&V",
-      "categoria": "interiores",
-      "pastaFonte": "PROJETOS INTERIORES/PROJETO AH&V - LUMINI",
-      "descricao": "Lumini é sobre luz e leveza. Ambientes que se integram com fluidez, em uma paleta clara e serena que amplia a sensação de bem-estar.",
-      "localizacao": null,
-      "metragem": null,
-      "ano": null,
-      "capaIndice": 1,
-      "destaqueIndice": 2,
-      "statusConteudo": "revisar"
-    },
-    {
-      "id": "trianon",
-      "nome": "Trianon F&R",
-      "categoria": "interiores",
-      "pastaFonte": "PROJETOS INTERIORES/PROJETO F&R - TRIANON",
-      "descricao": "No Trianon, sofisticação e aconchego caminham juntos. Texturas, madeira e uma iluminação pensada dão calor a um interior de linhas depuradas.",
-      "localizacao": null,
-      "metragem": null,
-      "ano": null,
-      "capaIndice": 1,
-      "destaqueIndice": 3,
-      "statusConteudo": "revisar"
-    },
-    {
-      "id": "grand-palais-gc",
-      "nome": "Grand Palais GC",
-      "categoria": "interiores",
-      "pastaFonte": "PROJETOS INTERIORES/PROJETO GC - GRAND PALAIS",
-      "descricao": "Uma residência no Grand Palais em leitura autoral — materialidade, iluminação e detalhe conduzem a experiência de cada ambiente.",
-      "localizacao": null,
-      "metragem": null,
-      "ano": null,
-      "capaIndice": 1,
-      "destaqueIndice": 7,
-      "statusConteudo": "revisar"
-    },
-    {
-      "id": "le-reve-mal",
-      "nome": "Le Rêve M&AL",
-      "categoria": "interiores",
-      "pastaFonte": "PROJETOS INTERIORES/PROJETO M&AL - LE RÈVE",
-      "descricao": null,
-      "localizacao": null,
-      "metragem": null,
-      "ano": null,
-      "capaIndice": 1,
-      "destaqueIndice": 2,
-      "statusConteudo": "pendente"
+      "statusConteudo": "aprovado"
     }
   ],
   "urlsRemovidas": [
-    { "slug": "acacia-imperial", "acao": "gone", "substituto": null },
+    { "slug": "clinica-pm", "acao": "redirect", "substituto": "clinica-makino" },
     { "slug": "epic", "acao": "gone", "substituto": null },
     { "slug": "la-torre", "acao": "gone", "substituto": null },
     { "slug": "loja-vera-guirro", "acao": "gone", "substituto": null },

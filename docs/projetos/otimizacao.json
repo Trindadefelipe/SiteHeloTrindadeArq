@@ -1,106 +1,136 @@
 {
-  "geradoEm": "2026-07-30T00:47:47.364Z",
+  "geradoEm": "2026-09-12T16:04:33.051Z",
   "largurasResponsivas": [
     480,
     960,
     1600
   ],
   "lightboxMaximo": 3200,
-  "totalProjetos": 15,
-  "totalImagens": 409,
-  "bytesFonte": 3423494065,
-  "bytesPublicados": 574319732,
-  "reducaoPercentual": 83.22,
+  "totalProjetos": 20,
+  "totalImagens": 520,
+  "bytesFonte": 3819226864,
+  "bytesPublicados": 688708991,
+  "reducaoPercentual": 81.97,
   "projetos": [
     {
       "id": "recanto-do-salto-ab",
-      "totalImagens": 47,
-      "bytesFonte": 298361193,
-      "bytesPublicados": 77832228
+      "totalImagens": 39,
+      "bytesFonte": 247463248,
+      "bytesPublicados": 63427587
     },
     {
-      "id": "le-reve-jr",
-      "totalImagens": 25,
-      "bytesFonte": 144156038,
-      "bytesPublicados": 31394550
+      "id": "royal-forest-arm",
+      "totalImagens": 22,
+      "bytesFonte": 229796405,
+      "bytesPublicados": 35479060
     },
     {
-      "id": "clinica-jr",
-      "totalImagens": 20,
-      "bytesFonte": 186318008,
-      "bytesPublicados": 20440230
+      "id": "acacia-imperial-cg",
+      "totalImagens": 30,
+      "bytesFonte": 158304815,
+      "bytesPublicados": 41024724
     },
     {
       "id": "sun-lake-fs",
-      "totalImagens": 14,
-      "bytesFonte": 282831361,
-      "bytesPublicados": 14931585
-    },
-    {
-      "id": "grand-palais-aj",
-      "totalImagens": 35,
-      "bytesFonte": 417424746,
-      "bytesPublicados": 63741182
-    },
-    {
-      "id": "escritorio-ht",
-      "totalImagens": 9,
-      "bytesFonte": 14665029,
-      "bytesPublicados": 6742987
+      "totalImagens": 11,
+      "bytesFonte": 217107974,
+      "bytesPublicados": 11282666
     },
     {
       "id": "recanto-do-salto-jr",
-      "totalImagens": 42,
-      "bytesFonte": 575465480,
-      "bytesPublicados": 74867123
+      "totalImagens": 38,
+      "bytesFonte": 493219714,
+      "bytesPublicados": 62865339
     },
     {
       "id": "the-euro-royal",
-      "totalImagens": 11,
-      "bytesFonte": 77226756,
-      "bytesPublicados": 24246643
+      "totalImagens": 10,
+      "bytesFonte": 70498869,
+      "bytesPublicados": 22062438
     },
     {
       "id": "sun-lake-vs",
       "totalImagens": 14,
       "bytesFonte": 304416142,
-      "bytesPublicados": 17343799
+      "bytesPublicados": 17394874
     },
     {
-      "id": "clinica-pm",
-      "totalImagens": 26,
-      "bytesFonte": 1787983,
-      "bytesPublicados": 4656793
+      "id": "le-reve-jr",
+      "totalImagens": 25,
+      "bytesFonte": 144156038,
+      "bytesPublicados": 31364185
     },
     {
-      "id": "gt-engenharia",
-      "totalImagens": 13,
-      "bytesFonte": 81813401,
-      "bytesPublicados": 24527508
+      "id": "grand-palais-aj",
+      "totalImagens": 33,
+      "bytesFonte": 391191222,
+      "bytesPublicados": 58247176
     },
     {
       "id": "lumini",
       "totalImagens": 21,
       "bytesFonte": 116154229,
-      "bytesPublicados": 31246977
+      "bytesPublicados": 31212648
+    },
+    {
+      "id": "lumini-ga",
+      "totalImagens": 39,
+      "bytesFonte": 199877440,
+      "bytesPublicados": 41011829
+    },
+    {
+      "id": "lakeside-as",
+      "totalImagens": 35,
+      "bytesFonte": 192868163,
+      "bytesPublicados": 39331225
     },
     {
       "id": "trianon",
-      "totalImagens": 36,
-      "bytesFonte": 172479392,
-      "bytesPublicados": 38693256
+      "totalImagens": 35,
+      "bytesFonte": 167951907,
+      "bytesPublicados": 38446364
     },
     {
       "id": "grand-palais-gc",
       "totalImagens": 52,
       "bytesFonte": 296930608,
-      "bytesPublicados": 67712734
+      "bytesPublicados": 68156846
     },
     {
       "id": "le-reve-mal",
-      "totalImagens": 44,
-      "bytesFonte": 453463699,
-      "bytesPublicados": 75942137
+      "totalImagens": 30,
+      "bytesFonte": 180771849,
+      "bytesPublicados": 47574274
+    },
+    {
+      "id": "clinica-jr",
+      "totalImagens": 19,
+      "bytesFonte": 98448704,
+      "bytesPublicados": 14971684
+    },
+    {
+      "id": "clinica-makino",
+      "totalImagens": 26,
+      "bytesFonte": 1787983,
+      "bytesPublicados": 4822160
+    },
+    {
+      "id": "barbearia-huios",
+      "totalImagens": 19,
+      "bytesFonte": 134794487,
+      "bytesPublicados": 26257663
+    },
+    {
+      "id": "escritorio-ht",
+      "totalImagens": 9,
+      "bytesFonte": 91673666,
+      "bytesPublicados": 9571979
+    },
+    {
+      "id": "gt-engenharia",
+      "totalImagens": 13,
+      "bytesFonte": 81813401,
+      "bytesPublicados": 24204270
     }
   ]
 }

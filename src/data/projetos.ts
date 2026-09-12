@@ -74,10 +74,10 @@ export const projetos: Projeto[] = (catalogo.projetos as ProjetoCatalogo[]).map(
 );
 
 export const categoriasFiltro = [
-  { value: "todos", label: "Todos" },
   { value: "arquitetonico", label: "Arquitetônico" },
-  { value: "comercial", label: "Comercial" },
   { value: "interiores", label: "Interiores" },
+  { value: "comercial", label: "Comercial" },
+  { value: "todos", label: "Todos" },
 ] as const;
 
 export function categoriaLabel(cat: string): string {

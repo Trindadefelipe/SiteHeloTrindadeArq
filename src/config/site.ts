@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- *  CONFIG CENTRAL DO SITE — Helo Trindade Arquitetura
+ *  CONFIG CENTRAL DO SITE — H.Trindade Arquitetura
  * ============================================================================
  *  Este é o ÚNICO arquivo que você precisa editar para trocar textos, contatos,
  *  redes sociais, links do Instagram e informações da marca.
@@ -9,8 +9,8 @@
  *  Todos eles estão listados no final do arquivo (PENDENCIAS) e no guia de
  *  entrega. Procure por "PREENCHER" para achar rapidamente.
  *
- *  Fonte do conteúdo: manual de marca "Universo de Marca — Helo Trindade
- *  Arquitetura" (visual_HeloTrindade/apresentacao.pdf). Nada foi inventado.
+ *  Fonte do conteúdo: manual de marca "Universo de Marca — H.Trindade
+ *  Arquitetura". Nada foi inventado.
  * ============================================================================
  */
 
@@ -29,8 +29,8 @@ const endpointFormulario =
 
 export const site = {
   // ---- Identidade -----------------------------------------------------------
-  nome: "Helo Trindade Arquitetura",
-  nomeCurto: "Helo Trindade",
+  nome: "H.Trindade Arquitetura",
+  nomeCurto: "H.Trindade",
   slogan: "Arquitetura com alma.",
   // Domínio pretendido (a confirmar na compra na Hostinger)
   url: "https://helotrindadearq.com.br",
@@ -62,8 +62,8 @@ export const site = {
     "Espaços precisam fazer sentido antes de impressionar.",
   ],
 
-  // ---- Logos (oficiais, extraídas de visual_HeloTrindade) -------------------
-  // Wordmark principal "HeloTRINDADE · ARQUITETURA" e monograma "H.",
+  // ---- Logos (oficiais H. TRINDADE) -----------------------------------------
+  // Wordmark principal "H.TRINDADE · ARQUITETURA" e monograma "H.",
   // cada um nas 4 cores da marca. Use a variante clara sobre fundos escuros
   // e a escura sobre fundos claros.
   logos: {
@@ -74,7 +74,7 @@ export const site = {
     monogramaClaro: "/images/logo/monograma-claro.png",
     monogramaEscuro: "/images/logo/monograma-escuro.png",
     monogramaFendi: "/images/logo/monograma-fendi.png",
-    curtoClaro: "/images/logo/logo-curto-claro.png", // wordmark curto "TRINDADE"
+    curtoClaro: "/images/logo/logo-curto-claro.png", // wordmark curto
   },
 
   // ---- Rótulos reutilizáveis (CTAs) -----------------------------------------
@@ -89,7 +89,7 @@ export const site = {
   sobreResumo: {
     titulo: "Sobre",
     paragrafos: [
-      "A Helo Trindade é um escritório autoral de arquitetura e interiores que une direção criativa, sofisticação silenciosa e excelência técnica.",
+      "A H.Trindade Arquitetura é um escritório autoral de arquitetura e interiores que une direção criativa, sofisticação silenciosa e excelência técnica.",
       "Criamos projetos residenciais de alto padrão, profundamente personalizados — cada espaço nasce de uma leitura única da rotina, da luz e da forma de viver.",
     ],
   },
@@ -99,7 +99,7 @@ export const site = {
     subtitulo: "Arquitetura e interiores autorais de alto padrão",
     citacao: "Arquitetura não é apenas construir ambientes. É construir formas de viver.",
     bio: [
-      "A Helo Trindade é um escritório autoral de arquitetura e interiores especializado em projetos residenciais de alto padrão, profundamente personalizados.",
+      "A H.Trindade Arquitetura é um escritório autoral de arquitetura e interiores especializado em projetos residenciais de alto padrão, profundamente personalizados.",
       "Sob a direção criativa de Helo Trindade, cada projeto nasce de uma leitura única — da rotina, da estética, da luz, da matéria e da vida que acontece ali. Unimos criação e precisão, sensibilidade e estrutura, intuição e técnica.",
       "Não criamos para impressionar por excesso. Criamos para fazer sentido — em escolhas que permanecem além do tempo. A arquitetura em que acreditamos não grita: fala com a alma.",
     ],
@@ -139,14 +139,13 @@ export const site = {
   contato: {
     // Endereço real (manual de marca)
     endereco: enderecoEscritorio,
-    // Pendentes de confirmação com o cliente:
-    telefone: P("telefone de contato, ex.: (43) 99999-9999"),
+    telefone: "(43) 3361-2458",
     email: P("e-mail de contato, ex.: contato@helotrindadearq.com.br"),
     // WhatsApp: só o número com DDI e DDD, sem símbolos. Ex.: 5543999999999
-    whatsapp: P("número WhatsApp com DDI+DDD, ex.: 5543999999999"),
+    whatsapp: "554333612458",
     // Mensagem pré-preenchida do WhatsApp (link api.whatsapp.com)
     whatsappMensagem:
-      "Olá, vim pelo site e gostaria de conversar sobre um projeto de arquitetura.",
+      "Olá! Vim pelo site e gostaria de mais informações sobre projetos e/ou orçamentos.",
     // Link "Como Chegar" (Google Maps)
     mapsUrl: `https://www.google.com/maps/search/?api=1&query=${enderecoMaps}`,
     // Busca incorporada sem chave de API; o iframe é carregado sob demanda.
@@ -169,7 +168,7 @@ export const site = {
   // ---- Rodapé ---------------------------------------------------------------
   footer: {
     // Assinatura de copyright (o ano é preenchido automaticamente no componente)
-    copyright: "Helo Trindade Arquitetura",
+    copyright: "H.Trindade Arquitetura",
     creditoDesenvolvimento: P("crédito de desenvolvimento, ex.: Desenvolvido por ..."),
   },
 

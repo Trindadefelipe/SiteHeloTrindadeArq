@@ -4,7 +4,22 @@ import { useState, useEffect, useCallback, useRef } from "react";
 import ResponsiveImage from "@/components/ResponsiveImage";
 import { heroImages } from "@/data/hero.imagens.generated";
 
-const slides = heroImages.map((image) => ({ image }));
+interface SlideConfig {
+  image: (typeof heroImages)[number];
+  objectPosition?: string;
+}
+
+const slides: SlideConfig[] = [
+  { image: heroImages[0], objectPosition: "center bottom" }, // Fachada 01: inicia do total final dela (base/chão)
+  { image: heroImages[1], objectPosition: "center center" },
+  { image: heroImages[2], objectPosition: "center center" },
+  { image: heroImages[3], objectPosition: "center center" },
+  { image: heroImages[4], objectPosition: "center center" },
+  { image: heroImages[5], objectPosition: "center center" },
+  { image: heroImages[6], objectPosition: "center center" },
+  { image: heroImages[7], objectPosition: "center center" },
+  { image: heroImages[8], objectPosition: "center center" },
+];
 
 export default function HeroCarousel() {
   const [current, setCurrent] = useState(0);
@@ -117,6 +132,7 @@ export default function HeroCarousel() {
               alt=""
               fill
               className="object-cover"
+              style={slide.objectPosition ? { objectPosition: slide.objectPosition } : undefined}
               priority={index === 0}
               sizes="100vw"
             />

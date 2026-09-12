@@ -12,6 +12,7 @@ ErrorDocument 404 /404.html
 </IfModule>
 
 # URLs do portfolio substituidas ou removidas na atualizacao de projetos.
+Redirect 301 /portfolio/clinica-pm/ /portfolio/clinica-makino/
 Redirect 301 /portfolio/le-reve/ /portfolio/le-reve-jr/
 Redirect gone /portfolio/acacia-imperial/
 Redirect gone /portfolio/epic/

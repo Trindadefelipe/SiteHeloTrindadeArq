@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import Script from "next/script";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import InstagramSection from "@/components/InstagramSection";
@@ -108,9 +107,14 @@ export default function RootLayout({
       className={zalando.variable}
       suppressHydrationWarning
     >
-      <Script id="cookie-consent-state" strategy="beforeInteractive">
-        {`try{if(localStorage.getItem("ht-cookie-consent")){document.documentElement.dataset.cookieConsent="accepted"}}catch{}`}
-      </Script>
+      <head>
+        <script
+          id="cookie-consent-state"
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("ht-cookie-consent")){document.documentElement.dataset.cookieConsent="accepted"}}catch{}`,
+          }}
+        />
+      </head>
       <body>
         <JsonLd dados={organizacaoJsonLd()} />
         <Header />

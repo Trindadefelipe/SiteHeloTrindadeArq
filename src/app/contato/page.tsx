@@ -9,17 +9,15 @@ import { criarMetadata } from "@/lib/seo";
 export const metadata: Metadata = criarMetadata({
   titulo: "Contato",
   descricao:
-    "Fale com a Helo Trindade Arquitetura em Londrina e conte sobre seu projeto residencial, comercial ou de interiores. Consulte endereço e canais de atendimento.",
+    "Fale com a H.Trindade Arquitetura em Londrina e conte sobre seu projeto residencial, comercial ou de interiores. Consulte endereço e canais de atendimento.",
   caminho: "/contato/",
 });
 
 const c = site.contato;
 
-const whatsappLink = pendente(c.whatsapp)
-  ? null
-  : `https://api.whatsapp.com/send?phone=${c.whatsapp}&text=${encodeURIComponent(
-      c.whatsappMensagem
-    )}`;
+const whatsappLink = `https://api.whatsapp.com/send?phone=${c.whatsapp}&text=${encodeURIComponent(
+  c.whatsappMensagem
+)}`;
 
 export default function ContatoPage() {
   return (
@@ -28,6 +26,7 @@ export default function ContatoPage() {
         eyebrow="Vamos conversar"
         titulo="Contato"
         descricao="Conte sobre o seu projeto. Toda boa arquitetura começa por uma escuta atenta — do seu tempo, do seu espaço e da forma como você quer viver."
+        center={true}
       />
 
       <section className="px-6 pb-16 md:px-12 md:pb-32 lg:px-24">
@@ -38,16 +37,17 @@ export default function ContatoPage() {
               <div>
                 <p className="eyebrow mb-4">Canais</p>
                 <ul className="space-y-3 text-sm">
-                  {!pendente(c.telefone) && (
-                    <li>
-                      <a
-                        href={`tel:${c.telefone.replace(/\D/g, "")}`}
-                        className="flex min-h-11 items-center transition-colors hover:text-muted"
-                      >
-                        {c.telefone}
-                      </a>
-                    </li>
-                  )}
+                  <li>
+                    <a
+                      href={whatsappLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex min-h-11 items-center gap-2 font-medium text-foreground transition-colors hover:text-muted"
+                    >
+                      <WhatsappIcon className="h-4 w-4 text-accent" />
+                      {c.telefone} (WhatsApp)
+                    </a>
+                  </li>
                   {!pendente(c.email) && (
                     <li>
                       <a
@@ -71,17 +71,15 @@ export default function ContatoPage() {
                   </li>
                 </ul>
 
-                {whatsappLink && (
-                  <a
-                    href={whatsappLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-6 inline-flex min-h-11 items-center gap-2 bg-foreground px-6 py-3 text-xs uppercase tracking-[0.2em] text-background transition-opacity hover:opacity-90"
-                  >
-                    <WhatsappIcon className="h-4 w-4" />
-                    WhatsApp
-                  </a>
-                )}
+                <a
+                  href={whatsappLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex min-h-11 items-center gap-2 bg-foreground px-6 py-3 text-xs uppercase tracking-[0.2em] text-background transition-opacity hover:opacity-90"
+                >
+                  <WhatsappIcon className="h-4 w-4" />
+                  Conversar no WhatsApp
+                </a>
               </div>
 
               <div>

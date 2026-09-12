@@ -17,6 +17,7 @@ interface ResponsiveImageProps {
   className?: string;
   fill?: boolean;
   priority?: boolean;
+  style?: React.CSSProperties;
 }
 
 function srcSet(variants: readonly ResponsiveImageVariant[]) {
@@ -30,6 +31,7 @@ export default function ResponsiveImage({
   className = "",
   fill = false,
   priority = false,
+  style,
 }: ResponsiveImageProps) {
   const fallback = imagem.webp.at(-1);
   if (!fallback) return null;
@@ -54,6 +56,7 @@ export default function ResponsiveImage({
         fetchPriority={priority ? "high" : undefined}
         decoding="async"
         className={imageClassName}
+        style={style}
       />
     </picture>
   );

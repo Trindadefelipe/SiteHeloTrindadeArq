@@ -26,7 +26,7 @@ export async function generateMetadata({
   const categoria = categoriaLabel(projeto.categoria);
   const descricao =
     projeto.descricao ??
-    `${projeto.nome} é um projeto de ${categoria.toLowerCase()} que integra o portfólio da Helo Trindade Arquitetura.`;
+    `${projeto.nome} é um projeto de ${categoria.toLowerCase()} que integra o portfólio da H.Trindade Arquitetura.`;
 
   return criarMetadata({
     titulo: `${projeto.nome} — ${categoria}`,
@@ -73,7 +73,7 @@ export default async function ProjetoPage({
   const categoria = categoriaLabel(projeto.categoria);
   const descricao =
     projeto.descricao ??
-    `${projeto.nome} é um projeto de ${categoria.toLowerCase()} que integra o portfólio da Helo Trindade Arquitetura.`;
+    `${projeto.nome} é um projeto de ${categoria.toLowerCase()} que integra o portfólio da H.Trindade Arquitetura.`;
 
   return (
     <main className="min-h-screen">

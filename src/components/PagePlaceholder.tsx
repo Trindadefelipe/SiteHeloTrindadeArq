@@ -12,7 +12,7 @@ export default function PagePlaceholder({
 }) {
   return (
     <main className="min-h-[70vh] flex flex-col items-center justify-center px-6 pt-32 pb-24 text-center">
-      <p className="eyebrow mb-4">Helo Trindade Arquitetura</p>
+      <p className="eyebrow mb-4">H.Trindade Arquitetura</p>
       <h1 className="text-4xl md:text-5xl mb-5">{titulo}</h1>
       <p className="text-muted max-w-md">
         {descricao ?? "Conteúdo completo em breve."}

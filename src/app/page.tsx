@@ -7,7 +7,7 @@ import ServicosLocalizacao from "@/sections/ServicosLocalizacao";
 import { criarMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = criarMetadata({
-  titulo: "Helo Trindade Arquitetura — Londrina",
+  titulo: "H.Trindade Arquitetura — Londrina",
   descricao:
     "Escritório de arquitetura e interiores em Londrina, especializado em projetos residenciais de alto padrão, comerciais e clínicas com direção autoral e rigor técnico.",
   caminho: "/",

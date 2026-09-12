@@ -18,5 +18,5 @@ export const instagramTiles: InstagramTile[] = projetos
   .map((projeto) => ({
     img: projeto.capa,
     url: site.redes.instagram.url,
-    alt: `Projeto ${projeto.nome} — Helo Trindade Arquitetura`,
+    alt: `Projeto ${projeto.nome} — H.Trindade Arquitetura`,
   }));

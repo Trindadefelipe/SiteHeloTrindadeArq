@@ -36,7 +36,7 @@ export default function ServicosLocalizacao() {
             Arquitetura e interiores com leitura individual
           </h2>
           <p className="mt-6 text-sm leading-relaxed text-muted md:text-base">
-            A Helo Trindade Arquitetura é um escritório autoral localizado em Londrina, Paraná.
+            A H.Trindade Arquitetura é um escritório autoral localizado em Londrina, Paraná.
             Cada trabalho combina direção criativa, sensibilidade e rigor técnico para transformar
             necessidades reais em espaços coerentes com quem vive ou trabalha neles.
           </p>

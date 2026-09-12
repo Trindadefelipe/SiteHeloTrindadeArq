@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   ...criarMetadata({
     titulo: "Política de Privacidade",
     descricao:
-      "Política de privacidade do site da Helo Trindade Arquitetura — como tratamos os dados enviados pelo site.",
+      "Política de privacidade do site da H.Trindade Arquitetura — como tratamos os dados enviados pelo site.",
     caminho: "/privacidade/",
   }),
   robots: { index: false, follow: true },

@@ -35,6 +35,9 @@ next-env.d.ts
 # só as versões curadas/otimizadas entram em public/images
 /img
 
-# Fotografias originais dos projetos (fontes locais, nao publicadas).
-# As versoes WebP/AVIF geradas ficam em public/images/projetos.
-/assets-source/projetos/
+# Fotografias originais e fontes locais (não publicadas no repositório).
+# As versões WebP/AVIF geradas ficam em public/images.
+/assets-source/
+/public/atualizacao/
+
+

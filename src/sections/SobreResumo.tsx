@@ -1,19 +1,35 @@
 import Link from "next/link";
 import { site } from "@/config/site";
 import Reveal from "@/components/Reveal";
-import BrandPlaceholder from "@/components/BrandPlaceholder";
 
 export default function SobreResumo() {
   return (
     <section className="defer-render bg-background px-6 py-16 md:py-32 lg:py-40">
       <div className="mx-auto max-w-6xl">
         <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2 md:gap-16 lg:gap-24">
-          {/* Retrato da Helo — [PREENCHER] (placeholder de marca) */}
+          {/* Retrato da arquiteta */}
           <Reveal direction="left">
-            <BrandPlaceholder
-              className="aspect-[3/4] w-full"
-              label="Retrato da arquiteta Helo Trindade (em breve)"
-            />
+            <div className="relative aspect-[3/4] w-full overflow-hidden bg-marrom">
+              <picture>
+                <source
+                  type="image/avif"
+                  srcSet="/images/sobre/helo-trindade-480.avif 480w, /images/sobre/helo-trindade-960.avif 960w, /images/sobre/helo-trindade-1600.avif 1600w"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
+                <source
+                  type="image/webp"
+                  srcSet="/images/sobre/helo-trindade-480.webp 480w, /images/sobre/helo-trindade-960.webp 960w, /images/sobre/helo-trindade-1600.webp 1600w"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
+                <img
+                  src="/images/sobre/helo-trindade-960.webp"
+                  alt="Helo Trindade — Arquiteta"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-full object-cover object-center transition-transform duration-700 ease-out hover:scale-105"
+                />
+              </picture>
+            </div>
           </Reveal>
 
           {/* Texto */}

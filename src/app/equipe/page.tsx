@@ -10,7 +10,7 @@ import { criarMetadata } from "@/lib/seo";
 export const metadata: Metadata = criarMetadata({
   titulo: "Equipe",
   descricao:
-    "Conheça a equipe da Helo Trindade Arquitetura: direção criativa, gestão e desenvolvimento técnico de projetos de arquitetura e interiores em Londrina.",
+    "Conheça a equipe da H.Trindade Arquitetura: direção criativa, gestão e desenvolvimento técnico de projetos de arquitetura e interiores em Londrina.",
   caminho: "/equipe/",
 });
 
@@ -21,6 +21,7 @@ export default function EquipePage() {
         eyebrow="Quem faz"
         titulo="Equipe"
         descricao="Uma estrutura criativa e técnica onde cada projeto recebe leitura individual, profundidade estética e alto rigor de execução."
+        center
       />
 
       <section className="px-6 pb-24 md:px-12 md:pb-32 lg:px-24">

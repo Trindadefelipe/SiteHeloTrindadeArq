@@ -46,7 +46,7 @@ function overlay(project) {
       </defs>
       <rect width="1200" height="630" fill="url(#shade)"/>
       <text x="64" y="502" fill="#f3f0eb" font-family="Arial, sans-serif" font-size="50" font-weight="400" letter-spacing="2">${name}</text>
-      <text x="66" y="558" fill="#f3f0eb" fill-opacity="0.82" font-family="Arial, sans-serif" font-size="19" letter-spacing="4">HELO TRINDADE ARQUITETURA · ${category}</text>
+      <text x="66" y="558" fill="#f3f0eb" fill-opacity="0.82" font-family="Arial, sans-serif" font-size="19" letter-spacing="4">H.TRINDADE ARQUITETURA · ${category}</text>
     </svg>
   `);
 }
