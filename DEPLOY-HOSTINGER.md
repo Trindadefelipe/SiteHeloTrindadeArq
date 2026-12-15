@@ -97,9 +97,33 @@ raiz de `public_html`.
 
 ## 7. Atualizações futuras
 
-Toda mudança de conteúdo/foto: edite → `npm run build` → suba o novo conteúdo de
-`out/` (pode substituir tudo). Os nomes de arquivos de CSS/JS têm hash, então o
+Toda mudança de conteúdo/foto: edite → `npm run build` → `npm run validate:site`
+→ suba o resultado de `out/`. Os nomes de arquivos de CSS/JS têm hash, então o
 navegador do visitante não fica com versão velha em cache.
+
+### Tamanho do `out/` e o que enviar
+
+As fotos são otimizadas **antes** do build (veja `assets-source/README.md`). Hoje
+o `out/` tem ~700 MB (~4.000 arquivos), dos quais ~690 MB são `out/images/`.
+Como a pasta de imagens quase não muda, **não é preciso reenviá-la a cada
+publicação**:
+
+| O que mudou | O que enviar para `public_html` |
+|---|---|
+| Só textos, contatos, SEO, código | Tudo de `out/` **exceto** `images/` (HTML, `_next/`, `__next*`, `sitemap.xml`, `robots.txt`, `.htaccess`). Apague `_next/` antigo antes de extrair para não acumular lixo |
+| Foto(s) de um projeto | O mesmo item acima **mais** só `images/projetos/<id>/` e `images/og/projetos/<id>.jpg` desse projeto (apague a pasta antiga antes) |
+| Projeto novo | Itens acima + `images/projetos/<id>/` + `images/og/projetos/<id>.jpg` |
+| Hero/carrossel | Itens acima + `images/hero/` inteira (apague a antiga antes) |
+| Foto da seção Sobre/Equipe | Itens acima + `images/sobre/` |
+| Primeira publicação ou troca geral | Tudo de `out/` (use .zip; ~700 MB, confira o limite de upload do hPanel — se estourar, envie por FTP ou em zips por pasta) |
+
+Projetos removidos ou renomeados precisam de uma linha em `public/.htaccess`
+(`Redirect 301` ou `Redirect gone`) e a pasta antiga em `images/projetos/` deve
+ser apagada do servidor.
+
+Dica: confirme o espaço em disco da hospedagem antes de subir; o site publicado
+ocupa ~700 MB, e um .zip de 700 MB deixado no servidor dobra o uso até ser
+apagado.
 
 ---
 
@@ -107,8 +131,10 @@ navegador do visitante não fica com versão velha em cache.
 | Item | Onde |
 |---|---|
 | Textos, contatos, redes, formulário | `src/config/site.ts` |
-| Projetos do portfólio | `src/data/projetos.ts` + `public/images/projetos/<slug>/` |
-| Equipe | `src/data/equipe.ts` + `public/images/equipe/` |
+| Projetos do portfólio | `content/projetos.json` + fotos originais em `assets-source/projetos/` (gera `public/images/projetos/<id>/`) |
+| Carrossel da Home | `assets-source/hero/` (gera `public/images/hero/`) |
+| Seção Sobre e página Equipe | `assets-source/sobre/HT-064.jpg` + `npm run optimize:sobre` (gera `public/images/sobre/`) |
+| Textos da equipe | `src/data/equipe.ts` |
 | Imagem de compartilhamento | `public/og-image.jpg` |
 | Favicon | `src/app/icon.png` |
 | Domínio (SEO/OG/sitemap) | `src/config/site.ts` → `site.url` |

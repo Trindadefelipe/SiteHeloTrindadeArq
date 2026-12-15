@@ -1,6 +1,6 @@
 {
   "versao": 2,
-  "observacao": "Cadastro editorial dos projetos atualizado com Clínica Makino e novos projetos.",
+  "observacao": "Cadastro editorial dos projetos atualizado com Clínica Makino, Casa Madeira e novos projetos.",
   "projetos": [
     {
       "id": "recanto-do-salto-ab",
@@ -92,6 +92,19 @@
       "capaIndice": 1,
       "destaqueIndice": 1,
       "statusConteudo": "aprovado"
+    },
+    {
+      "id": "casa-madeira",
+      "nome": "Casa Madeira",
+      "categoria": "arquitetonico",
+      "pastaFonte": "PROJETOS ARQUITETÔNICO/PROJETO CASA MADEIRA - ROLÂNDIA_PR",
+      "descricao": "Na Casa Madeira, a madeira, o tijolo aparente e a cobertura generosa se unem em uma arquitetura acolhedora, que abraça o jardim e convida à permanência.",
+      "localizacao": "Rolândia/PR",
+      "metragem": null,
+      "ano": null,
+      "capaIndice": 1,
+      "destaqueIndice": 1,
+      "statusConteudo": "revisar"
     },
     {
       "id": "le-reve-jr",
@@ -264,11 +277,35 @@
     }
   ],
   "urlsRemovidas": [
-    { "slug": "clinica-pm", "acao": "redirect", "substituto": "clinica-makino" },
-    { "slug": "epic", "acao": "gone", "substituto": null },
-    { "slug": "la-torre", "acao": "gone", "substituto": null },
-    { "slug": "loja-vera-guirro", "acao": "gone", "substituto": null },
-    { "slug": "royal-park", "acao": "gone", "substituto": null },
-    { "slug": "le-reve", "acao": "redirect", "substituto": "le-reve-jr" }
+    {
+      "slug": "clinica-pm",
+      "acao": "redirect",
+      "substituto": "clinica-makino"
+    },
+    {
+      "slug": "epic",
+      "acao": "gone",
+      "substituto": null
+    },
+    {
+      "slug": "la-torre",
+      "acao": "gone",
+      "substituto": null
+    },
+    {
+      "slug": "loja-vera-guirro",
+      "acao": "gone",
+      "substituto": null
+    },
+    {
+      "slug": "royal-park",
+      "acao": "gone",
+      "substituto": null
+    },
+    {
+      "slug": "le-reve",
+      "acao": "redirect",
+      "substituto": "le-reve-jr"
+    }
   ]
 }

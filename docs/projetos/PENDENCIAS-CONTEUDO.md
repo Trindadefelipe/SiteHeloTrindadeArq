@@ -4,21 +4,27 @@
 
 | Projeto | Conteúdo | Capa | Destaque | Dados faltantes |
 |---|---|---:|---:|---|
-| Recanto do Salto A&B | `revisar` | #001 | #001 | localização, metragem, ano |
-| Le Rêve J&R | `revisar` | #001 | #001 | localização, metragem, ano |
-| Clínica J&R | `revisar` | #001 | #002 | localização, metragem, ano |
-| Sun Lake FS | `revisar` | #001 | #009 | metragem, ano |
-| Grand Palais A&J | `revisar` | #001 | #001 | localização, metragem, ano |
-| Escritório HT | `revisar` | #001 | #002 | metragem, ano |
-| Recanto do Salto J&R | `revisar` | #001 | #001 | localização, metragem, ano |
-| The Euro Royal M&V | `revisar` | #001 | #001 | localização, metragem, ano |
-| Sun Lake VS | `revisar` | #001 | #005 | metragem, ano |
-| Clínica PM | `revisar` | #001 | #001 | localização, metragem, ano |
-| GT Engenharia | `revisar` | #001 | #001 | localização, metragem, ano |
-| Lumini AH&V | `revisar` | #001 | #002 | localização, metragem, ano |
-| Trianon F&R | `revisar` | #001 | #003 | localização, metragem, ano |
-| Grand Palais GC | `revisar` | #001 | #007 | localização, metragem, ano |
-| Le Rêve M&AL | `pendente` | #001 | #002 | descrição, localização, metragem, ano |
+| Recanto do Salto A&B | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Royal Forest AR&M | `aprovado` | #001 | #001 | metragem, ano |
+| Acácia Imperial C&G | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Sun Lake FS | `aprovado` | #001 | #001 | metragem, ano |
+| Recanto do Salto J&R | `aprovado` | #001 | #001 | localização, metragem, ano |
+| The Euro Royal M&V | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Sun Lake VS | `aprovado` | #001 | #001 | metragem, ano |
+| Casa Madeira | `revisar` | #001 | #001 | metragem, ano |
+| Le Rêve J&R | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Grand Palais A&J | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Lumini AH&V | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Lumini GA | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Lakeside AS | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Trianon F&R | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Grand Palais GC | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Le Rêve M&AL | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Clínica J&R | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Clínica Makino | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Barbearia Huiós | `aprovado` | #001 | #001 | localização, metragem, ano |
+| Escritório HT | `aprovado` | #001 | #001 | metragem, ano |
+| GT Engenharia | `aprovado` | #001 | #001 | localização, metragem, ano |
 
 ## Aprovações necessárias
 

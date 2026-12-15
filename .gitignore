@@ -40,4 +40,14 @@ next-env.d.ts
 /assets-source/
 /public/atualizacao/
 
+# Trava de segurança: originais pesados NUNCA devem entrar em public/ nem no Git.
+# Só variantes .webp/.avif (e os JPG de og/) são versionáveis em public/images.
+*.zip
+/public/images/projetos/**/*.[jJ][pP][gG]
+/public/images/projetos/**/*.[jJ][pP][eE][gG]
+/public/images/projetos/**/*.[pP][nN][gG]
+/public/images/hero/**/*.[jJ][pP][gG]
+/public/images/hero/**/*.[jJ][pP][eE][gG]
+/public/images/hero/**/*.[pP][nN][gG]
+/public/images/equipe/
 

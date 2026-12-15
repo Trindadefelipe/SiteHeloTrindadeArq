@@ -6,10 +6,10 @@
 
 - Slug: `recanto-do-salto-ab`
 - Categoria: `arquitetonico`
-- Fotos: 47
-- Capa provisória: #001 — RECANTO DO SALTO-7436 16X9.jpg
-- Destaque provisório: #001 — RECANTO DO SALTO-7436 16X9.jpg
-- Conteúdo: `revisar`
+- Fotos: 39
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
 ![Prancha Recanto do Salto A&B](./pranchas/recanto-do-salto-ab-01.jpg)
 
@@ -17,77 +17,51 @@
 
 ![Prancha Recanto do Salto A&B](./pranchas/recanto-do-salto-ab-03.jpg)
 
-## Le Rêve J&R
+## Royal Forest AR&M
 
-- Slug: `le-reve-jr`
-- Categoria: `interiores`
-- Fotos: 25
-- Capa provisória: #001 — LE RÉVE 14-0091.JPG
-- Destaque provisório: #001 — LE RÉVE 14-0091.JPG
-- Conteúdo: `revisar`
+- Slug: `royal-forest-arm`
+- Categoria: `arquitetonico`
+- Fotos: 22
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
-![Prancha Le Rêve J&R](./pranchas/le-reve-jr-01.jpg)
+![Prancha Royal Forest AR&M](./pranchas/royal-forest-arm-01.jpg)
 
-![Prancha Le Rêve J&R](./pranchas/le-reve-jr-02.jpg)
+![Prancha Royal Forest AR&M](./pranchas/royal-forest-arm-02.jpg)
 
-## Clínica J&R
+## Acácia Imperial C&G
 
-- Slug: `clinica-jr`
-- Categoria: `comercial`
-- Fotos: 20
-- Capa provisória: #001 — CLÍNICA GINECOLÓGICA LOGO-.JPG
-- Destaque provisório: #002 — CLÍNICA GINECOLÓGICA LOGO-1354.JPG
-- Conteúdo: `revisar`
+- Slug: `acacia-imperial-cg`
+- Categoria: `arquitetonico`
+- Fotos: 30
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
-![Prancha Clínica J&R](./pranchas/clinica-jr-01.jpg)
+![Prancha Acácia Imperial C&G](./pranchas/acacia-imperial-cg-01.jpg)
 
-![Prancha Clínica J&R](./pranchas/clinica-jr-02.jpg)
+![Prancha Acácia Imperial C&G](./pranchas/acacia-imperial-cg-02.jpg)
 
 ## Sun Lake FS
 
 - Slug: `sun-lake-fs`
 - Categoria: `arquitetonico`
-- Fotos: 14
-- Capa provisória: #001 — 0A9A8109-Editar.jpg
-- Destaque provisório: #009 — 0A9A8231-Editar.jpg
-- Conteúdo: `revisar`
+- Fotos: 11
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
 ![Prancha Sun Lake FS](./pranchas/sun-lake-fs-01.jpg)
-
-## Grand Palais A&J
-
-- Slug: `grand-palais-aj`
-- Categoria: `interiores`
-- Fotos: 35
-- Capa provisória: #001 — GRAND PALAIS J&A COM LOGO--3.JPG
-- Destaque provisório: #001 — GRAND PALAIS J&A COM LOGO--3.JPG
-- Conteúdo: `revisar`
-
-![Prancha Grand Palais A&J](./pranchas/grand-palais-aj-01.jpg)
-
-![Prancha Grand Palais A&J](./pranchas/grand-palais-aj-02.jpg)
-
-![Prancha Grand Palais A&J](./pranchas/grand-palais-aj-03.jpg)
-
-## Escritório HT
-
-- Slug: `escritorio-ht`
-- Categoria: `comercial`
-- Fotos: 9
-- Capa provisória: #001 — FEED_CS_HT-1.jpg
-- Destaque provisório: #002 — FEED_CS_HT-2.jpg
-- Conteúdo: `revisar`
-
-![Prancha Escritório HT](./pranchas/escritorio-ht-01.jpg)
 
 ## Recanto do Salto J&R
 
 - Slug: `recanto-do-salto-jr`
 - Categoria: `arquitetonico`
-- Fotos: 42
-- Capa provisória: #001 — 3452C_17092021_0033.jpg
-- Destaque provisório: #001 — 3452C_17092021_0033.jpg
-- Conteúdo: `revisar`
+- Fotos: 35
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
 ![Prancha Recanto do Salto J&R](./pranchas/recanto-do-salto-jr-01.jpg)
 
@@ -99,10 +73,10 @@
 
 - Slug: `the-euro-royal`
 - Categoria: `arquitetonico`
-- Fotos: 11
-- Capa provisória: #001 — EURO ROYAL M&V-4214.JPG
-- Destaque provisório: #001 — EURO ROYAL M&V-4214.JPG
-- Conteúdo: `revisar`
+- Fotos: 10
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
 ![Prancha The Euro Royal M&V](./pranchas/the-euro-royal-01.jpg)
 
@@ -110,58 +84,105 @@
 
 - Slug: `sun-lake-vs`
 - Categoria: `arquitetonico`
-- Fotos: 14
-- Capa provisória: #001 — 0A9A3566-Editar-Editar.jpg
-- Destaque provisório: #005 — 0A9A3633-Editar.jpg
-- Conteúdo: `revisar`
+- Fotos: 10
+- Capa provisória: #001 — 3.jpg
+- Destaque provisório: #001 — 3.jpg
+- Conteúdo: `aprovado`
 
 ![Prancha Sun Lake VS](./pranchas/sun-lake-vs-01.jpg)
 
-## Clínica PM
+## Casa Madeira
 
-- Slug: `clinica-pm`
-- Categoria: `comercial`
-- Fotos: 26
-- Capa provisória: #001 — WhatsApp Image 2023-09-18 at 15.55.52 (2).jpeg
-- Destaque provisório: #001 — WhatsApp Image 2023-09-18 at 15.55.52 (2).jpeg
+- Slug: `casa-madeira`
+- Categoria: `arquitetonico`
+- Fotos: 18
+- Capa provisória: #001 — 01.png
+- Destaque provisório: #001 — 01.png
 - Conteúdo: `revisar`
 
-![Prancha Clínica PM](./pranchas/clinica-pm-01.jpg)
+![Prancha Casa Madeira](./pranchas/casa-madeira-01.jpg)
 
-![Prancha Clínica PM](./pranchas/clinica-pm-02.jpg)
+![Prancha Casa Madeira](./pranchas/casa-madeira-02.jpg)
 
-## GT Engenharia
+## Le Rêve J&R
 
-- Slug: `gt-engenharia`
-- Categoria: `comercial`
-- Fotos: 13
-- Capa provisória: #001 — GT ENGENHARIA-9174.JPG
-- Destaque provisório: #001 — GT ENGENHARIA-9174.JPG
-- Conteúdo: `revisar`
+- Slug: `le-reve-jr`
+- Categoria: `interiores`
+- Fotos: 25
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
-![Prancha GT Engenharia](./pranchas/gt-engenharia-01.jpg)
+![Prancha Le Rêve J&R](./pranchas/le-reve-jr-01.jpg)
+
+![Prancha Le Rêve J&R](./pranchas/le-reve-jr-02.jpg)
+
+## Grand Palais A&J
+
+- Slug: `grand-palais-aj`
+- Categoria: `interiores`
+- Fotos: 33
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
+
+![Prancha Grand Palais A&J](./pranchas/grand-palais-aj-01.jpg)
+
+![Prancha Grand Palais A&J](./pranchas/grand-palais-aj-02.jpg)
+
+![Prancha Grand Palais A&J](./pranchas/grand-palais-aj-03.jpg)
 
 ## Lumini AH&V
 
 - Slug: `lumini`
 - Categoria: `interiores`
 - Fotos: 21
-- Capa provisória: #001 — LUMINI H.V.B.B-5069.JPG
-- Destaque provisório: #002 — LUMINI H.V.B.B-5070.JPG
-- Conteúdo: `revisar`
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
 ![Prancha Lumini AH&V](./pranchas/lumini-01.jpg)
 
 ![Prancha Lumini AH&V](./pranchas/lumini-02.jpg)
 
+## Lumini GA
+
+- Slug: `lumini-ga`
+- Categoria: `interiores`
+- Fotos: 39
+- Capa provisória: #001 — 1.JPG
+- Destaque provisório: #001 — 1.JPG
+- Conteúdo: `aprovado`
+
+![Prancha Lumini GA](./pranchas/lumini-ga-01.jpg)
+
+![Prancha Lumini GA](./pranchas/lumini-ga-02.jpg)
+
+![Prancha Lumini GA](./pranchas/lumini-ga-03.jpg)
+
+## Lakeside AS
+
+- Slug: `lakeside-as`
+- Categoria: `interiores`
+- Fotos: 35
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
+
+![Prancha Lakeside AS](./pranchas/lakeside-as-01.jpg)
+
+![Prancha Lakeside AS](./pranchas/lakeside-as-02.jpg)
+
+![Prancha Lakeside AS](./pranchas/lakeside-as-03.jpg)
+
 ## Trianon F&R
 
 - Slug: `trianon`
 - Categoria: `interiores`
-- Fotos: 36
-- Capa provisória: #001 — TRIANON F.R-4709.JPG
-- Destaque provisório: #003 — TRIANON F.R-4718.JPG
-- Conteúdo: `revisar`
+- Fotos: 35
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
 ![Prancha Trianon F&R](./pranchas/trianon-01.jpg)
 
@@ -174,9 +195,9 @@
 - Slug: `grand-palais-gc`
 - Categoria: `interiores`
 - Fotos: 52
-- Capa provisória: #001 — GRAND PALAIS G.C-1550.JPG
-- Destaque provisório: #007 — GRAND PALAIS G.C-1570.JPG
-- Conteúdo: `revisar`
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
 ![Prancha Grand Palais GC](./pranchas/grand-palais-gc-01.jpg)
 
@@ -190,13 +211,72 @@
 
 - Slug: `le-reve-mal`
 - Categoria: `interiores`
-- Fotos: 44
-- Capa provisória: #001 — LE RÈVE COM LOGO--2.JPG
-- Destaque provisório: #002 — LE RÈVE COM LOGO--3.JPG
-- Conteúdo: `pendente`
+- Fotos: 30
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
 
 ![Prancha Le Rêve M&AL](./pranchas/le-reve-mal-01.jpg)
 
 ![Prancha Le Rêve M&AL](./pranchas/le-reve-mal-02.jpg)
 
-![Prancha Le Rêve M&AL](./pranchas/le-reve-mal-03.jpg)
+## Clínica J&R
+
+- Slug: `clinica-jr`
+- Categoria: `comercial`
+- Fotos: 19
+- Capa provisória: #001 — 1.JPG
+- Destaque provisório: #001 — 1.JPG
+- Conteúdo: `aprovado`
+
+![Prancha Clínica J&R](./pranchas/clinica-jr-01.jpg)
+
+![Prancha Clínica J&R](./pranchas/clinica-jr-02.jpg)
+
+## Clínica Makino
+
+- Slug: `clinica-makino`
+- Categoria: `comercial`
+- Fotos: 26
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
+
+![Prancha Clínica Makino](./pranchas/clinica-makino-01.jpg)
+
+![Prancha Clínica Makino](./pranchas/clinica-makino-02.jpg)
+
+## Barbearia Huiós
+
+- Slug: `barbearia-huios`
+- Categoria: `comercial`
+- Fotos: 19
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
+
+![Prancha Barbearia Huiós](./pranchas/barbearia-huios-01.jpg)
+
+![Prancha Barbearia Huiós](./pranchas/barbearia-huios-02.jpg)
+
+## Escritório HT
+
+- Slug: `escritorio-ht`
+- Categoria: `comercial`
+- Fotos: 9
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
+
+![Prancha Escritório HT](./pranchas/escritorio-ht-01.jpg)
+
+## GT Engenharia
+
+- Slug: `gt-engenharia`
+- Categoria: `comercial`
+- Fotos: 13
+- Capa provisória: #001 — 1.jpg
+- Destaque provisório: #001 — 1.jpg
+- Conteúdo: `aprovado`
+
+![Prancha GT Engenharia](./pranchas/gt-engenharia-01.jpg)

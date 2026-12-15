@@ -5849,19 +5849,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/013-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 25876
+          "bytes": 25044
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/013-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 91934
+          "bytes": 85588
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/013-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 242096
+          "bytes": 218472
         }
       ],
       "avif": [
@@ -5869,26 +5869,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/013-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 11807
+          "bytes": 12314
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/013-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 39783
+          "bytes": 40641
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/013-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 103108
+          "bytes": 98709
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/013-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 1369500
+        "bytes": 1231764
       }
     },
     {
@@ -5900,19 +5900,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/014-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 25044
+          "bytes": 26074
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/014-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 85588
+          "bytes": 80854
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/014-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 218472
+          "bytes": 200764
         }
       ],
       "avif": [
@@ -5920,26 +5920,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/014-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 12314
+          "bytes": 13293
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/014-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 40641
+          "bytes": 40690
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/014-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 98709
+          "bytes": 97692
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/014-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 1231764
+        "bytes": 1097430
       }
     },
     {
@@ -5951,19 +5951,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/015-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 26074
+          "bytes": 23252
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/015-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 80854
+          "bytes": 76852
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/015-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 200764
+          "bytes": 192158
         }
       ],
       "avif": [
@@ -5971,26 +5971,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/015-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 13293
+          "bytes": 11116
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/015-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 40690
+          "bytes": 37241
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/015-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 97692
+          "bytes": 93150
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/015-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 1097430
+        "bytes": 1242668
       }
     },
     {
@@ -6002,19 +6002,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/016-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 23252
+          "bytes": 25784
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/016-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 76852
+          "bytes": 75142
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/016-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 192158
+          "bytes": 170218
         }
       ],
       "avif": [
@@ -6022,26 +6022,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/016-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 11116
+          "bytes": 12821
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/016-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 37241
+          "bytes": 37107
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/016-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 93150
+          "bytes": 83378
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/016-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 1242668
+        "bytes": 942822
       }
     },
     {
@@ -6053,19 +6053,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/017-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 25784
+          "bytes": 26300
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/017-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 75142
+          "bytes": 78614
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/017-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 170218
+          "bytes": 179224
         }
       ],
       "avif": [
@@ -6073,26 +6073,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/017-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 12821
+          "bytes": 13683
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/017-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 37107
+          "bytes": 40576
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/017-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 83378
+          "bytes": 92982
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/017-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 942822
+        "bytes": 863536
       }
     },
     {
@@ -6104,19 +6104,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/018-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 26300
+          "bytes": 26140
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/018-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 78614
+          "bytes": 80638
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/018-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 179224
+          "bytes": 191536
         }
       ],
       "avif": [
@@ -6124,26 +6124,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/018-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 13683
+          "bytes": 12932
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/018-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 40576
+          "bytes": 39638
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/018-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 92982
+          "bytes": 93427
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/018-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 863536
+        "bytes": 1158168
       }
     },
     {
@@ -6155,19 +6155,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/019-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 26140
+          "bytes": 20178
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/019-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 80638
+          "bytes": 59416
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/019-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 191536
+          "bytes": 138266
         }
       ],
       "avif": [
@@ -6175,26 +6175,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/019-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 12932
+          "bytes": 10435
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/019-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 39638
+          "bytes": 30790
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/019-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 93427
+          "bytes": 69407
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/019-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 1158168
+        "bytes": 922880
       }
     },
     {
@@ -6206,19 +6206,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/020-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 27804
+          "bytes": 17986
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/020-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 94362
+          "bytes": 55644
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/020-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 236922
+          "bytes": 134256
         }
       ],
       "avif": [
@@ -6226,26 +6226,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/020-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 13947
+          "bytes": 9735
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/020-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 45248
+          "bytes": 28468
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/020-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 111534
+          "bytes": 66047
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/020-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 1579840
+        "bytes": 862092
       }
     },
     {
@@ -6257,19 +6257,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/021-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 20178
+          "bytes": 20548
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/021-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 59416
+          "bytes": 66894
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/021-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 138266
+          "bytes": 174640
         }
       ],
       "avif": [
@@ -6277,77 +6277,77 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/021-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 10435
+          "bytes": 10599
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/021-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 30790
+          "bytes": 33330
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/021-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 69407
+          "bytes": 83921
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/021-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 922880
+        "bytes": 1473296
       }
     },
     {
       "assetId": "recanto-do-salto-jr-022",
-      "largura": 4252,
-      "altura": 5315,
+      "largura": 5315,
+      "altura": 3543,
       "webp": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/022-480.webp",
           "largura": 480,
-          "altura": 600,
-          "bytes": 45234
+          "altura": 320,
+          "bytes": 17082
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/022-960.webp",
           "largura": 960,
-          "altura": 1200,
-          "bytes": 146478
+          "altura": 640,
+          "bytes": 53910
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/022-1600.webp",
           "largura": 1600,
-          "altura": 2000,
-          "bytes": 396438
+          "altura": 1066,
+          "bytes": 129348
         }
       ],
       "avif": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/022-480.avif",
           "largura": 480,
-          "altura": 600,
-          "bytes": 22007
+          "altura": 320,
+          "bytes": 9215
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/022-960.avif",
           "largura": 960,
-          "altura": 1200,
-          "bytes": 71960
+          "altura": 640,
+          "bytes": 27590
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/022-1600.avif",
           "largura": 1600,
-          "altura": 2000,
-          "bytes": 174832
+          "altura": 1066,
+          "bytes": 67665
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/022-lightbox.webp",
-        "largura": 2560,
-        "altura": 3200,
-        "bytes": 1876500
+        "largura": 3200,
+        "altura": 2133,
+        "bytes": 676994
       }
     },
     {
@@ -6359,19 +6359,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/023-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 17986
+          "bytes": 18258
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/023-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 55644
+          "bytes": 54762
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/023-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 134256
+          "bytes": 125712
         }
       ],
       "avif": [
@@ -6379,77 +6379,77 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/023-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 9735
+          "bytes": 10081
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/023-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 28468
+          "bytes": 28395
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/023-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 66047
+          "bytes": 64396
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/023-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 862092
+        "bytes": 704932
       }
     },
     {
       "assetId": "recanto-do-salto-jr-024",
-      "largura": 5315,
-      "altura": 3543,
+      "largura": 4252,
+      "altura": 5315,
       "webp": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/024-480.webp",
           "largura": 480,
-          "altura": 320,
-          "bytes": 20548
+          "altura": 600,
+          "bytes": 36530
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/024-960.webp",
           "largura": 960,
-          "altura": 640,
-          "bytes": 66894
+          "altura": 1200,
+          "bytes": 112260
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/024-1600.webp",
           "largura": 1600,
-          "altura": 1066,
-          "bytes": 174640
+          "altura": 2000,
+          "bytes": 273598
         }
       ],
       "avif": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/024-480.avif",
           "largura": 480,
-          "altura": 320,
-          "bytes": 10599
+          "altura": 600,
+          "bytes": 18404
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/024-960.avif",
           "largura": 960,
-          "altura": 640,
-          "bytes": 33330
+          "altura": 1200,
+          "bytes": 56459
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/024-1600.avif",
           "largura": 1600,
-          "altura": 1066,
-          "bytes": 83921
+          "altura": 2000,
+          "bytes": 136576
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/024-lightbox.webp",
-        "largura": 3200,
-        "altura": 2133,
-        "bytes": 1473296
+        "largura": 2560,
+        "altura": 3200,
+        "bytes": 1133350
       }
     },
     {
@@ -6461,19 +6461,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/025-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 17082
+          "bytes": 22136
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/025-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 53910
+          "bytes": 68548
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/025-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 129348
+          "bytes": 161898
         }
       ],
       "avif": [
@@ -6481,26 +6481,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/025-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 9215
+          "bytes": 12043
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/025-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 27590
+          "bytes": 36845
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/025-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 67665
+          "bytes": 86640
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/025-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 676994
+        "bytes": 879454
       }
     },
     {
@@ -6512,19 +6512,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/026-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 18258
+          "bytes": 20862
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/026-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 54762
+          "bytes": 65338
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/026-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 125712
+          "bytes": 156244
         }
       ],
       "avif": [
@@ -6532,128 +6532,128 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/026-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 10081
+          "bytes": 10574
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/026-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 28395
+          "bytes": 32578
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/026-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 64396
+          "bytes": 78124
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/026-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 704932
+        "bytes": 949572
       }
     },
     {
       "assetId": "recanto-do-salto-jr-027",
-      "largura": 4252,
-      "altura": 5315,
+      "largura": 5315,
+      "altura": 3543,
       "webp": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/027-480.webp",
           "largura": 480,
-          "altura": 600,
-          "bytes": 36530
+          "altura": 320,
+          "bytes": 19478
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/027-960.webp",
           "largura": 960,
-          "altura": 1200,
-          "bytes": 112260
+          "altura": 640,
+          "bytes": 58124
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/027-1600.webp",
           "largura": 1600,
-          "altura": 2000,
-          "bytes": 273598
+          "altura": 1066,
+          "bytes": 130458
         }
       ],
       "avif": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/027-480.avif",
           "largura": 480,
-          "altura": 600,
-          "bytes": 18404
+          "altura": 320,
+          "bytes": 10447
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/027-960.avif",
           "largura": 960,
-          "altura": 1200,
-          "bytes": 56459
+          "altura": 640,
+          "bytes": 30497
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/027-1600.avif",
           "largura": 1600,
-          "altura": 2000,
-          "bytes": 136576
+          "altura": 1066,
+          "bytes": 70273
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/027-lightbox.webp",
-        "largura": 2560,
-        "altura": 3200,
-        "bytes": 1133350
+        "largura": 3200,
+        "altura": 2133,
+        "bytes": 624652
       }
     },
     {
       "assetId": "recanto-do-salto-jr-028",
-      "largura": 5315,
-      "altura": 3543,
+      "largura": 3543,
+      "altura": 5315,
       "webp": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/028-480.webp",
           "largura": 480,
-          "altura": 320,
-          "bytes": 22136
+          "altura": 720,
+          "bytes": 39516
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/028-960.webp",
           "largura": 960,
-          "altura": 640,
-          "bytes": 68548
+          "altura": 1440,
+          "bytes": 126256
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/028-1600.webp",
           "largura": 1600,
-          "altura": 1066,
-          "bytes": 161898
+          "altura": 2400,
+          "bytes": 339060
         }
       ],
       "avif": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/028-480.avif",
           "largura": 480,
-          "altura": 320,
-          "bytes": 12043
+          "altura": 720,
+          "bytes": 20881
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/028-960.avif",
           "largura": 960,
-          "altura": 640,
-          "bytes": 36845
+          "altura": 1440,
+          "bytes": 66810
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/028-1600.avif",
           "largura": 1600,
-          "altura": 1066,
-          "bytes": 86640
+          "altura": 2400,
+          "bytes": 164791
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/028-lightbox.webp",
-        "largura": 3200,
-        "altura": 2133,
-        "bytes": 879454
+        "largura": 2133,
+        "altura": 3200,
+        "bytes": 1059998
       }
     },
     {
@@ -6665,19 +6665,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/029-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 20862
+          "bytes": 11738
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/029-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 65338
+          "bytes": 34172
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/029-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 156244
+          "bytes": 80730
         }
       ],
       "avif": [
@@ -6685,26 +6685,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/029-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 10574
+          "bytes": 7392
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/029-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 32578
+          "bytes": 19444
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/029-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 78124
+          "bytes": 44174
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/029-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 949572
+        "bytes": 523598
       }
     },
     {
@@ -6716,19 +6716,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/030-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 19478
+          "bytes": 14214
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/030-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 58124
+          "bytes": 44464
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/030-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 130458
+          "bytes": 115708
         }
       ],
       "avif": [
@@ -6736,128 +6736,128 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/030-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 10447
+          "bytes": 7917
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/030-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 30497
+          "bytes": 24215
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/030-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 70273
+          "bytes": 60666
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/030-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 624652
+        "bytes": 658404
       }
     },
     {
       "assetId": "recanto-do-salto-jr-031",
-      "largura": 3543,
-      "altura": 5315,
+      "largura": 5315,
+      "altura": 3543,
       "webp": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/031-480.webp",
           "largura": 480,
-          "altura": 720,
-          "bytes": 39516
+          "altura": 320,
+          "bytes": 13760
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/031-960.webp",
           "largura": 960,
-          "altura": 1440,
-          "bytes": 126256
+          "altura": 640,
+          "bytes": 38916
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/031-1600.webp",
           "largura": 1600,
-          "altura": 2400,
-          "bytes": 339060
+          "altura": 1066,
+          "bytes": 83530
         }
       ],
       "avif": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/031-480.avif",
           "largura": 480,
-          "altura": 720,
-          "bytes": 20881
+          "altura": 320,
+          "bytes": 8614
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/031-960.avif",
           "largura": 960,
-          "altura": 1440,
-          "bytes": 66810
+          "altura": 640,
+          "bytes": 22885
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/031-1600.avif",
           "largura": 1600,
-          "altura": 2400,
-          "bytes": 164791
+          "altura": 1066,
+          "bytes": 48822
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/031-lightbox.webp",
-        "largura": 2133,
-        "altura": 3200,
-        "bytes": 1059998
+        "largura": 3200,
+        "altura": 2133,
+        "bytes": 500408
       }
     },
     {
       "assetId": "recanto-do-salto-jr-032",
-      "largura": 5315,
-      "altura": 3543,
+      "largura": 4252,
+      "altura": 5315,
       "webp": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/032-480.webp",
           "largura": 480,
-          "altura": 320,
-          "bytes": 11738
+          "altura": 600,
+          "bytes": 21738
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/032-960.webp",
           "largura": 960,
-          "altura": 640,
-          "bytes": 34172
+          "altura": 1200,
+          "bytes": 63336
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/032-1600.webp",
           "largura": 1600,
-          "altura": 1066,
-          "bytes": 80730
+          "altura": 2000,
+          "bytes": 150168
         }
       ],
       "avif": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/032-480.avif",
           "largura": 480,
-          "altura": 320,
-          "bytes": 7392
+          "altura": 600,
+          "bytes": 13363
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/032-960.avif",
           "largura": 960,
-          "altura": 640,
-          "bytes": 19444
+          "altura": 1200,
+          "bytes": 36897
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/032-1600.avif",
           "largura": 1600,
-          "altura": 1066,
-          "bytes": 44174
+          "altura": 2000,
+          "bytes": 82775
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/032-lightbox.webp",
-        "largura": 3200,
-        "altura": 2133,
-        "bytes": 523598
+        "largura": 2560,
+        "altura": 3200,
+        "bytes": 705784
       }
     },
     {
@@ -6869,19 +6869,19 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/033-480.webp",
           "largura": 480,
           "altura": 320,
-          "bytes": 14214
+          "bytes": 19284
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/033-960.webp",
           "largura": 960,
           "altura": 640,
-          "bytes": 44464
+          "bytes": 52808
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/033-1600.webp",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 115708
+          "bytes": 111216
         }
       ],
       "avif": [
@@ -6889,77 +6889,77 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/033-480.avif",
           "largura": 480,
           "altura": 320,
-          "bytes": 7917
+          "bytes": 10490
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/033-960.avif",
           "largura": 960,
           "altura": 640,
-          "bytes": 24215
+          "bytes": 29374
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/033-1600.avif",
           "largura": 1600,
           "altura": 1066,
-          "bytes": 60666
+          "bytes": 62374
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/033-lightbox.webp",
         "largura": 3200,
         "altura": 2133,
-        "bytes": 658404
+        "bytes": 567656
       }
     },
     {
       "assetId": "recanto-do-salto-jr-034",
-      "largura": 5315,
-      "altura": 3543,
+      "largura": 3543,
+      "altura": 5315,
       "webp": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/034-480.webp",
           "largura": 480,
-          "altura": 320,
-          "bytes": 13760
+          "altura": 720,
+          "bytes": 31858
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/034-960.webp",
           "largura": 960,
-          "altura": 640,
-          "bytes": 38916
+          "altura": 1440,
+          "bytes": 86908
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/034-1600.webp",
           "largura": 1600,
-          "altura": 1066,
-          "bytes": 83530
+          "altura": 2400,
+          "bytes": 202294
         }
       ],
       "avif": [
         {
           "src": "/images/projetos/recanto-do-salto-jr/034-480.avif",
           "largura": 480,
-          "altura": 320,
-          "bytes": 8614
+          "altura": 720,
+          "bytes": 16529
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/034-960.avif",
           "largura": 960,
-          "altura": 640,
-          "bytes": 22885
+          "altura": 1440,
+          "bytes": 45700
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/034-1600.avif",
           "largura": 1600,
-          "altura": 1066,
-          "bytes": 48822
+          "altura": 2400,
+          "bytes": 99079
         }
       ],
       "lightbox": {
         "src": "/images/projetos/recanto-do-salto-jr/034-lightbox.webp",
-        "largura": 3200,
-        "altura": 2133,
-        "bytes": 500408
+        "largura": 2133,
+        "altura": 3200,
+        "bytes": 654704
       }
     },
     {
@@ -6971,169 +6971,16 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
           "src": "/images/projetos/recanto-do-salto-jr/035-480.webp",
           "largura": 480,
           "altura": 600,
-          "bytes": 21738
+          "bytes": 21760
         },
         {
           "src": "/images/projetos/recanto-do-salto-jr/035-960.webp",
           "largura": 960,
           "altura": 1200,
-          "bytes": 63336
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/035-1600.webp",
-          "largura": 1600,
-          "altura": 2000,
-          "bytes": 150168
-        }
-      ],
-      "avif": [
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/035-480.avif",
-          "largura": 480,
-          "altura": 600,
-          "bytes": 13363
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/035-960.avif",
-          "largura": 960,
-          "altura": 1200,
-          "bytes": 36897
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/035-1600.avif",
-          "largura": 1600,
-          "altura": 2000,
-          "bytes": 82775
-        }
-      ],
-      "lightbox": {
-        "src": "/images/projetos/recanto-do-salto-jr/035-lightbox.webp",
-        "largura": 2560,
-        "altura": 3200,
-        "bytes": 705784
-      }
-    },
-    {
-      "assetId": "recanto-do-salto-jr-036",
-      "largura": 5315,
-      "altura": 3543,
-      "webp": [
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/036-480.webp",
-          "largura": 480,
-          "altura": 320,
-          "bytes": 19284
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/036-960.webp",
-          "largura": 960,
-          "altura": 640,
-          "bytes": 52808
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/036-1600.webp",
-          "largura": 1600,
-          "altura": 1066,
-          "bytes": 111216
-        }
-      ],
-      "avif": [
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/036-480.avif",
-          "largura": 480,
-          "altura": 320,
-          "bytes": 10490
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/036-960.avif",
-          "largura": 960,
-          "altura": 640,
-          "bytes": 29374
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/036-1600.avif",
-          "largura": 1600,
-          "altura": 1066,
-          "bytes": 62374
-        }
-      ],
-      "lightbox": {
-        "src": "/images/projetos/recanto-do-salto-jr/036-lightbox.webp",
-        "largura": 3200,
-        "altura": 2133,
-        "bytes": 567656
-      }
-    },
-    {
-      "assetId": "recanto-do-salto-jr-037",
-      "largura": 3543,
-      "altura": 5315,
-      "webp": [
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/037-480.webp",
-          "largura": 480,
-          "altura": 720,
-          "bytes": 31858
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/037-960.webp",
-          "largura": 960,
-          "altura": 1440,
-          "bytes": 86908
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/037-1600.webp",
-          "largura": 1600,
-          "altura": 2400,
-          "bytes": 202294
-        }
-      ],
-      "avif": [
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/037-480.avif",
-          "largura": 480,
-          "altura": 720,
-          "bytes": 16529
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/037-960.avif",
-          "largura": 960,
-          "altura": 1440,
-          "bytes": 45700
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/037-1600.avif",
-          "largura": 1600,
-          "altura": 2400,
-          "bytes": 99079
-        }
-      ],
-      "lightbox": {
-        "src": "/images/projetos/recanto-do-salto-jr/037-lightbox.webp",
-        "largura": 2133,
-        "altura": 3200,
-        "bytes": 654704
-      }
-    },
-    {
-      "assetId": "recanto-do-salto-jr-038",
-      "largura": 4252,
-      "altura": 5315,
-      "webp": [
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/038-480.webp",
-          "largura": 480,
-          "altura": 600,
-          "bytes": 21760
-        },
-        {
-          "src": "/images/projetos/recanto-do-salto-jr/038-960.webp",
-          "largura": 960,
-          "altura": 1200,
           "bytes": 59034
         },
         {
-          "src": "/images/projetos/recanto-do-salto-jr/038-1600.webp",
+          "src": "/images/projetos/recanto-do-salto-jr/035-1600.webp",
           "largura": 1600,
           "altura": 2000,
           "bytes": 123552
@@ -7141,26 +6988,26 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/recanto-do-salto-jr/038-480.avif",
+          "src": "/images/projetos/recanto-do-salto-jr/035-480.avif",
           "largura": 480,
           "altura": 600,
           "bytes": 13286
         },
         {
-          "src": "/images/projetos/recanto-do-salto-jr/038-960.avif",
+          "src": "/images/projetos/recanto-do-salto-jr/035-960.avif",
           "largura": 960,
           "altura": 1200,
           "bytes": 35265
         },
         {
-          "src": "/images/projetos/recanto-do-salto-jr/038-1600.avif",
+          "src": "/images/projetos/recanto-do-salto-jr/035-1600.avif",
           "largura": 1600,
           "altura": 2000,
           "bytes": 71871
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/recanto-do-salto-jr/038-lightbox.webp",
+        "src": "/images/projetos/recanto-do-salto-jr/035-lightbox.webp",
         "largura": 2560,
         "altura": 3200,
         "bytes": 565036
@@ -7682,125 +7529,23 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
   "sun-lake-vs": [
     {
       "assetId": "sun-lake-vs-001",
-      "largura": 5424,
-      "altura": 8132,
-      "webp": [
-        {
-          "src": "/images/projetos/sun-lake-vs/001-480.webp",
-          "largura": 480,
-          "altura": 719,
-          "bytes": 26396
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/001-960.webp",
-          "largura": 960,
-          "altura": 1439,
-          "bytes": 96464
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/001-1600.webp",
-          "largura": 1600,
-          "altura": 2399,
-          "bytes": 245604
-        }
-      ],
-      "avif": [
-        {
-          "src": "/images/projetos/sun-lake-vs/001-480.avif",
-          "largura": 480,
-          "altura": 719,
-          "bytes": 13413
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/001-960.avif",
-          "largura": 960,
-          "altura": 1439,
-          "bytes": 47213
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/001-1600.avif",
-          "largura": 1600,
-          "altura": 2399,
-          "bytes": 119537
-        }
-      ],
-      "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/001-lightbox.webp",
-        "largura": 2134,
-        "altura": 3200,
-        "bytes": 570128
-      }
-    },
-    {
-      "assetId": "sun-lake-vs-002",
-      "largura": 4942,
-      "altura": 7409,
-      "webp": [
-        {
-          "src": "/images/projetos/sun-lake-vs/002-480.webp",
-          "largura": 480,
-          "altura": 720,
-          "bytes": 37754
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/002-960.webp",
-          "largura": 960,
-          "altura": 1440,
-          "bytes": 132634
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/002-1600.webp",
-          "largura": 1600,
-          "altura": 2398,
-          "bytes": 330710
-        }
-      ],
-      "avif": [
-        {
-          "src": "/images/projetos/sun-lake-vs/002-480.avif",
-          "largura": 480,
-          "altura": 720,
-          "bytes": 17403
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/002-960.avif",
-          "largura": 960,
-          "altura": 1440,
-          "bytes": 61264
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/002-1600.avif",
-          "largura": 1600,
-          "altura": 2398,
-          "bytes": 166040
-        }
-      ],
-      "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/002-lightbox.webp",
-        "largura": 2134,
-        "altura": 3200,
-        "bytes": 889420
-      }
-    },
-    {
-      "assetId": "sun-lake-vs-003",
       "largura": 5464,
       "altura": 8192,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/003-480.webp",
+          "src": "/images/projetos/sun-lake-vs/001-480.webp",
           "largura": 480,
           "altura": 720,
           "bytes": 36084
         },
         {
-          "src": "/images/projetos/sun-lake-vs/003-960.webp",
+          "src": "/images/projetos/sun-lake-vs/001-960.webp",
           "largura": 960,
           "altura": 1439,
           "bytes": 132314
         },
         {
-          "src": "/images/projetos/sun-lake-vs/003-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/001-1600.webp",
           "largura": 1600,
           "altura": 2399,
           "bytes": 325246
@@ -7808,50 +7553,50 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/003-480.avif",
+          "src": "/images/projetos/sun-lake-vs/001-480.avif",
           "largura": 480,
           "altura": 720,
           "bytes": 18232
         },
         {
-          "src": "/images/projetos/sun-lake-vs/003-960.avif",
+          "src": "/images/projetos/sun-lake-vs/001-960.avif",
           "largura": 960,
           "altura": 1439,
           "bytes": 60627
         },
         {
-          "src": "/images/projetos/sun-lake-vs/003-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/001-1600.avif",
           "largura": 1600,
           "altura": 2399,
           "bytes": 153126
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/003-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/001-lightbox.webp",
         "largura": 2134,
         "altura": 3200,
         "bytes": 748952
       }
     },
     {
-      "assetId": "sun-lake-vs-004",
+      "assetId": "sun-lake-vs-002",
       "largura": 4928,
       "altura": 7389,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/004-480.webp",
+          "src": "/images/projetos/sun-lake-vs/002-480.webp",
           "largura": 480,
           "altura": 719,
           "bytes": 37462
         },
         {
-          "src": "/images/projetos/sun-lake-vs/004-960.webp",
+          "src": "/images/projetos/sun-lake-vs/002-960.webp",
           "largura": 960,
           "altura": 1439,
           "bytes": 138352
         },
         {
-          "src": "/images/projetos/sun-lake-vs/004-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/002-1600.webp",
           "largura": 1600,
           "altura": 2399,
           "bytes": 369026
@@ -7859,50 +7604,50 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/004-480.avif",
+          "src": "/images/projetos/sun-lake-vs/002-480.avif",
           "largura": 480,
           "altura": 719,
           "bytes": 17254
         },
         {
-          "src": "/images/projetos/sun-lake-vs/004-960.avif",
+          "src": "/images/projetos/sun-lake-vs/002-960.avif",
           "largura": 960,
           "altura": 1439,
           "bytes": 61804
         },
         {
-          "src": "/images/projetos/sun-lake-vs/004-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/002-1600.avif",
           "largura": 1600,
           "altura": 2399,
           "bytes": 172550
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/004-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/002-lightbox.webp",
         "largura": 2134,
         "altura": 3200,
         "bytes": 961880
       }
     },
     {
-      "assetId": "sun-lake-vs-005",
+      "assetId": "sun-lake-vs-003",
       "largura": 5323,
       "altura": 7981,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/005-480.webp",
+          "src": "/images/projetos/sun-lake-vs/003-480.webp",
           "largura": 480,
           "altura": 720,
           "bytes": 53934
         },
         {
-          "src": "/images/projetos/sun-lake-vs/005-960.webp",
+          "src": "/images/projetos/sun-lake-vs/003-960.webp",
           "largura": 960,
           "altura": 1440,
           "bytes": 205586
         },
         {
-          "src": "/images/projetos/sun-lake-vs/005-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/003-1600.webp",
           "largura": 1600,
           "altura": 2399,
           "bytes": 539686
@@ -7910,50 +7655,50 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/005-480.avif",
+          "src": "/images/projetos/sun-lake-vs/003-480.avif",
           "largura": 480,
           "altura": 720,
           "bytes": 25382
         },
         {
-          "src": "/images/projetos/sun-lake-vs/005-960.avif",
+          "src": "/images/projetos/sun-lake-vs/003-960.avif",
           "largura": 960,
           "altura": 1440,
           "bytes": 92415
         },
         {
-          "src": "/images/projetos/sun-lake-vs/005-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/003-1600.avif",
           "largura": 1600,
           "altura": 2399,
           "bytes": 245492
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/005-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/003-lightbox.webp",
         "largura": 2134,
         "altura": 3200,
         "bytes": 1223654
       }
     },
     {
-      "assetId": "sun-lake-vs-006",
+      "assetId": "sun-lake-vs-004",
       "largura": 5042,
       "altura": 7560,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/006-480.webp",
+          "src": "/images/projetos/sun-lake-vs/004-480.webp",
           "largura": 480,
           "altura": 720,
           "bytes": 23226
         },
         {
-          "src": "/images/projetos/sun-lake-vs/006-960.webp",
+          "src": "/images/projetos/sun-lake-vs/004-960.webp",
           "largura": 960,
           "altura": 1440,
           "bytes": 74320
         },
         {
-          "src": "/images/projetos/sun-lake-vs/006-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/004-1600.webp",
           "largura": 1600,
           "altura": 2399,
           "bytes": 195862
@@ -7961,50 +7706,50 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/006-480.avif",
+          "src": "/images/projetos/sun-lake-vs/004-480.avif",
           "largura": 480,
           "altura": 720,
           "bytes": 12758
         },
         {
-          "src": "/images/projetos/sun-lake-vs/006-960.avif",
+          "src": "/images/projetos/sun-lake-vs/004-960.avif",
           "largura": 960,
           "altura": 1440,
           "bytes": 41829
         },
         {
-          "src": "/images/projetos/sun-lake-vs/006-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/004-1600.avif",
           "largura": 1600,
           "altura": 2399,
           "bytes": 106253
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/006-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/004-lightbox.webp",
         "largura": 2134,
         "altura": 3200,
         "bytes": 598530
       }
     },
     {
-      "assetId": "sun-lake-vs-007",
+      "assetId": "sun-lake-vs-005",
       "largura": 4935,
       "altura": 7399,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/007-480.webp",
+          "src": "/images/projetos/sun-lake-vs/005-480.webp",
           "largura": 480,
           "altura": 720,
           "bytes": 78752
         },
         {
-          "src": "/images/projetos/sun-lake-vs/007-960.webp",
+          "src": "/images/projetos/sun-lake-vs/005-960.webp",
           "largura": 960,
           "altura": 1440,
           "bytes": 249768
         },
         {
-          "src": "/images/projetos/sun-lake-vs/007-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/005-1600.webp",
           "largura": 1600,
           "altura": 2399,
           "bytes": 563210
@@ -8012,50 +7757,50 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/007-480.avif",
+          "src": "/images/projetos/sun-lake-vs/005-480.avif",
           "largura": 480,
           "altura": 720,
           "bytes": 37175
         },
         {
-          "src": "/images/projetos/sun-lake-vs/007-960.avif",
+          "src": "/images/projetos/sun-lake-vs/005-960.avif",
           "largura": 960,
           "altura": 1440,
           "bytes": 113638
         },
         {
-          "src": "/images/projetos/sun-lake-vs/007-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/005-1600.avif",
           "largura": 1600,
           "altura": 2399,
           "bytes": 258053
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/007-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/005-lightbox.webp",
         "largura": 2134,
         "altura": 3200,
         "bytes": 1161508
       }
     },
     {
-      "assetId": "sun-lake-vs-008",
+      "assetId": "sun-lake-vs-006",
       "largura": 6885,
       "altura": 4592,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/008-480.webp",
+          "src": "/images/projetos/sun-lake-vs/006-480.webp",
           "largura": 480,
           "altura": 320,
           "bytes": 12010
         },
         {
-          "src": "/images/projetos/sun-lake-vs/008-960.webp",
+          "src": "/images/projetos/sun-lake-vs/006-960.webp",
           "largura": 960,
           "altura": 640,
           "bytes": 33256
         },
         {
-          "src": "/images/projetos/sun-lake-vs/008-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/006-1600.webp",
           "largura": 1600,
           "altura": 1067,
           "bytes": 77374
@@ -8063,101 +7808,50 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/008-480.avif",
+          "src": "/images/projetos/sun-lake-vs/006-480.avif",
           "largura": 480,
           "altura": 320,
           "bytes": 7276
         },
         {
-          "src": "/images/projetos/sun-lake-vs/008-960.avif",
+          "src": "/images/projetos/sun-lake-vs/006-960.avif",
           "largura": 960,
           "altura": 640,
           "bytes": 20150
         },
         {
-          "src": "/images/projetos/sun-lake-vs/008-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/006-1600.avif",
           "largura": 1600,
           "altura": 1067,
           "bytes": 45904
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/008-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/006-lightbox.webp",
         "largura": 3200,
         "altura": 2134,
         "bytes": 562350
       }
     },
     {
-      "assetId": "sun-lake-vs-009",
-      "largura": 8130,
-      "altura": 5423,
-      "webp": [
-        {
-          "src": "/images/projetos/sun-lake-vs/009-480.webp",
-          "largura": 480,
-          "altura": 320,
-          "bytes": 17314
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/009-960.webp",
-          "largura": 960,
-          "altura": 640,
-          "bytes": 58254
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/009-1600.webp",
-          "largura": 1600,
-          "altura": 1067,
-          "bytes": 140310
-        }
-      ],
-      "avif": [
-        {
-          "src": "/images/projetos/sun-lake-vs/009-480.avif",
-          "largura": 480,
-          "altura": 320,
-          "bytes": 9549
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/009-960.avif",
-          "largura": 960,
-          "altura": 640,
-          "bytes": 30349
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/009-1600.avif",
-          "largura": 1600,
-          "altura": 1067,
-          "bytes": 74291
-        }
-      ],
-      "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/009-lightbox.webp",
-        "largura": 3200,
-        "altura": 2135,
-        "bytes": 916872
-      }
-    },
-    {
-      "assetId": "sun-lake-vs-010",
+      "assetId": "sun-lake-vs-007",
       "largura": 5404,
       "altura": 8102,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/010-480.webp",
+          "src": "/images/projetos/sun-lake-vs/007-480.webp",
           "largura": 480,
           "altura": 720,
           "bytes": 28616
         },
         {
-          "src": "/images/projetos/sun-lake-vs/010-960.webp",
+          "src": "/images/projetos/sun-lake-vs/007-960.webp",
           "largura": 960,
           "altura": 1439,
           "bytes": 84272
         },
         {
-          "src": "/images/projetos/sun-lake-vs/010-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/007-1600.webp",
           "largura": 1600,
           "altura": 2399,
           "bytes": 194740
@@ -8165,101 +7859,50 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/010-480.avif",
+          "src": "/images/projetos/sun-lake-vs/007-480.avif",
           "largura": 480,
           "altura": 720,
           "bytes": 14683
         },
         {
-          "src": "/images/projetos/sun-lake-vs/010-960.avif",
+          "src": "/images/projetos/sun-lake-vs/007-960.avif",
           "largura": 960,
           "altura": 1439,
           "bytes": 43327
         },
         {
-          "src": "/images/projetos/sun-lake-vs/010-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/007-1600.avif",
           "largura": 1600,
           "altura": 2399,
           "bytes": 99039
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/010-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/007-lightbox.webp",
         "largura": 2134,
         "altura": 3200,
         "bytes": 486064
       }
     },
     {
-      "assetId": "sun-lake-vs-011",
-      "largura": 5384,
-      "altura": 8072,
-      "webp": [
-        {
-          "src": "/images/projetos/sun-lake-vs/011-480.webp",
-          "largura": 480,
-          "altura": 720,
-          "bytes": 23076
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/011-960.webp",
-          "largura": 960,
-          "altura": 1439,
-          "bytes": 68880
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/011-1600.webp",
-          "largura": 1600,
-          "altura": 2399,
-          "bytes": 173394
-        }
-      ],
-      "avif": [
-        {
-          "src": "/images/projetos/sun-lake-vs/011-480.avif",
-          "largura": 480,
-          "altura": 720,
-          "bytes": 11674
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/011-960.avif",
-          "largura": 960,
-          "altura": 1439,
-          "bytes": 33408
-        },
-        {
-          "src": "/images/projetos/sun-lake-vs/011-1600.avif",
-          "largura": 1600,
-          "altura": 2399,
-          "bytes": 81945
-        }
-      ],
-      "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/011-lightbox.webp",
-        "largura": 2134,
-        "altura": 3200,
-        "bytes": 457506
-      }
-    },
-    {
-      "assetId": "sun-lake-vs-012",
+      "assetId": "sun-lake-vs-008",
       "largura": 5464,
       "altura": 8192,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/012-480.webp",
+          "src": "/images/projetos/sun-lake-vs/008-480.webp",
           "largura": 480,
           "altura": 720,
           "bytes": 23422
         },
         {
-          "src": "/images/projetos/sun-lake-vs/012-960.webp",
+          "src": "/images/projetos/sun-lake-vs/008-960.webp",
           "largura": 960,
           "altura": 1439,
           "bytes": 75536
         },
         {
-          "src": "/images/projetos/sun-lake-vs/012-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/008-1600.webp",
           "largura": 1600,
           "altura": 2399,
           "bytes": 178822
@@ -8267,50 +7910,50 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/012-480.avif",
+          "src": "/images/projetos/sun-lake-vs/008-480.avif",
           "largura": 480,
           "altura": 720,
           "bytes": 14473
         },
         {
-          "src": "/images/projetos/sun-lake-vs/012-960.avif",
+          "src": "/images/projetos/sun-lake-vs/008-960.avif",
           "largura": 960,
           "altura": 1439,
           "bytes": 47195
         },
         {
-          "src": "/images/projetos/sun-lake-vs/012-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/008-1600.avif",
           "largura": 1600,
           "altura": 2399,
           "bytes": 116817
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/012-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/008-lightbox.webp",
         "largura": 2134,
         "altura": 3200,
         "bytes": 471140
       }
     },
     {
-      "assetId": "sun-lake-vs-013",
+      "assetId": "sun-lake-vs-009",
       "largura": 8138,
       "altura": 5428,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/013-480.webp",
+          "src": "/images/projetos/sun-lake-vs/009-480.webp",
           "largura": 480,
           "altura": 320,
           "bytes": 10576
         },
         {
-          "src": "/images/projetos/sun-lake-vs/013-960.webp",
+          "src": "/images/projetos/sun-lake-vs/009-960.webp",
           "largura": 960,
           "altura": 640,
           "bytes": 26692
         },
         {
-          "src": "/images/projetos/sun-lake-vs/013-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/009-1600.webp",
           "largura": 1600,
           "altura": 1067,
           "bytes": 53688
@@ -8318,50 +7961,50 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/013-480.avif",
+          "src": "/images/projetos/sun-lake-vs/009-480.avif",
           "largura": 480,
           "altura": 320,
           "bytes": 6674
         },
         {
-          "src": "/images/projetos/sun-lake-vs/013-960.avif",
+          "src": "/images/projetos/sun-lake-vs/009-960.avif",
           "largura": 960,
           "altura": 640,
           "bytes": 16672
         },
         {
-          "src": "/images/projetos/sun-lake-vs/013-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/009-1600.avif",
           "largura": 1600,
           "altura": 1067,
           "bytes": 34351
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/013-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/009-lightbox.webp",
         "largura": 3200,
         "altura": 2134,
         "bytes": 216846
       }
     },
     {
-      "assetId": "sun-lake-vs-014",
+      "assetId": "sun-lake-vs-010",
       "largura": 8086,
       "altura": 8341,
       "webp": [
         {
-          "src": "/images/projetos/sun-lake-vs/014-480.webp",
+          "src": "/images/projetos/sun-lake-vs/010-480.webp",
           "largura": 480,
           "altura": 495,
           "bytes": 12220
         },
         {
-          "src": "/images/projetos/sun-lake-vs/014-960.webp",
+          "src": "/images/projetos/sun-lake-vs/010-960.webp",
           "largura": 960,
           "altura": 990,
           "bytes": 31026
         },
         {
-          "src": "/images/projetos/sun-lake-vs/014-1600.webp",
+          "src": "/images/projetos/sun-lake-vs/010-1600.webp",
           "largura": 1600,
           "altura": 1651,
           "bytes": 62008
@@ -8369,29 +8012,949 @@ export const imagensPorProjeto: Record<string, readonly ImagemProjetoOtimizada[]
       ],
       "avif": [
         {
-          "src": "/images/projetos/sun-lake-vs/014-480.avif",
+          "src": "/images/projetos/sun-lake-vs/010-480.avif",
           "largura": 480,
           "altura": 495,
           "bytes": 8068
         },
         {
-          "src": "/images/projetos/sun-lake-vs/014-960.avif",
+          "src": "/images/projetos/sun-lake-vs/010-960.avif",
           "largura": 960,
           "altura": 990,
           "bytes": 19673
         },
         {
-          "src": "/images/projetos/sun-lake-vs/014-1600.avif",
+          "src": "/images/projetos/sun-lake-vs/010-1600.avif",
           "largura": 1600,
           "altura": 1651,
           "bytes": 39446
         }
       ],
       "lightbox": {
-        "src": "/images/projetos/sun-lake-vs/014-lightbox.webp",
+        "src": "/images/projetos/sun-lake-vs/010-lightbox.webp",
         "largura": 3102,
         "altura": 3200,
         "bytes": 235726
+      }
+    }
+  ],
+  "casa-madeira": [
+    {
+      "assetId": "casa-madeira-001",
+      "largura": 1535,
+      "altura": 1025,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/001-480.webp",
+          "largura": 480,
+          "altura": 321,
+          "bytes": 34808
+        },
+        {
+          "src": "/images/projetos/casa-madeira/001-960.webp",
+          "largura": 960,
+          "altura": 641,
+          "bytes": 139224
+        },
+        {
+          "src": "/images/projetos/casa-madeira/001-1535.webp",
+          "largura": 1535,
+          "altura": 1025,
+          "bytes": 322194
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/001-480.avif",
+          "largura": 480,
+          "altura": 321,
+          "bytes": 15256
+        },
+        {
+          "src": "/images/projetos/casa-madeira/001-960.avif",
+          "largura": 960,
+          "altura": 641,
+          "bytes": 61337
+        },
+        {
+          "src": "/images/projetos/casa-madeira/001-1535.avif",
+          "largura": 1535,
+          "altura": 1025,
+          "bytes": 135119
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/001-lightbox.webp",
+        "largura": 1535,
+        "altura": 1025,
+        "bytes": 395706
+      }
+    },
+    {
+      "assetId": "casa-madeira-002",
+      "largura": 1025,
+      "altura": 1535,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/002-480.webp",
+          "largura": 480,
+          "altura": 719,
+          "bytes": 57612
+        },
+        {
+          "src": "/images/projetos/casa-madeira/002-960.webp",
+          "largura": 960,
+          "altura": 1438,
+          "bytes": 176468
+        },
+        {
+          "src": "/images/projetos/casa-madeira/002-1025.webp",
+          "largura": 1025,
+          "altura": 1535,
+          "bytes": 196922
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/002-480.avif",
+          "largura": 480,
+          "altura": 719,
+          "bytes": 27607
+        },
+        {
+          "src": "/images/projetos/casa-madeira/002-960.avif",
+          "largura": 960,
+          "altura": 1438,
+          "bytes": 86915
+        },
+        {
+          "src": "/images/projetos/casa-madeira/002-1025.avif",
+          "largura": 1025,
+          "altura": 1535,
+          "bytes": 96481
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/002-lightbox.webp",
+        "largura": 1025,
+        "altura": 1535,
+        "bytes": 257450
+      }
+    },
+    {
+      "assetId": "casa-madeira-003",
+      "largura": 1025,
+      "altura": 1535,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/003-480.webp",
+          "largura": 480,
+          "altura": 719,
+          "bytes": 72490
+        },
+        {
+          "src": "/images/projetos/casa-madeira/003-960.webp",
+          "largura": 960,
+          "altura": 1438,
+          "bytes": 243068
+        },
+        {
+          "src": "/images/projetos/casa-madeira/003-1025.webp",
+          "largura": 1025,
+          "altura": 1535,
+          "bytes": 273714
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/003-480.avif",
+          "largura": 480,
+          "altura": 719,
+          "bytes": 31279
+        },
+        {
+          "src": "/images/projetos/casa-madeira/003-960.avif",
+          "largura": 960,
+          "altura": 1438,
+          "bytes": 108925
+        },
+        {
+          "src": "/images/projetos/casa-madeira/003-1025.avif",
+          "largura": 1025,
+          "altura": 1535,
+          "bytes": 120353
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/003-lightbox.webp",
+        "largura": 1025,
+        "altura": 1535,
+        "bytes": 347152
+      }
+    },
+    {
+      "assetId": "casa-madeira-004",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/004-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 56026
+        },
+        {
+          "src": "/images/projetos/casa-madeira/004-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 199388
+        },
+        {
+          "src": "/images/projetos/casa-madeira/004-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 496790
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/004-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 26584
+        },
+        {
+          "src": "/images/projetos/casa-madeira/004-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 94288
+        },
+        {
+          "src": "/images/projetos/casa-madeira/004-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 238356
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/004-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1245686
+      }
+    },
+    {
+      "assetId": "casa-madeira-005",
+      "largura": 1535,
+      "altura": 1025,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/005-480.webp",
+          "largura": 480,
+          "altura": 321,
+          "bytes": 32892
+        },
+        {
+          "src": "/images/projetos/casa-madeira/005-960.webp",
+          "largura": 960,
+          "altura": 641,
+          "bytes": 113284
+        },
+        {
+          "src": "/images/projetos/casa-madeira/005-1535.webp",
+          "largura": 1535,
+          "altura": 1025,
+          "bytes": 228680
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/005-480.avif",
+          "largura": 480,
+          "altura": 321,
+          "bytes": 15592
+        },
+        {
+          "src": "/images/projetos/casa-madeira/005-960.avif",
+          "largura": 960,
+          "altura": 641,
+          "bytes": 50661
+        },
+        {
+          "src": "/images/projetos/casa-madeira/005-1535.avif",
+          "largura": 1535,
+          "altura": 1025,
+          "bytes": 104960
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/005-lightbox.webp",
+        "largura": 1535,
+        "altura": 1025,
+        "bytes": 295060
+      }
+    },
+    {
+      "assetId": "casa-madeira-006",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/006-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 47514
+        },
+        {
+          "src": "/images/projetos/casa-madeira/006-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 159206
+        },
+        {
+          "src": "/images/projetos/casa-madeira/006-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 400864
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/006-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 22457
+        },
+        {
+          "src": "/images/projetos/casa-madeira/006-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 76757
+        },
+        {
+          "src": "/images/projetos/casa-madeira/006-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 187508
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/006-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1132912
+      }
+    },
+    {
+      "assetId": "casa-madeira-007",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/007-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 29440
+        },
+        {
+          "src": "/images/projetos/casa-madeira/007-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 75562
+        },
+        {
+          "src": "/images/projetos/casa-madeira/007-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 150320
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/007-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 15206
+        },
+        {
+          "src": "/images/projetos/casa-madeira/007-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 39419
+        },
+        {
+          "src": "/images/projetos/casa-madeira/007-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 81621
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/007-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 427132
+      }
+    },
+    {
+      "assetId": "casa-madeira-008",
+      "largura": 1536,
+      "altura": 1024,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/008-480.webp",
+          "largura": 480,
+          "altura": 320,
+          "bytes": 37520
+        },
+        {
+          "src": "/images/projetos/casa-madeira/008-960.webp",
+          "largura": 960,
+          "altura": 640,
+          "bytes": 107214
+        },
+        {
+          "src": "/images/projetos/casa-madeira/008-1536.webp",
+          "largura": 1536,
+          "altura": 1024,
+          "bytes": 209132
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/008-480.avif",
+          "largura": 480,
+          "altura": 320,
+          "bytes": 17208
+        },
+        {
+          "src": "/images/projetos/casa-madeira/008-960.avif",
+          "largura": 960,
+          "altura": 640,
+          "bytes": 48484
+        },
+        {
+          "src": "/images/projetos/casa-madeira/008-1536.avif",
+          "largura": 1536,
+          "altura": 1024,
+          "bytes": 96045
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/008-lightbox.webp",
+        "largura": 1536,
+        "altura": 1024,
+        "bytes": 271426
+      }
+    },
+    {
+      "assetId": "casa-madeira-009",
+      "largura": 7866,
+      "altura": 5186,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/009-480.webp",
+          "largura": 480,
+          "altura": 316,
+          "bytes": 22576
+        },
+        {
+          "src": "/images/projetos/casa-madeira/009-960.webp",
+          "largura": 960,
+          "altura": 633,
+          "bytes": 83682
+        },
+        {
+          "src": "/images/projetos/casa-madeira/009-1600.webp",
+          "largura": 1600,
+          "altura": 1055,
+          "bytes": 238412
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/009-480.avif",
+          "largura": 480,
+          "altura": 316,
+          "bytes": 11740
+        },
+        {
+          "src": "/images/projetos/casa-madeira/009-960.avif",
+          "largura": 960,
+          "altura": 633,
+          "bytes": 40592
+        },
+        {
+          "src": "/images/projetos/casa-madeira/009-1600.avif",
+          "largura": 1600,
+          "altura": 1055,
+          "bytes": 102474
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/009-lightbox.webp",
+        "largura": 3200,
+        "altura": 2110,
+        "bytes": 2049670
+      }
+    },
+    {
+      "assetId": "casa-madeira-010",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/010-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 42512
+        },
+        {
+          "src": "/images/projetos/casa-madeira/010-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 133080
+        },
+        {
+          "src": "/images/projetos/casa-madeira/010-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 489066
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/010-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 20295
+        },
+        {
+          "src": "/images/projetos/casa-madeira/010-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 57829
+        },
+        {
+          "src": "/images/projetos/casa-madeira/010-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 153223
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/010-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1829336
+      }
+    },
+    {
+      "assetId": "casa-madeira-011",
+      "largura": 4908,
+      "altura": 7358,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/011-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 23554
+        },
+        {
+          "src": "/images/projetos/casa-madeira/011-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 74162
+        },
+        {
+          "src": "/images/projetos/casa-madeira/011-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 382520
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/011-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 13383
+        },
+        {
+          "src": "/images/projetos/casa-madeira/011-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 33699
+        },
+        {
+          "src": "/images/projetos/casa-madeira/011-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 80637
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/011-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1505104
+      }
+    },
+    {
+      "assetId": "casa-madeira-012",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/012-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 23946
+        },
+        {
+          "src": "/images/projetos/casa-madeira/012-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 69394
+        },
+        {
+          "src": "/images/projetos/casa-madeira/012-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 212610
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/012-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 13908
+        },
+        {
+          "src": "/images/projetos/casa-madeira/012-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 37678
+        },
+        {
+          "src": "/images/projetos/casa-madeira/012-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 82314
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/012-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1237242
+      }
+    },
+    {
+      "assetId": "casa-madeira-013",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/013-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 22756
+        },
+        {
+          "src": "/images/projetos/casa-madeira/013-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 64794
+        },
+        {
+          "src": "/images/projetos/casa-madeira/013-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 215410
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/013-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 13840
+        },
+        {
+          "src": "/images/projetos/casa-madeira/013-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 36431
+        },
+        {
+          "src": "/images/projetos/casa-madeira/013-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 81497
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/013-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1036610
+      }
+    },
+    {
+      "assetId": "casa-madeira-014",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/014-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 38892
+        },
+        {
+          "src": "/images/projetos/casa-madeira/014-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 118816
+        },
+        {
+          "src": "/images/projetos/casa-madeira/014-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 399096
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/014-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 19251
+        },
+        {
+          "src": "/images/projetos/casa-madeira/014-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 57086
+        },
+        {
+          "src": "/images/projetos/casa-madeira/014-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 145054
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/014-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1547236
+      }
+    },
+    {
+      "assetId": "casa-madeira-015",
+      "largura": 7157,
+      "altura": 5464,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/015-480.webp",
+          "largura": 480,
+          "altura": 367,
+          "bytes": 22418
+        },
+        {
+          "src": "/images/projetos/casa-madeira/015-960.webp",
+          "largura": 960,
+          "altura": 733,
+          "bytes": 76644
+        },
+        {
+          "src": "/images/projetos/casa-madeira/015-1600.webp",
+          "largura": 1600,
+          "altura": 1222,
+          "bytes": 200518
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/015-480.avif",
+          "largura": 480,
+          "altura": 367,
+          "bytes": 11156
+        },
+        {
+          "src": "/images/projetos/casa-madeira/015-960.avif",
+          "largura": 960,
+          "altura": 733,
+          "bytes": 34905
+        },
+        {
+          "src": "/images/projetos/casa-madeira/015-1600.avif",
+          "largura": 1600,
+          "altura": 1222,
+          "bytes": 89433
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/015-lightbox.webp",
+        "largura": 3200,
+        "altura": 2443,
+        "bytes": 2040780
+      }
+    },
+    {
+      "assetId": "casa-madeira-016",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/016-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 48718
+        },
+        {
+          "src": "/images/projetos/casa-madeira/016-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 132260
+        },
+        {
+          "src": "/images/projetos/casa-madeira/016-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 415006
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/016-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 22727
+        },
+        {
+          "src": "/images/projetos/casa-madeira/016-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 56924
+        },
+        {
+          "src": "/images/projetos/casa-madeira/016-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 125221
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/016-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1780842
+      }
+    },
+    {
+      "assetId": "casa-madeira-017",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/017-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 22626
+        },
+        {
+          "src": "/images/projetos/casa-madeira/017-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 69024
+        },
+        {
+          "src": "/images/projetos/casa-madeira/017-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 236800
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/017-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 12955
+        },
+        {
+          "src": "/images/projetos/casa-madeira/017-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 37064
+        },
+        {
+          "src": "/images/projetos/casa-madeira/017-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 82344
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/017-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1172282
+      }
+    },
+    {
+      "assetId": "casa-madeira-018",
+      "largura": 5464,
+      "altura": 8192,
+      "webp": [
+        {
+          "src": "/images/projetos/casa-madeira/018-480.webp",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 25166
+        },
+        {
+          "src": "/images/projetos/casa-madeira/018-960.webp",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 76282
+        },
+        {
+          "src": "/images/projetos/casa-madeira/018-1600.webp",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 246168
+        }
+      ],
+      "avif": [
+        {
+          "src": "/images/projetos/casa-madeira/018-480.avif",
+          "largura": 480,
+          "altura": 720,
+          "bytes": 13497
+        },
+        {
+          "src": "/images/projetos/casa-madeira/018-960.avif",
+          "largura": 960,
+          "altura": 1439,
+          "bytes": 38360
+        },
+        {
+          "src": "/images/projetos/casa-madeira/018-1600.avif",
+          "largura": 1600,
+          "altura": 2399,
+          "bytes": 89637
+        }
+      ],
+      "lightbox": {
+        "src": "/images/projetos/casa-madeira/018-lightbox.webp",
+        "largura": 2134,
+        "altura": 3200,
+        "bytes": 1293840
       }
     }
   ],

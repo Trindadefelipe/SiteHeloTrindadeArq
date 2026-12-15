@@ -1,16 +1,16 @@
 {
-  "geradoEm": "2026-09-12T16:04:33.051Z",
+  "geradoEm": "2026-12-15T00:45:27.009Z",
   "largurasResponsivas": [
     480,
     960,
     1600
   ],
   "lightboxMaximo": 3200,
-  "totalProjetos": 20,
-  "totalImagens": 520,
-  "bytesFonte": 3819226864,
-  "bytesPublicados": 688708991,
-  "reducaoPercentual": 81.97,
+  "totalProjetos": 21,
+  "totalImagens": 531,
+  "bytesFonte": 4219540490,
+  "bytesPublicados": 708497257,
+  "reducaoPercentual": 83.21,
   "projetos": [
     {
       "id": "recanto-do-salto-ab",
@@ -38,9 +38,9 @@
     },
     {
       "id": "recanto-do-salto-jr",
-      "totalImagens": 38,
-      "bytesFonte": 493219714,
-      "bytesPublicados": 62865339
+      "totalImagens": 35,
+      "bytesFonte": 447537320,
+      "bytesPublicados": 56138129
     },
     {
       "id": "the-euro-royal",
@@ -50,9 +50,15 @@
     },
     {
       "id": "sun-lake-vs",
-      "totalImagens": 14,
-      "bytesFonte": 304416142,
-      "bytesPublicados": 17394874
+      "totalImagens": 10,
+      "bytesFonte": 219060658,
+      "bytesPublicados": 12544072
+    },
+    {
+      "id": "casa-madeira",
+      "totalImagens": 18,
+      "bytesFonte": 531351504,
+      "bytesPublicados": 31366278
     },
     {
       "id": "le-reve-jr",

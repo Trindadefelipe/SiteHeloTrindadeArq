@@ -16,9 +16,6 @@ const slides: SlideConfig[] = [
   { image: heroImages[3], objectPosition: "center center" },
   { image: heroImages[4], objectPosition: "center center" },
   { image: heroImages[5], objectPosition: "center center" },
-  { image: heroImages[6], objectPosition: "center center" },
-  { image: heroImages[7], objectPosition: "center center" },
-  { image: heroImages[8], objectPosition: "center center" },
 ];
 
 export default function HeroCarousel() {
@@ -76,7 +73,7 @@ export default function HeroCarousel() {
   }, []);
 
   // Mantem apenas o anterior, o atual e o proximo para preservar o crossfade
-  // sem acumular as sete fotos decodificadas na memoria.
+  // sem acumular as fotos decodificadas na memoria.
   const [loaded, setLoaded] = useState<Set<number>>(() => new Set([0, 1]));
   useEffect(() => {
     const nextIndex = (current + 1) % slides.length;
