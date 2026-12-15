@@ -6,7 +6,7 @@ const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(scriptDir, "..");
 const publicRoot = path.join(repoRoot, "public");
 const outRoot = path.join(repoRoot, "out");
-const siteUrl = "https://helotrindadearq.com.br";
+const siteUrl = "https://helotrindade.com.br";
 
 async function exists(file) {
   try {

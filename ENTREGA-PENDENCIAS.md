@@ -13,7 +13,7 @@ Depois de preencher, rode `npm run build` e republique (ver
 | Campo | O que inserir | Efeito no site |
 |---|---|---|
 | `telefone` | Telefone de contato, ex.: `(43) 99999-9999` | Exibe telefone na página Contato |
-| `email` | E-mail, ex.: `contato@helotrindadearq.com.br` | Exibe e-mail e link de envio |
+| `email` | E-mail, ex.: `contato@helotrindade.com.br` | Exibe e-mail e link de envio |
 | `whatsapp` | Número com DDI+DDD só dígitos, ex.: `5543999999999` | Ativa o botão de WhatsApp |
 | `endereco` | Confirmar o ponto exato no Google Maps (hoje: Av. Ayrton Senna da Silva, 1055 — Sala 1502, Londrina/PR) | O link e o mapa já são gerados automaticamente pelo endereço |
 
@@ -50,7 +50,7 @@ Coloque os arquivos em `public/images/equipe/` e aponte o caminho em
 `src/data/equipe.ts` (campo `foto`).
 
 ## 6. Domínio — `src/config/site.ts › url`
-Confirmar o domínio final (hoje: `https://helotrindadearq.com.br`). Ele alimenta
+Confirmar o domínio final (hoje: `https://helotrindade.com.br`). Ele alimenta
 **sitemap, robots e as tags de compartilhamento (OpenGraph)** — precisa estar
 correto **antes do `npm run build`**.
 

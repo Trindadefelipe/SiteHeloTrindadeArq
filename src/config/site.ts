@@ -33,7 +33,7 @@ export const site = {
   nomeCurto: "H.Trindade",
   slogan: "Arquitetura com alma.",
   // Domínio pretendido (a confirmar na compra na Hostinger)
-  url: "https://helotrindadearq.com.br",
+  url: "https://helotrindade.com.br",
 
   // Descrição institucional (usada em meta tags e no topo do site)
   descricao:
@@ -140,7 +140,7 @@ export const site = {
     // Endereço real (manual de marca)
     endereco: enderecoEscritorio,
     telefone: "(43) 3361-2458",
-    email: P("e-mail de contato, ex.: contato@helotrindadearq.com.br"),
+    email: P("e-mail de contato, ex.: contato@helotrindade.com.br"),
     // WhatsApp: só o número com DDI e DDD, sem símbolos. Ex.: 5543999999999
     whatsapp: "554333612458",
     // Mensagem pré-preenchida do WhatsApp (link api.whatsapp.com)

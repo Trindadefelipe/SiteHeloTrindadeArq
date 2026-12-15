@@ -40,7 +40,7 @@ consistente e estrutura semântica.
 1. Confirmar domínio, nome, endereço, telefone, e-mail e horários oficiais.
 2. Conferir os mesmos dados no Google Business Profile.
 3. Criar ou acessar a propriedade do Google Search Console e verificar o domínio.
-4. Enviar `https://helotrindadearq.com.br/sitemap.xml` no Search Console.
+4. Enviar `https://helotrindade.com.br/sitemap.xml` no Search Console.
 5. Inspecionar Home, Portfólio, Contato e ao menos três projetos.
 6. Executar o Rich Results Test na Home e em um projeto publicado.
 7. Configurar o Bing Webmaster Tools, preferencialmente importando a propriedade
